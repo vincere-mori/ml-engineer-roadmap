@@ -170,15 +170,16 @@ gantt
 
 ## Salaries
 
-| Grade | Experience | Moscow, gross / month | Regions |
-|---|:---:|:---:|:---:|
-| 👶 Intern | 0 | 60-120k ₽ | 40-80k ₽ |
-| 🚀 Junior | 0-1 year | 120-200k ₽ | 90-150k ₽ |
-| ⚡ Middle | 2-3 years | 200-350k ₽ | 150-280k ₽ |
-| 🔥 Senior | 4-6 years | 350-600k ₽ | 250-450k ₽ |
-| 👑 Lead / Staff | 6+ years | 600k-1M+ ₽ | 400-700k ₽ |
+| Grade | Moscow, RUB thousands | St. Petersburg, RUB thousands | Regions, RUB thousands | Remote, RUB thousands |
+| --- | ---: | ---: | ---: | ---: |
+| Junior | 104-181 | 90-147 | 70-122 | 61-150 |
+| Middle | 200-300 | 180-250 | 128-200 | 150-260 |
+| Senior | 290-400 | 300-420 | 296-346 | 275-400 |
+| Lead / Architect | 375-550 | 380-442 | 365-528 | 320-460 |
 
-> Rough ranges as of 2026. Real numbers swing a lot by company, grade and stack, and LLM/CV roles usually pay above average. Check fresh data before negotiating: [Habr Career salaries](https://career.habr.com/salaries), [getmatch](https://getmatch.ru), [hh.ru](https://hh.ru).
+Source: [Habr Career's ML engineer profile](https://career.habr.com/professions/ml-inzhener), based on 2025-2026 data. Checked on 28 November 2026. The source table does not specify whether the figures are before or after tax and has no separate intern row.
+
+To compare an offer, check listings for your role, city and work arrangement on [Habr Career](https://career.habr.com/vacancies), [getmatch](https://getmatch.ru) and [hh.ru](https://hh.ru).
 
 ### Who hires
 

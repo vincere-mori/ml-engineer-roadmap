@@ -42,7 +42,7 @@
 - 💬 **Telegram**: [Data Science Jobs](https://t.me/datasciencejobs), job posts in the [ODS](https://ods.ai) community
 
 ### Additional tracks
-- 🎓 **Yandex School of Data Analysis** — admission ↔ almost guaranteed path to Yandex offers
+- 🎓 [Yandex School of Data Analysis](https://shad.yandex.ru/) offers advanced training in data analysis and ML. Yandex has a separate [application process for internships](https://yandex.ru/yaintern/internship).
 - 🎓 **AI Talent Hub ITMO** — AI programs
 - 🎓 **AIRI** — Skoltech + AI Research Institute
 - 🎓 **AI Master's degree** at ITMO / MIPT / HSE / Skoltech
@@ -81,7 +81,7 @@
 
 ## 💸 How to Negotiate
 
-- At junior level there is not much room, but **±15–20%** is realistic
+- Compare the offer with ranges for similar roles and ask whether the amount is before or after tax
 - Clarify the company's **grading system**
 - Compare 2–3 offers **in parallel**, even if you like the main one
 - **Do not name** your current/desired number first at early stages
