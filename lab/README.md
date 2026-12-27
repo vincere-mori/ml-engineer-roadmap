@@ -4,6 +4,10 @@
 
 ## 1. Распознавание цифр
 
+[Блокнот marimo](explore_digits.py) / [Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Как запустить и что проверить](../docs/ru/notebooks.md)
+
+В блокноте можно переключать модели и смотреть рисунки, на которых они ошиблись. Найди пример под индексом 40. Простая модель распознала его верно.
+
 [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) содержит 1797 изображений рукописных цифр размером 8 на 8 пикселей. Для каждой цифры базовый алгоритм строит среднюю картинку по обучающей выборке. Он выбирает цифру, на чей средний образец больше всего похож новый рисунок по евклидову расстоянию.
 
 ```bash

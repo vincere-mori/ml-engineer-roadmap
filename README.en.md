@@ -19,6 +19,8 @@
 
 ## Two experiments
 
+[Explore mistakes in marimo](docs/en/notebooks.md) / [Google Colab, RU](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Free books](docs/en/11_resources.md#free-books)
+
 | Task | Baseline | Model |
 | --- | --- | --- |
 | [Recognize a digit](lab/digits.py) | Nearest centroid, 88.89% | **SVM, 98.61%** |

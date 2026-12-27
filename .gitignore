@@ -4,4 +4,6 @@
 Thumbs.db
 *.pyc
 __pycache__/
+__marimo__/
+.ipynb_checkpoints/
 .env

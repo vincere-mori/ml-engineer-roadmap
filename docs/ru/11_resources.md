@@ -2,6 +2,8 @@
 
 [Разделы](../../README.md) / [English](../en/11_resources.md) / [Практикум](../../lab/README.md)
 
+[Разбор ошибок в marimo и Google Colab](notebooks.md) / [Бесплатные книги](#бесплатные-книги)
+
 ## С чего начать
 
 Выбери один источник на текущую тему и проверь себя по заданию справа. Учебники и материалы курсов в этой таблице открыты для чтения. Для двух [практикумов](../../lab/README.md) достаточно компьютера с Python и CPU.
@@ -19,7 +21,22 @@
 | Эксплуатация | [MLOps Zoomcamp, EN](https://github.com/DataTalksClub/mlops-zoomcamp) | Воспроизвести запуск и настроить мониторинг |
 | Архитектура | [Production ML Systems, EN](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | Описать зависимость модели от источников данных |
 
-Для углубления в нейросети подойдут [fast.ai](https://course.fast.ai/) и [Dive into Deep Learning](https://d2l.ai/). Для теории и лабораторных на Python - [An Introduction to Statistical Learning](https://www.statlearning.com/). Некоторые упражнения этих курсов могут потребовать дополнительного оборудования.
+Для практики с нейросетями есть [fast.ai](https://course.fast.ai/). В некоторых упражнениях пригодится GPU.
+
+## Бесплатные книги
+
+Для первых экспериментов с цифрами начни с главы 5 ISL. Если в проекте выгрузка из базы, первым делом открой главу 7 книги Уэса Маккинни. Все книги ниже можно читать бесплатно на сайтах авторов или издателей.
+
+| Задача | Книга | Что попробовать |
+| --- | --- | --- |
+| Линейная алгебра | [Математика для анализа данных](https://education.yandex.ru/handbook/math), RU | В разделе 4 найди скалярное произведение. Посчитай расстояние между двумя цифрами, развернув рисунки в векторы. |
+| Подготовка данных | [Python for Data Analysis](https://wesmckinney.com/book/data-cleaning), EN | В главе 7 разбери пропуски и дубликаты. Найди две покупки с одним ID и разными суммами. Какую запись оставить? |
+| Первая модель | [Машинное обучение, ШАД](https://education.yandex.ru/handbook/ml), RU | Начни с классификации. Объясни, почему расстояние до центра класса даёт осмысленный прогноз на цифрах. |
+| Проверка качества | [An Introduction to Statistical Learning](https://www.statlearning.com/), EN | Открой PDF с Python. По главе 5 сравни разброс оценок на пяти разбиениях обучающей части. Тест отложи. |
+| Математика модели | [Mathematics for Machine Learning](https://mml-book.github.io/), EN | В главе 12 разбери отступ SVM. Нарисуй границу между двумя классами и найди опорные векторы. |
+| Переобучение | [Dive into Deep Learning](https://classic.d2l.ai/chapter_multilayer-perceptrons/underfit-overfit.html), EN | В разделе 4.4 сравни кривые обучения и валидации. На какой эпохе ты сохранил бы веса? |
+| Разбор признаков | [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/feature-importance.html), EN | Перемешай давность покупки на валидации. Сравни качество до и после. Повтори несколько раз. |
+| Мониторинг | [Site Reliability Engineering](https://sre.google/sre-book/monitoring-distributed-systems/), EN | К четырём сигналам сервиса добавь возраст последней покупки в витрине. Что заметишь при сбое загрузки данных? |
 
 ## Что открыть во время проекта
 
@@ -77,22 +94,11 @@
 
 ---
 
-## 📚 Книги (по приоритету)
+## Ещё книги и код
 
-Ссылки в последнем столбце ведут к открытым изданиям или примерам кода. Остальные книги можно купить или взять в библиотеке.
+У [Deep Learning](https://www.deeplearningbook.org/) и [Probabilistic Machine Learning](https://probml.github.io/pml-book/) доступны тексты. У [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) бесплатно опубликован код.
 
-| # | Книга | RU издание | Бесплатно |
-|---|---|---|:---:|
-| 🥇 | «Hands-On Machine Learning» - Aurélien Géron | «Прикладное машинное обучение с помощью Scikit-Learn, Keras и TensorFlow» | - |
-| 🥇 | «Deep Learning» - Goodfellow, Bengio, Courville | «Глубокое обучение» | [🆓 EN](https://www.deeplearningbook.org/) |
-| 🥇 | «Designing Machine Learning Systems» - Chip Huyen | «Проектирование систем машинного обучения» | - |
-| 🥇 | «AI Engineering» - Chip Huyen, 2025 | - | - |
-| | «Deep Learning: Foundations and Concepts» - Bishop, 2024 | - | [🆓 EN](https://www.bishopbook.com/) |
-| | «Probabilistic Machine Learning» - Kevin Murphy | - | [🆓 EN](https://probml.github.io/pml-book/) |
-| | «An Introduction to Statistical Learning (Python)» - James et al. | - | [🆓 EN](https://www.statlearning.com/) |
-| | «Dive into Deep Learning» - Zhang et al. | - | [🆓 EN](https://d2l.ai/) |
-| | «Build a LLM from Scratch» - Sebastian Raschka | - | [код 🆓](https://github.com/rasbt/LLMs-from-scratch) |
-| | «Fluent Python» - Ramalho | «Python. К вершинам мастерства» | - |
+В библиотеке можно поискать *Hands-On Machine Learning* Орельена Жерона для практики, *Designing Machine Learning Systems* и *AI Engineering* Чип Хьюен для проектирования, *Fluent Python* Лусиану Рамальо для углубления в Python.
 
 ---
 

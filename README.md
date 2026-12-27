@@ -19,6 +19,8 @@
 
 ## Два эксперимента
 
+[Разбор ошибок в marimo](docs/ru/notebooks.md) / [Запустить в Google Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Бесплатные книги](docs/ru/11_resources.md#бесплатные-книги)
+
 | Задача | Базовое решение | Модель |
 | --- | --- | --- |
 | [Распознать цифру](lab/digits.py) | Ближайший центр класса, 88,89% | **SVM, 98,61%** |

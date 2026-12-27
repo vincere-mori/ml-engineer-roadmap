@@ -2,6 +2,8 @@
 
 [Sections](../../README.en.md) / [Русский](../ru/11_resources.md) / [Lab](../../lab/README.en.md)
 
+[Error analysis in marimo and Google Colab](notebooks.md) / [Free books](#free-books)
+
 ## Where to start
 
 Pick one resource for the current topic and check your understanding with the exercise. The reading and course materials below are freely accessible. Both [repository labs](../../lab/README.en.md) run on a CPU.
@@ -20,6 +22,21 @@ Pick one resource for the current topic and check your understanding with the ex
 | Architecture | [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | Map data dependencies |
 
 For more deep learning practice, try [fast.ai](https://course.fast.ai/). Some course exercises may require extra hardware.
+
+## Free books
+
+For the digits lab, start with ISL chapter 5. If you are working with a database export, start with chapter 7 of Python for Data Analysis. These editions are free to read on author or publisher sites.
+
+| Task | Book | Try this |
+| --- | --- | --- |
+| Linear algebra | [Математика для анализа данных](https://education.yandex.ru/handbook/math), RU | Use section 4 on linear algebra. Flatten two digits and compute the distance between their vectors. |
+| Preparing data | [Python for Data Analysis](https://wesmckinney.com/book/data-cleaning), EN | Read chapter 7 on missing and duplicate data. Decide which of two purchases to keep if they share an ID but differ in amount. |
+| First model | [Машинное обучение, ШАД](https://education.yandex.ru/handbook/ml), RU | Start with classification. Explain why a nearest centroid is a useful baseline for digits. |
+| Validation | [An Introduction to Statistical Learning](https://www.statlearning.com/), EN | Download ISL with Python. Use chapter 5 to examine variation across five training folds. Keep the test set aside. |
+| Model math | [Mathematics for Machine Learning](https://mml-book.github.io/), EN | See chapter 12 on the SVM margin. Sketch a two-class boundary and mark the support vectors. |
+| Overfitting | [Dive into Deep Learning](https://classic.d2l.ai/chapter_multilayer-perceptrons/underfit-overfit.html), EN | Use section 4.4 to compare training and validation curves. Which checkpoint would you keep? |
+| Feature analysis | [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/feature-importance.html), EN | Shuffle recency on validation data and measure the drop. Repeat to check variation. |
+| Monitoring | [Site Reliability Engineering](https://sre.google/sre-book/monitoring-distributed-systems/), EN | Add the age of the newest purchase to the four service signals. What happens if ingestion stops? |
 
 ## Project references
 
@@ -77,22 +94,11 @@ For more deep learning practice, try [fast.ai](https://course.fast.ai/). Some co
 
 ---
 
-## 📚 Books, by Priority
+## Further reading and code
 
-The last column links to open editions or code. Other titles are available through bookstores or libraries.
+Read [Deep Learning](https://www.deeplearningbook.org/) and [Probabilistic Machine Learning](https://probml.github.io/pml-book/) online. [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) provides free companion code.
 
-| # | Book | Free |
-|---|---|:---:|
-| 🥇 | "Hands-On Machine Learning" - Aurélien Géron (RU translation exists) | - |
-| 🥇 | "Deep Learning" - Goodfellow, Bengio, Courville (RU translation exists) | [🆓](https://www.deeplearningbook.org/) |
-| 🥇 | "Designing Machine Learning Systems" - Chip Huyen (RU translation exists) | - |
-| 🥇 | "AI Engineering" - Chip Huyen, 2025 | - |
-| | "Deep Learning: Foundations and Concepts" - Bishop, 2024 | [🆓](https://www.bishopbook.com/) |
-| | "Probabilistic Machine Learning" - Kevin Murphy | [🆓](https://probml.github.io/pml-book/) |
-| | "An Introduction to Statistical Learning (Python)" - James et al. | [🆓](https://www.statlearning.com/) |
-| | "Dive into Deep Learning" - Zhang et al. | [🆓](https://d2l.ai/) |
-| | "Build a LLM from Scratch" - Sebastian Raschka | [code 🆓](https://github.com/rasbt/LLMs-from-scratch) |
-| | "Fluent Python" - Ramalho (RU translation exists) | - |
+Look for *Hands-On Machine Learning* by Aurélien Géron, *Designing Machine Learning Systems* and *AI Engineering* by Chip Huyen or *Fluent Python* by Luciano Ramalho at your library.
 
 ---
 

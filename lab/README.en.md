@@ -4,6 +4,10 @@
 
 ## 1. Digit recognition
 
+[Explore in marimo](explore_digits.py) / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Setup and exercises](../docs/en/notebooks.md)
+
+The Russian notebooks let you switch models and inspect the misclassified images. Find test index 40. The simpler model got that one right.
+
 [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) contains 1,797 handwritten digits, each an 8 by 8 image. The baseline averages training images within each class. It predicts the digit with the nearest average image by Euclidean distance.
 
 ```bash
