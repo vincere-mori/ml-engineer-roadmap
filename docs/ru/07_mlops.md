@@ -1,40 +1,40 @@
 # ⚙️ 7. MLOps & Production
 
-> [📋 Оглавление](../../README.md) · [🇬🇧 English](../en/07_mlops.md)
+> [📋 Оглавление](../../README.md) / [Бесплатные материалы](11_resources.md) / [English](../en/07_mlops.md)
 
-> **Главное отличие** ML Engineer от Data Scientist — умение довести модель **до прода** и поддерживать её там. Именно за это платят senior-зарплаты.
+> Сначала воспроизведи обучение и выпуск модели на одном компьютере. Кластер и автоматическое переобучение понадобятся позже.
 
 ---
 
-## 🐳 Контейнеризация
+## Контейнеризация
 
 - [ ] **Docker**: Dockerfile, multi-stage build, slim images
-- [ ] docker-compose
+- [ ] Docker Compose
 - [ ] **Kubernetes** (минимум): pod, deployment, service, ingress, configmap
 - [ ] Helm charts (обзорно)
 - [ ] GPU в контейнерах (`nvidia-container-toolkit`)
 
 ---
 
-## 📦 Версионирование
+## Версионирование
 
 - [ ] **Git** для кода
 - [ ] **DVC** / **lakeFS** для данных
-- [ ] **MLflow Model Registry** / **Weights & Biases Artifacts** — для моделей
+- [ ] **MLflow Model Registry** / **Weights & Biases Artifacts** - для моделей
 - [ ] Модельные карточки (Model Cards)
 
 ---
 
-## 🔬 Эксперименты
+## Эксперименты
 
-- [ ] **MLflow Tracking** — запуски, метрики, артефакты
-- [ ] **Weights & Biases** — современнее, удобнее
-- [ ] **ClearML** — open source, можно поднять у себя (актуально, когда SaaS недоступен)
-- [ ] Hydra / OmegaConf — конфиги экспериментов
+- [ ] **MLflow Tracking** - запуски, метрики, артефакты
+- [ ] **Weights & Biases** - сравнение запусков
+- [ ] **ClearML** - open source, можно поднять у себя (актуально, когда SaaS недоступен)
+- [ ] Hydra / OmegaConf - конфиги экспериментов
 
 ---
 
-## 🚀 Serving (inference)
+## Serving (inference)
 
 | Подход | Когда использовать |
 |---|---|
@@ -53,69 +53,64 @@
 
 ---
 
-## 🔄 CI/CD для ML
+## CI/CD для ML
 
-- [ ] **GitHub Actions** / **GitLab CI** — основные в РФ
+- [ ] **GitHub Actions** / **GitLab CI** - основные в РФ
 - [ ] Pre-commit hooks, lint, тесты
-- [ ] CI: lint → tests → train → eval → deploy
-- [ ] **CT (Continuous Training)** — переобучение по расписанию/триггеру
+- [ ] CI: lint >> tests >> train >> eval >> deploy
+- [ ] **CT (Continuous Training)** - переобучение по расписанию/триггеру
 - [ ] Feature stores: **Feast**
 
 ---
 
-## 📊 Мониторинг
+## Мониторинг
 
-- [ ] **Prometheus + Grafana** — метрики сервиса
-- [ ] **Sentry** — ошибки
+- [ ] **Prometheus + Grafana** - метрики сервиса
+- [ ] **Sentry** - ошибки
 - [ ] ML-специфичные метрики:
   - latency, throughput, RPS
   - data drift, concept drift
   - prediction distribution
-- [ ] **Evidently AI** — ML-мониторинг (open source)
+- [ ] **Evidently AI** - ML-мониторинг (open source)
 - [ ] LLM-мониторинг: трейсинг, стоимость токенов, качество ответов (Langfuse, Phoenix)
 - [ ] Алертинг
 
 ---
 
-## 🏗️ Платформы (что встретишь в РФ)
+## Платформы (что встретишь в РФ)
 
-- **Yandex DataSphere** + **Yandex Cloud ML** — Yandex
-- **Cloud.ru / SberCloud** — Sber
-- **VK Cloud** — VK
+- **Yandex DataSphere** + **Yandex Cloud ML** - Yandex
+- **Cloud.ru / SberCloud** - Sber
+- **VK Cloud** - VK
 - **Selectel ML platform**
 - Внутренние платформы (T-Bank, Avito, X5)
 
 ---
 
-## 📚 Ресурсы
+## Ресурсы
 
 | Ресурс | Уровень |
 |---|:---:|
-| 🥇 [Made With ML — MLOps course](https://madewithml.com/) | ⭐⭐⭐ |
-| 🎥 [karpov.courses — MLOps](https://karpov.courses/mlops) | ⭐⭐ |
-| 📘 «Designing Machine Learning Systems» — Chip Huyen | ⭐⭐⭐ |
-| 📘 «Machine Learning Engineering» — Andriy Burkov | ⭐⭐ |
+| 🥇 [Made With ML - MLOps course](https://madewithml.com/) | ⭐⭐⭐ |
+| 📚 [MLflow Model Registry](https://mlflow.org/docs/latest/ml/model-registry/) | ⭐⭐ |
+| 📘 «Designing Machine Learning Systems» - Chip Huyen | ⭐⭐⭐ |
+| 📘 «Machine Learning Engineering» - Andriy Burkov | ⭐⭐ |
 | 🎥 [MLOps Community](https://mlops.community/) | ⭐⭐ |
-| 📚 [Awesome MLOps](https://github.com/visenger/awesome-mlops) | — |
+| 📚 [Awesome MLOps](https://github.com/visenger/awesome-mlops) | - |
 
 ---
 
-## ✅ Контрольный проект
+## Проект на год. Выпуск и откат
 
-**End-to-end ML система:**
-1. Обучи модель (CatBoost / PyTorch)
-2. Логируй эксперименты в MLflow
-3. Версионируй данные через DVC
-4. Заверни в Docker + FastAPI
-5. CI/CD через GitHub Actions
-6. Деплой в k8s (можно minikube)
-7. Prometheus + Grafana дашборд
-8. Evidently для drift-мониторинга
-9. README с архитектурной схемой
+1. В MLflow запиши версию данных, коммит, параметры и метрики. Сохрани вместе преобразования, модель и порог.
+2. Собери пакетный расчёт списка для звонков. Для онлайн-сценария добавь FastAPI и проверь, что один и тот же клиент на одну дату получает одинаковый балл обоими способами.
+3. Прогони новую версию в теневом режиме. Она считает прогнозы, но не меняет список звонков. Сравни p95, частоту ошибок и долю пропущенных признаков с текущей версией.
+4. Назначь проверенной модели алиас `champion` и сохрани номер предыдущей версии. В журнал предсказаний записывай фактический номер версии.
+5. На стенде верни алиас на предыдущую версию, перезагрузи модель в сервисе и проверь ответы на контрольных запросах.
 
-→ Это **сильнейший pet-проект** для резюме.
+Сразу после выпуска отслеживай доступность и распределения признаков. Когда созреют метки, пересчитай Precision@100 по датам прогноза. Отдельно анализируй клиентов, которым уже позвонили.
 
 ---
 
 <!-- nav -->
-← Назад: [💬 6. Modern AI — NLP, LLM, RAG](06_modern_ai.md) · [Оглавление](../../README.md) · Далее: [🏗️ 8. ML System Design](08_system_design.md) →
+Назад - [💬 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md) / [Оглавление](../../README.md) / Далее - [🏗️ 8. ML System Design](08_system_design.md)

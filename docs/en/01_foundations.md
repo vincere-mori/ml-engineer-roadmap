@@ -1,12 +1,12 @@
-# 🐍 1. Foundations — Python, algorithms, CS
+# 🐍 1. Foundations - Python, algorithms, CS
 
-> [📋 Contents](../../README.en.md) · [🇷🇺 Русский](../ru/01_foundations.md)
+> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/01_foundations.md)
 
-> **Stage goal:** write production code in Python confidently, understand how computers work, and pass algorithmic interview rounds.
+> Start with functions, dictionaries, files, Git and tests. Return to concurrency and OS internals when building a service.
 
 ---
 
-## 🎯 What an ML Engineer should know
+## What an ML Engineer should know
 
 ### Python (Advanced)
 - [ ] Data types, mutable/immutable, copy/deepcopy
@@ -16,7 +16,7 @@
 - [ ] Async: `asyncio`, `async/await`
 - [ ] Multithreading vs multiprocessing, GIL
 - [ ] Tests: `pytest`, fixtures, mocks, coverage
-- [ ] Dependency management: **`uv`** (de facto standard since 2025), `poetry` in legacy projects
+- [ ] Virtual environments, `pyproject.toml` and a lockfile such as `uv.lock` or `poetry.lock`
 - [ ] Linters/formatters: `ruff` (lint + format, replaced black/isort/flake8), `pre-commit`, type checker `mypy` / `pyright`
 
 ### Computer Science
@@ -34,22 +34,22 @@
 
 ---
 
-## 📚 Resources
+## Resources
 
 | Type | Resource | Level |
 |---|---|:---:|
 | 📖 Book | "Fluent Python" by Luciano Ramalho, 2nd ed. | ⭐⭐⭐ |
 | 🎥 Course | [Generation Python (Stepik)](https://stepik.org/course/58852) | ⭐ |
-| 🎥 Course | [Algorithms: Theory and Practice — Computer Science Center](https://stepik.org/course/217) | ⭐⭐ |
-| 🎥 Course | [Yandex School of Data Analysis — Algorithms and Data Structures](https://contest.yandex.ru/tracks/algorithms/) | ⭐⭐⭐ |
-| 💻 Practice | [LeetCode](https://leetcode.com) — 100–150 Easy/Medium problems | ⭐⭐ |
+| 🎥 Course | [Algorithms: Theory and Practice - Computer Science Center](https://stepik.org/course/217) | ⭐⭐ |
+| 🎥 Course | [Yandex School of Data Analysis - Algorithms and Data Structures](https://contest.yandex.ru/tracks/algorithms/) | ⭐⭐⭐ |
+| 💻 Practice | [LeetCode](https://leetcode.com) - 100–150 Easy/Medium problems | ⭐⭐ |
 | 💻 Practice | [Codeforces](https://codeforces.com) | ⭐⭐ |
 | 🎥 Linux | [Introduction to Linux (Stepik)](https://stepik.org/course/73) | ⭐ |
-| 🎥 Git | [Git for beginners — Khiryanov](https://www.youtube.com/watch?v=zZBiln_2FhM) | ⭐ |
+| 🎥 Git | [Git for beginners - Khiryanov](https://www.youtube.com/watch?v=zZBiln_2FhM) | ⭐ |
 
 ---
 
-## ✅ Checkpoint project
+## Checkpoint project
 
 Write a Python **CLI utility** that:
 - parses CSV/JSON,
@@ -61,5 +61,13 @@ Write a Python **CLI utility** that:
 
 ---
 
+### Year project. Event log
+
+Generate fictional store events. Store `event_id`, `user_id`, `event_type`, event time `event_at` and arrival time `received_at` in UTC. Include two records with the same ID and one late purchase.
+
+Check that reloading the file leaves purchase counts unchanged. Report the rejected rows and reasons.
+
+---
+
 <!-- nav -->
-[Contents](../../README.en.md) · Next: [📐 2. Math for ML](02_math.md) →
+[Contents](../../README.en.md) / Next - [📐 2. Math for ML](02_math.md)

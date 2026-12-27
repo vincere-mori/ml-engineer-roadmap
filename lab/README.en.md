@@ -1,0 +1,71 @@
+# ML engineering lab
+
+[Roadmap](../README.en.md) / [Русский](README.md)
+
+## 1. Digit recognition
+
+[Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) contains 1,797 handwritten digits, each an 8 by 8 image. The baseline averages training images within each class. It predicts the digit with the nearest average image by Euclidean distance.
+
+```bash
+python -m pip install scikit-learn
+python lab/digits.py
+```
+
+The [script](digits.py) holds out a stratified 20% sample. Both models train on the same 1,437 remaining images with the split fixed at `random_state=127`.
+
+| Method | Correct | Accuracy | Macro F1 |
+| --- | ---: | ---: | ---: |
+| Nearest centroid | 320/360 | 88.89% | 0.8887 |
+| SVM, RBF, C=5 | **355/360** | **98.61%** | **0.9859** |
+
+The SVM made five errors. Three eights became ones, another eight became a nine and one nine became a five. Plot them beside the average digits. What does a single centroid per class miss?
+
+Measured with Python 3.12 and scikit-learn 1.9.0. The split is by image. Testing on previously unseen writers requires writer IDs and a group split.
+
+## 2. Churn prediction
+
+Each morning a store selects 100 customers to call. Some purchases reach the database late. Rank customers by their risk of making no purchase in the next 30 days.
+
+### Run
+
+From the repository root, using Python 3.10+ and its standard library.
+
+```bash
+python lab/churn.py
+python -m unittest discover -s lab
+```
+
+### Experiment
+
+The [script](churn.py) simulates 210 days of orders for 2,000 fictional customers. Each customer has a fixed purchase probability. Events can arrive up to two days late. The generator uses `seed=127`.
+
+At the start of day `t`, keep only purchases from the preceding 90 days that have already arrived. Exclude customers with no known purchase in that window. Use future events only for labels.
+
+| Day | Role | Purchase days used for labels |
+| --- | --- | --- |
+| 90 | Train | 90-119 |
+| 130 | Validation | 130-159 |
+| 180 | Test | 180-209 |
+
+Compare two ranking methods.
+
+- **Recency.** Rank customers by days since their last purchase, longest first.
+- **Learned groups.** Group by recency (14 days or less vs longer) and purchase count (1, 2, 3, 4, 5, 6 or more). Estimate risk as `(churned + 1) / (total + 2)` per group. Use 0.5 for unseen groups.
+
+Break ties by ascending customer ID. Precision@100 is the fraction of the top 100 customers who made no purchase during the next 30 days.
+
+| Split | Customers | Churn | Recency | Groups |
+| --- | ---: | ---: | ---: | ---: |
+| Validation | 1,767 | 26.7% | 64% | 62% |
+| Test | 1,769 | 27.5% | 70% | 67% |
+
+Recency won on both dates in this run. Bucketing loses the distinction between 15 and 80 days of inactivity. Check how many customers tie at the cutoff. Two snapshots cannot tell us which method works best for a real store.
+
+### Exercises
+
+1. Remove the `received` filter locally. Run the [tests](test_churn.py), diagnose the failure and restore the filter.
+2. Compare recency boundaries on validation. Generate another future period for a fresh final check, including a complete label window.
+3. Add 7-day and 30-day order counts. Compare with logistic regression on the same dates.
+4. Explain why high risk does not imply a call will help. Design a [control group](../docs/en/02_math.md).
+
+[Features](../docs/en/03_data.md) / [Cutoff](../docs/en/04_classical_ml.md) / [Release](../docs/en/07_mlops.md)

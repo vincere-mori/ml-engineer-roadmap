@@ -1,22 +1,22 @@
 # ⚙️ 7. MLOps & Production
 
-> [📋 Contents](../../README.en.md) · [🇷🇺 Русский](../ru/07_mlops.md)
+> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/07_mlops.md)
 
-> The main difference between an ML Engineer and a Data Scientist is the ability to bring a model **to production** and support it there. This is what senior salaries pay for.
+> Reproduce training and release on one machine first. Clusters and automatic retraining can wait.
 
 ---
 
-## 🐳 Containerization
+## Containerization
 
 - [ ] **Docker**: Dockerfile, multi-stage build, slim images
-- [ ] docker-compose
+- [ ] Docker Compose
 - [ ] **Kubernetes** (minimum): pod, deployment, service, ingress, configmap
 - [ ] Helm charts (overview)
 - [ ] GPU in containers (`nvidia-container-toolkit`)
 
 ---
 
-## 📦 Versioning
+## Versioning
 
 - [ ] **Git** for code
 - [ ] **DVC** / **LakeFS** for data
@@ -25,16 +25,16 @@
 
 ---
 
-## 🔬 Experiments
+## Experiments
 
-- [ ] **MLflow Tracking** — runs, metrics, artifacts
-- [ ] **Weights & Biases** — newer, more convenient
-- [ ] **ClearML** — open source, self-hostable (useful when SaaS is unavailable)
-- [ ] Hydra / OmegaConf — experiment configs
+- [ ] **MLflow Tracking** - runs, metrics, artifacts
+- [ ] **Weights & Biases** - run comparison
+- [ ] **ClearML** - open source, self-hostable (useful when SaaS is unavailable)
+- [ ] Hydra / OmegaConf - experiment configs
 
 ---
 
-## 🚀 Serving (Inference)
+## Serving (Inference)
 
 | Approach | When to use |
 |---|---|
@@ -53,69 +53,64 @@
 
 ---
 
-## 🔄 CI/CD for ML
+## CI/CD for ML
 
-- [ ] **GitHub Actions** / **GitLab CI** — main options in Russia
+- [ ] **GitHub Actions** / **GitLab CI** - main options in Russia
 - [ ] Pre-commit hooks, lint, tests
-- [ ] CI: lint → tests → train → eval → deploy
-- [ ] **CT (Continuous Training)** — retraining by schedule/trigger
+- [ ] CI: lint >> tests >> train >> eval >> deploy
+- [ ] **CT (Continuous Training)** - retraining by schedule/trigger
 - [ ] Feature stores: **Feast**
 
 ---
 
-## 📊 Monitoring
+## Monitoring
 
-- [ ] **Prometheus + Grafana** — service metrics
-- [ ] **Sentry** — errors
+- [ ] **Prometheus + Grafana** - service metrics
+- [ ] **Sentry** - errors
 - [ ] ML-specific metrics:
   - latency, throughput, RPS
   - data drift, concept drift
   - prediction distribution
-- [ ] **Evidently AI** — ML monitoring, open source
+- [ ] **Evidently AI** - ML monitoring, open source
 - [ ] LLM monitoring: tracing, token cost, answer quality (Langfuse, Phoenix)
 - [ ] Alerting
 
 ---
 
-## 🏗️ Platforms you may see in Russia
+## Platforms you may see in Russia
 
-- **Yandex DataSphere** + **Yandex Cloud ML** — Yandex
-- **Cloud.ru / SberCloud** — Sber
-- **VK Cloud** — VK
+- **Yandex DataSphere** + **Yandex Cloud ML** - Yandex
+- **Cloud.ru / SberCloud** - Sber
+- **VK Cloud** - VK
 - **Selectel ML platform**
 - Internal platforms (T-Bank, Avito, X5)
 
 ---
 
-## 📚 Resources
+## Resources
 
 | Resource | Level |
 |---|:---:|
-| 🥇 [Made With ML — MLOps course](https://madewithml.com/) | ⭐⭐⭐ |
-| 🎥 [karpov.courses — MLOps](https://karpov.courses/mlops) | ⭐⭐ |
-| 📘 "Designing Machine Learning Systems" — Chip Huyen | ⭐⭐⭐ |
-| 📘 "Machine Learning Engineering" — Andriy Burkov | ⭐⭐ |
+| 🥇 [Made With ML - MLOps course](https://madewithml.com/) | ⭐⭐⭐ |
+| 📚 [MLflow Model Registry](https://mlflow.org/docs/latest/ml/model-registry/) | ⭐⭐ |
+| 📘 "Designing Machine Learning Systems" - Chip Huyen | ⭐⭐⭐ |
+| 📘 "Machine Learning Engineering" - Andriy Burkov | ⭐⭐ |
 | 🎥 [MLOps Community](https://mlops.community/) | ⭐⭐ |
-| 📚 [Awesome MLOps](https://github.com/visenger/awesome-mlops) | — |
+| 📚 [Awesome MLOps](https://github.com/visenger/awesome-mlops) | - |
 
 ---
 
-## ✅ Checkpoint project
+## Year project. Release and rollback
 
-**End-to-end ML system:**
-1. Train a model (CatBoost / PyTorch)
-2. Log experiments in MLflow
-3. Version data with DVC
-4. Wrap it in Docker + FastAPI
-5. CI/CD through GitHub Actions
-6. Deploy to k8s (minikube is fine)
-7. Prometheus + Grafana dashboard
-8. Evidently for drift monitoring
-9. README with an architecture diagram
+1. Record the data version, commit, parameters and metrics in MLflow. Bundle transformations, model and decision threshold.
+2. Build a batch job for the daily call list. For an online use case, add FastAPI and verify that both paths produce the same score for the same customer and date.
+3. Run the candidate in shadow mode. Score customers without changing the call list. Compare p95, errors and missing features against the current release.
+4. Assign the `champion` alias to the approved model and save the previous version number. Log the resolved version with every prediction.
+5. In staging, restore the old alias, reload the model in the service and replay reference requests.
 
-→ This is a **very strong pet project** for your resume.
+Monitor availability and feature distributions immediately. Once labels mature, recompute Precision@100 by prediction date. Analyze contacted customers separately.
 
 ---
 
 <!-- nav -->
-← Back: [💬 6. Modern AI — NLP, LLM, RAG](06_modern_ai.md) · [Contents](../../README.en.md) · Next: [🏗️ 8. ML System Design](08_system_design.md) →
+Back - [💬 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md) / [Contents](../../README.en.md) / Next - [🏗️ 8. ML System Design](08_system_design.md)

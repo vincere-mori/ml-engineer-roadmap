@@ -1,12 +1,12 @@
 # 📐 2. Math for ML
 
-> [📋 Contents](../../README.en.md) · [🇷🇺 Русский](../ru/02_math.md)
+> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/02_math.md)
 
-> **Goal:** not just "know formulas", but **understand** what happens inside models. Yandex/Sber/T-Bank interviews can go deep on math.
+> Start with vectors, derivatives and probability. Revisit constrained optimization after linear models.
 
 ---
 
-## 🧩 Linear Algebra
+## Linear Algebra
 
 - [ ] Vectors, matrices, operations
 - [ ] Dot product / cross product, norms
@@ -16,14 +16,14 @@
 - [ ] Positive definite matrices
 
 📚 **Resources:**
-- [Khan Academy — Linear Algebra](https://www.khanacademy.org/math/linear-algebra)
-- [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) (Russian subtitles)
-- [Yandex School of Data Analysis — ML Handbook](https://education.yandex.ru/handbook/ml)
+- [Khan Academy - Linear Algebra](https://www.khanacademy.org/math/linear-algebra)
+- [3Blue1Brown - Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) (Russian subtitles)
+- [Yandex School of Data Analysis - ML Handbook](https://education.yandex.ru/handbook/ml)
 - Kostrikin, "Introduction to Algebra"
 
 ---
 
-## 📈 Calculus
+## Calculus
 
 - [ ] Derivatives, partial derivatives, gradient
 - [ ] Chain rule (the basis of backprop!)
@@ -33,14 +33,12 @@
 - [ ] Convexity, convex functions
 
 📚 **Resources:**
-- [MIPT — Calculus (Coursera/archive)](https://openedu.ru/)
-- 3Blue1Brown — Essence of Calculus
+- [Math for data analysis, RU](https://education.yandex.ru/handbook/math)
+- 3Blue1Brown - Essence of Calculus
 
 ---
 
-## 🎲 Probability and Statistics
-
-> **The most important part** for ML interviews.
+## Probability and Statistics
 
 - [ ] Probability spaces, conditional probability, Bayes
 - [ ] Random variables, distributions (normal, Bernoulli, Poisson, exponential)
@@ -52,14 +50,14 @@
 - [ ] Causal inference (introduction)
 
 📚 **Resources:**
-- [Karpov course — A/B tests](https://karpov.courses/simulator-ab) — gold standard
-- [Yandex School of Data Analysis — Probability and Statistics](https://education.yandex.ru/handbook/ml)
+- [Karpov course - A/B tests](https://karpov.courses/simulator-ab)
+- [Yandex School of Data Analysis - Probability and Statistics](https://education.yandex.ru/handbook/ml)
 - Wasserman, "All of Statistics"
-- [Stepik — Fundamentals of Statistics (Anatoly Karpov)](https://stepik.org/course/76)
+- [Stepik - Fundamentals of Statistics (Anatoly Karpov)](https://stepik.org/course/76)
 
 ---
 
-## ⚙️ Optimization
+## Optimization
 
 - [ ] Gradient descent (SGD, Momentum, Adam, AdamW)
 - [ ] Stochastic GD vs batch GD
@@ -70,7 +68,15 @@
 
 ---
 
-## ✅ What you should be able to do by the end
+## Practice. Measuring retention
+
+Randomly assign high-risk customers to two groups by `user_id`. Offer a discount to the first group and leave the second unchanged. Set a 30-day observation window in advance.
+
+If 310 out of 1,000 customers return in the first group and 280 out of 1,000 return in the second, the difference is 3 percentage points. Calculate a confidence interval for the difference in proportions. Explain why this alone cannot establish profitability.
+
+---
+
+## What you should be able to do by the end
 
 - Explain **in simple words** what SVD is and why it is used in ML
 - **Derive** linear regression through least squares by yourself
@@ -80,4 +86,4 @@
 ---
 
 <!-- nav -->
-← Back: [🐍 1. Foundations — Python, algorithms, CS](01_foundations.md) · [Contents](../../README.en.md) · Next: [🗄️ 3. Data Engineering for ML](03_data.md) →
+Back - [🐍 1. Foundations - Python, algorithms, CS](01_foundations.md) / [Contents](../../README.en.md) / Next - [🗄️ 3. Data Engineering for ML](03_data.md)

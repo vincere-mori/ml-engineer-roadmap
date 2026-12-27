@@ -1,25 +1,25 @@
 # 🤖 4. Classical ML
 
-> [📋 Contents](../../README.en.md) · [🇷🇺 Русский](../ru/04_classical_ml.md)
+> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/04_classical_ml.md)
 
-> The base of everything. In Russian interviews, classical ML is asked **very deeply**, especially boosting, because **CatBoost** was made at Yandex and is used everywhere.
+> Try [digit recognition](../../lab/README.en.md). For churn, prioritize temporal validation, logistic regression and boosting.
 
 ---
 
-## 🧠 Algorithms (must-know)
+## Algorithms (must-know)
 
 ### Supervised
-- [ ] **Linear regression** — formula derivation, regularization (Ridge, Lasso, ElasticNet)
-- [ ] **Logistic regression** — probabilistic interpretation, log-loss
-- [ ] **kNN** — metrics, kd-tree
+- [ ] **Linear regression** - formula derivation, regularization (Ridge, Lasso, ElasticNet)
+- [ ] **Logistic regression** - probabilistic interpretation, log-loss
+- [ ] **kNN** - metrics, kd-tree
 - [ ] **Naive Bayes**
-- [ ] **SVM** — kernel trick, soft margin
-- [ ] **Decision Trees** — criteria (Gini, entropy, MSE)
-- [ ] **Random Forest** — bagging, OOB
-- [ ] **Gradient Boosting** — theory, training scheme
+- [ ] **SVM** - kernel trick, soft margin
+- [ ] **Decision Trees** - criteria (Gini, entropy, MSE)
+- [ ] **Random Forest** - bagging, OOB
+- [ ] **Gradient Boosting** - theory, training scheme
   - **XGBoost**
   - **LightGBM**
-  - **CatBoost** ← mandatory for the Russian market
+  - **CatBoost** - mandatory for the Russian market
 
 ### Unsupervised
 - [ ] K-Means, K-Means++, MiniBatch
@@ -36,7 +36,7 @@
 
 ---
 
-## 📊 Metrics
+## Metrics
 
 | Task | Metrics |
 |---|---|
@@ -48,46 +48,61 @@
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
-- [ ] **scikit-learn** — Pipeline, ColumnTransformer, GridSearch
-- [ ] **CatBoost** ← must know: categorical features, GPU
+- [ ] **scikit-learn** - Pipeline, ColumnTransformer, GridSearch
+- [ ] **CatBoost** - must know: categorical features, GPU
 - [ ] **XGBoost / LightGBM**
-- [ ] **Optuna** — hyperparameter tuning
-- [ ] **SHAP / LIME** — interpretability
+- [ ] **Optuna** - hyperparameter tuning
+- [ ] **SHAP / LIME** - interpretability
 - [ ] **MLflow** (model registry)
 - [ ] **Feature engineering**: target/mean encoding, datetime features
 
 ---
 
-## 🧪 Validation
+## Validation
 
 - [ ] Train / val / test split, holdout
 - [ ] K-Fold, Stratified, GroupKFold, TimeSeriesSplit
-- [ ] Data leakage — how to catch it
+- [ ] Data leakage - how to catch it
 - [ ] Imbalanced classes (SMOTE, class weights)
 
 ---
 
-## 📚 Resources
+## Year project. Who gets a call?
+
+The team can call 100 customers per day. Compare a longest-since-purchase rule, logistic regression and CatBoost on the [chapter 3 dataset](03_data.md).
+
+1. Split by time. Every training label must be available when validation begins. Apply the same rule between validation and test.
+2. Fit transformations inside each training fold. Check calibration if using probabilities.
+3. Compare daily Precision@100. If 37 of the top 100 customers churn, the score is 0.37. Track call costs separately.
+4. Tune the cutoff on validation. If more than 100 qualify, take the 100 highest risks. Freeze the policy and report test results for new and returning customers.
+
+Churn risk and the effect of a call are different quantities. Estimate the latter in a [controlled experiment](02_math.md).
+
+[Common pitfalls](https://scikit-learn.org/stable/common_pitfalls.html) / [Threshold selection](https://scikit-learn.org/stable/modules/classification_threshold.html)
+
+---
+
+## Resources
 
 | Resource | Level |
 |---|:---:|
-| 🥇 [Yandex School of Data Analysis ML Handbook](https://education.yandex.ru/handbook/ml) — **main Russian-language book** | ⭐⭐⭐ |
+| 🥇 [Yandex School of Data Analysis ML Handbook](https://education.yandex.ru/handbook/ml) - **main Russian-language book** | ⭐⭐⭐ |
 | 🥇 [ODS course mlcourse.ai](https://mlcourse.ai) by Yury Kashnitsky | ⭐⭐ |
-| 📘 "Hands-On ML" — Aurélien Géron | ⭐⭐ |
-| 🎥 [karpov.courses — Simulator ML](https://karpov.courses/simulator-ml) | ⭐⭐ |
-| 🎥 [DLS MIPT — Classical ML](https://dls.samcs.ru/) | ⭐⭐ |
+| 📘 "Hands-On ML" - Aurélien Géron | ⭐⭐ |
+| 🎥 [karpov.courses - Simulator ML](https://karpov.courses/simulator-ml) | ⭐⭐ |
+| 🎥 [DLS MIPT - Classical ML](https://dls.samcs.ru/) | ⭐⭐ |
 | 🏆 [Kaggle Learn](https://www.kaggle.com/learn) | ⭐ |
 
 ---
 
-## ✅ Checkpoint projects
+## Checkpoint projects
 
-1. **Kaggle competition** — get a Bronze medal (Top 10%) in any tabular competition.
-2. **Own project**: for example customer churn prediction / credit scoring / demand forecasting. Full pipeline: EDA → features → CatBoost → SHAP → REST API.
+1. **Kaggle** (optional). Explain any gap between local validation and the leaderboard.
+2. **Own project**: for example customer churn prediction / credit scoring / demand forecasting. Full pipeline: EDA >> features >> CatBoost >> SHAP >> REST API.
 
 ---
 
 <!-- nav -->
-← Back: [🗄️ 3. Data Engineering for ML](03_data.md) · [Contents](../../README.en.md) · Next: [🧠 5. Deep Learning](05_deep_learning.md) →
+Back - [🗄️ 3. Data Engineering for ML](03_data.md) / [Contents](../../README.en.md) / Next - [🧠 5. Deep Learning](05_deep_learning.md)

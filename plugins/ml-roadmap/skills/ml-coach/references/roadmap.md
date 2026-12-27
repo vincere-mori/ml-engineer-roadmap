@@ -19,6 +19,12 @@ Files live in `docs/ru/` and `docs/en/` with the same names. Raw URL pattern:
 | 10 | Projects | `10_projects.md` | What makes a pet project strong, project ideas by level, README template | ongoing |
 | 11 | Resources | `11_resources.md` | Courses, books (with legal free versions), channels, conferences | - |
 
+## 2027 project track
+
+For a hands-on plan, reuse the churn prediction case across chapters. Start with deduplicated events (1), separate the effect of outreach from churn risk (2), build features as of midnight (3) and evaluate a daily list of up to 100 customers (4). Then release a versioned model (7), rehearse a missing batch (8) and publish the evidence (10).
+
+Adapt the project to the learner's target role. For deep learning, use the profiling exercise in 5. For LLM systems, use the retrieval and generation comparison in 6. A competition medal is optional.
+
 ## Rough level expectations
 
 - **Intern**: sections 1, 2, 4 at level 2; knows what 5 and 6 are about.

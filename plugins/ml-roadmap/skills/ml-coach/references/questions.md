@@ -53,6 +53,9 @@ Levels: **J** = Junior, **M** = Middle, **S** = Senior. "Key points" is what a s
 - **S** Online features for real-time inference: architecture and failure modes.
   Key points: streaming (Kafka, Flink), online store (Redis etc.), training-serving skew, freshness SLA, backfills, fallback defaults.
 
+- **J** A purchase happened yesterday but arrived at noon today. Does it belong in this morning's churn features?
+  Key points: distinguish event time and availability time, reproduce what was known at prediction, test a late row and a replayed duplicate.
+
 ## 4. Classical ML
 
 - **J** Bias-variance trade-off with an example of each failure.
@@ -74,6 +77,9 @@ Levels: **J** = Junior, **M** = Middle, **S** = Senior. "Key points" is what a s
 - **M** How does ALS for implicit feedback work, and how do you evaluate a recommender offline?
   Key points: matrix factorization, alternating least squares, confidence weights; time split; Recall@K, NDCG@K; popularity baseline; coverage.
 
+- **M** A retention team can call at most 100 users per day. Does higher ROC-AUC guarantee a better call list?
+  Key points: compare daily Precision@100 on future periods, choose the cutoff on validation, respect capacity, distinguish high risk from incremental impact using a control group.
+
 ## 5. Deep Learning
 
 - **J** Walk through backprop for a 2-layer MLP.
@@ -90,6 +96,9 @@ Levels: **J** = Junior, **M** = Middle, **S** = Senior. "Key points" is what a s
   Key points: speed and memory with bf16/fp16; numerical issues; compile graph breaks, recompilation with dynamic shapes.
 - **S** How does DDP work? When do you need FSDP / ZeRO instead?
   Key points: each GPU full model copy, all-reduce gradients; model does not fit on one GPU → shard params/grads/optimizer states; communication overhead.
+
+- **M** GPU utilization drops during training. What would you profile first?
+  Key points: steady-state trace after warm-up, loader stalls, transfers, kernel time, memory, change one parameter and check both throughput and validation quality.
 
 ## 6. Modern AI (NLP, LLM, RAG)
 
@@ -114,6 +123,9 @@ Levels: **J** = Junior, **M** = Middle, **S** = Senior. "Key points" is what a s
 - **M** What is MCP and how does tool calling work under the hood?
   Key points: model outputs a structured call, runtime executes, result goes back to context; MCP standardizes how tools/resources are exposed to agents; security risks like prompt injection.
 
+- **M** Retrieval Hit@3 improved but support escalations increased. What would you measure next?
+  Key points: same queries and corpus versions, truncation after retrieval, oracle-context run, correctness and abstention by slice, conflicting documents.
+
 ## 7. MLOps
 
 - **J** Why a multi-stage Docker build? How do you keep an ML image small?
@@ -128,6 +140,9 @@ Levels: **J** = Junior, **M** = Middle, **S** = Senior. "Key points" is what a s
   Key points: different feature code paths; shared feature definitions / feature store; logging served features; consistency checks.
 - **S** Design CI/CD for a model that retrains weekly.
   Key points: data validation, training pipeline, evaluation gates vs current prod model, registry, staged rollout, rollback, monitoring, reproducibility.
+
+- **S** A scoring service has healthy latency but 70% of customers now have no recent orders. Labels arrive next month. Should you roll back?
+  Key points: check ingestion freshness, partitions and joins, score old and new models on the same snapshot, pause unsafe batches, correct the faulty component, replay idempotently and evaluate mature cohorts later.
 
 ## 8. ML System Design
 

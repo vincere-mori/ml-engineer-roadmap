@@ -1,46 +1,56 @@
 # 🎯 10. Pet Projects and Portfolio
 
-> [📋 Contents](../../README.en.md) · [🇷🇺 Русский](../ru/10_projects.md)
+> [📋 Contents](../../README.en.md) / [🇷🇺 Русский](../ru/10_projects.md)
 
-> 2–3 **strong** GitHub projects do more for an offer than 10 YouTube tutorials. Quality > quantity.
+> Choose a project you can reproduce and explain. Show a decision that changed after an experiment.
 
 ---
 
 ## 🏆 What Makes a Project Strong
 
 - ✅ **Real problem**, not an "MNIST classification" tutorial
-- ✅ Full cycle: **data → model → deploy → monitoring**
+- ✅ Full cycle: **data >> model >> deploy >> monitoring**
 - ✅ Clean code: typing, tests, lint, CI
 - ✅ Documentation: **README with an architecture diagram**
 - ✅ Metrics and comparison with baseline
 - ✅ Demo: video / Telegram bot / hosted service
-- ✅ **Reproducibility** (`docker-compose up`)
+- ✅ **Reproducibility** (`docker compose up`)
 
 ---
 
 ## 💡 Project Ideas: Junior to Middle
 
 ### 🟢 Starter level (1–2 projects during Classical ML)
-1. **Apartment price prediction in your city** — CIAN/Avito parsing → CatBoost → SHAP → FastAPI
-2. **Resume classifier** — infer candidate grade from vacancy text via hh.ru API
-3. **Churn prediction** on an open dataset → MLflow + Airflow for retraining
+1. **Apartment price prediction in your city** - CIAN/Avito parsing >> CatBoost >> SHAP >> FastAPI
+2. **Job classifier** - predict the specialization from responsibilities without seeing the title.
+3. **Churn prediction** on an open dataset >> MLflow + Airflow for retraining
 
 ### 🟡 Middle level (Deep Learning)
 4. **CV classification / detection** on your own dataset: plant species, road signs, etc.
 5. **NLP review classification** in Russian with RuBERT fine-tuning
 6. **Your own nanoGPT** trained on a Russian literature corpus, with process notes in README
 
-### 🔴 "They will consider you for Middle" level
-7. **🔥 RAG bot over your own domain knowledge base** — Qdrant + GigaChat/YandexGPT + Telegram
-8. **🔥 Recommender** for anime/movies/books — two-tower + ANN (FAISS) + A/B simulation
-9. **🔥 End-to-end MLOps platform** — model + DVC + MLflow + k8s + Prometheus + Evidently
+### 🔴 Multi-component projects
+7. **🔥 RAG bot over your own domain knowledge base** - Qdrant + GigaChat/YandexGPT + Telegram
+8. **🔥 Recommender** for anime/movies/books - two-tower + ANN (FAISS) + A/B simulation
+9. **🔥 End-to-end MLOps platform** - model + DVC + MLflow + k8s + Prometheus + Evidently
 10. **🔥 Fine-tune an open LLM (Qwen3 / T-Pro / GigaChat 3) through LoRA** for a concrete task + vLLM serving + your own eval set
-11. **🔥 Agent with MCP tools** — e.g. an assistant over your own DB or API, with Langfuse tracing and quality evaluation
+11. **🔥 Agent with MCP tools** - e.g. an assistant over your own DB or API, with Langfuse tracing and quality evaluation
 
 ### 🤖 Robotics + ML, if the area is interesting
 12. **RL agent** for a manipulator in simulation (Isaac Sim / MuJoCo)
 13. **Robot CV**: detection + tracking + grasp prediction
-14. **VLA (Vision-Language-Action)** — fine-tune an open VLA (OpenVLA, π0 / LeRobot) in simulation
+14. **VLA (Vision-Language-Action)** - fine-tune an open VLA (OpenVLA, π0 / LeRobot) in simulation
+
+---
+
+## Assemble the churn project
+
+1. Build an [event log](01_foundations.md) and [point-in-time features](03_data.md). Include a late-data test.
+2. [Compare with a simple rule](04_classical_ml.md). Record Precision@100 by date and call counts. Evaluate [the intervention](02_math.md) separately.
+3. [Release a model](07_mlops.md) and [simulate a batch failure](08_system_design.md). Save the reproduction command and recovery result.
+
+The table below contains illustrative numbers. Replace them with measurements and report the test period, sample size and load.
 
 ---
 
@@ -55,7 +65,7 @@
 …
 
 ## 🏗️ Architecture
-[architecture diagram — mermaid or image]
+[architecture diagram - mermaid or image]
 
 ## 📊 Results
 | Metric | Baseline | My model |
@@ -65,7 +75,7 @@
 
 ## 🚀 Run
 ```bash
-docker-compose up
+docker compose up
 ```
 
 ## 🧰 Stack
@@ -81,8 +91,7 @@ Python, PyTorch, FastAPI, Docker, …
 
 ## 🏆 Kaggle / Competitions
 
-- 🥉 **Bronze** in tabular data — realistic goal in 2–3 months
-- 🥈 Silver — already a strong Middle-level signal
+- Save your validation design, compare local and final scores and explain one failed hypothesis. Include a medal on your resume if you earned one.
 - Russian analogues: **AI Journey Contest** (Sber), **Yandex Cup** (ML track), **DataFest** competitions
 
 ---
@@ -98,4 +107,4 @@ Python, PyTorch, FastAPI, Docker, …
 ---
 
 <!-- nav -->
-← Back: [💼 9. Career in the Russian Market](09_career.md) · [Contents](../../README.en.md) · Next: [📖 11. Resources, Mostly RU](11_resources.md) →
+Back - [💼 9. Career in the Russian Market](09_career.md) / [Contents](../../README.en.md) / Next - [📖 11. Free courses and books](11_resources.md)

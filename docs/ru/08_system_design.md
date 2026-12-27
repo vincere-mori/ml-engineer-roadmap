@@ -1,17 +1,17 @@
 # 🏗️ 8. ML System Design
 
-> [📋 Оглавление](../../README.md) · [🇬🇧 English](../en/08_system_design.md)
+> [📋 Оглавление](../../README.md) / [Бесплатные материалы](11_resources.md) / [English](../en/08_system_design.md)
 
-> **Секция собеседования**, которая чаще всего отделяет Junior от Middle, а Middle от Senior. В Yandex/T-Bank/Avito — обязательная.
+> Выбери один кейс. За 30 минут опиши данные, метрику и поведение системы при сбое.
 
 ---
 
-## 🧩 Фреймворк ответа
+## Фреймворк ответа
 
 1. **Уточни задачу** (clarification): какие метрики бизнеса/ML, нагрузка, SLA, ограничения
-2. **Метрики**: бизнес → продуктовые → ML offline → ML online
+2. **Метрики**: бизнес >> продуктовые >> ML offline >> ML online
 3. **Данные**: источники, объём, разметка, лейблинг, GDPR/152-ФЗ
-4. **Baseline → итерации**: от простого к сложному
+4. **Baseline >> итерации**: от простого к сложному
 5. **Фичи**: feature engineering, feature store
 6. **Модель**: кандидаты, выбор, валидация
 7. **Inference**: latency, batching, caching, GPU/CPU
@@ -21,9 +21,9 @@
 
 ---
 
-## 🎯 Типовые кейсы (надо разобрать!)
+## Типовые кейсы
 
-| Кейс | Где спрашивают |
+| Кейс | Примеры продуктов и команд |
 |---|---|
 | 📺 **Рекомендации видео/товаров** | Yandex (Кинопоиск), VK Clips, Wildberries, Ozon |
 | 🔎 **Поиск / ранжирование** | Yandex Search, Avito, Wildberries |
@@ -37,27 +37,40 @@
 
 ---
 
-## 📚 Ресурсы
+## Проект на год. Сбой в утренней выгрузке
+
+В 09:00 нужно передать операторам 100 клиентов. Обычно у 4% клиентов нет заказов за неделю, сегодня таких 70%. Сервис отвечает быстро. Метки оттока появятся через месяц.
+
+1. Проверь, когда загрузился последний раздел таблицы. Сверь число заказов и уникальных клиентов с источником до и после JOIN.
+2. Определи, какие регионы затронуты. Сравни результаты старой и новой модели на одном снимке признаков.
+3. Если сломаны данные, приостанови выдачу и пересобери витрину. Если проблема только в новой модели, верни проверенную версию.
+4. Повтори расчёт с тем же идентификатором партии. Проверь, что повтор не породил дубли звонков.
+
+На собеседовании объясни, зачем здесь пакетный расчёт и в каком случае понадобится онлайн-сервис.
+
+---
+
+## Ресурсы
 
 | Ресурс | Уровень |
 |---|:---:|
-| 🥇 «Machine Learning System Design Interview» — Ali Aminian, Alex Xu | ⭐⭐⭐ |
-| 🥇 «Machine Learning System Design» — Валерий Бабушкин, Арсений Кравченко (RU: «Машинное обучение. Проектирование систем от идеи до реализации») | ⭐⭐⭐ |
-| 🥇 [karpov.courses — ML System Design](https://karpov.courses/ml-system-design) | ⭐⭐⭐ |
-| 📘 «Designing ML Systems» — Chip Huyen | ⭐⭐⭐ |
-| 📚 [Eugene Yan — applied-ml](https://github.com/eugeneyan/applied-ml) — кейсы from FAANG | ⭐⭐⭐ |
+| 🥇 «Machine Learning System Design Interview» - Ali Aminian, Alex Xu | ⭐⭐⭐ |
+| 🥇 «Machine Learning System Design» - Валерий Бабушкин, Арсений Кравченко (RU: «Машинное обучение. Проектирование систем от идеи до реализации») | ⭐⭐⭐ |
+| 📚 [Production ML systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | ⭐⭐ |
+| 📘 «Designing ML Systems» - Chip Huyen | ⭐⭐⭐ |
+| 📚 [Eugene Yan - applied-ml](https://github.com/eugeneyan/applied-ml) - кейсы from FAANG | ⭐⭐⭐ |
 | 🎥 Записи ML Trainings от Yandex | ⭐⭐ |
 
 ---
 
-## ✅ Что должен уметь
+## Что должен уметь
 
 - За 60 минут спроектировать **рекомендательную систему** для маркетплейса.
-- Объяснить, почему **two-tower** — почти всегда первый кандидат для retrieval.
+- Объяснить, почему **two-tower** - почти всегда первый кандидат для retrieval.
 - Сравнить **online learning vs batch retraining** под кейс.
-- Рассчитать **бюджет latency** end-to-end (DB → feature → model → response).
+- Рассчитать **бюджет latency** end-to-end (DB >> feature >> model >> response).
 
 ---
 
 <!-- nav -->
-← Назад: [⚙️ 7. MLOps & Production](07_mlops.md) · [Оглавление](../../README.md) · Далее: [💼 9. Карьера на российском рынке](09_career.md) →
+Назад - [⚙️ 7. MLOps & Production](07_mlops.md) / [Оглавление](../../README.md) / Далее - [💼 9. Карьера на российском рынке](09_career.md)
