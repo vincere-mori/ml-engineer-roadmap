@@ -1,90 +1,51 @@
-# 🧠 5. Deep Learning
+# 5. Нейросети на PyTorch
 
-> [📋 Оглавление](../../README.md) / [Бесплатные материалы](11_resources.md) / [English](../en/05_deep_learning.md)
+[Маршрут](../../README.md) / [Практикум](../../lab/README.md) / [Книги](11_resources.md#бесплатные-книги) / [English](../en/05_deep_learning.md)
 
-> Первый шаг - цикл обучения на PyTorch. Выбери одну архитектуру под задачу. Распределённое обучение оставь на потом.
+В [практикуме](../../lab/digits.py) уже есть модель с пятью ошибками на 360 рисунках. Попробуй обучить небольшую сеть на тех же данных. Здесь особенно полезно разобраться, почему обучение иногда стоит на месте.
 
----
+## Сначала один батч
 
-## Теория
+У изображения 64 пикселя, у задачи десять классов. Для первой попытки хватит двух линейных слоёв. В [блокноте Colab](notebooks.md) выполни ячейки до разбиения данных включительно. В отдельной ячейке ниже используй полученные `x_train` и `y_train`. При локальном запуске нужен [PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html).
 
-- [ ] Полносвязная сеть, прямой/обратный проход
-- [ ] **Backpropagation** - вывести руками
-- [ ] Функции активации: ReLU, GELU, SiLU, sigmoid, tanh, softmax
-- [ ] Loss-функции: MSE, BCE, CrossEntropy, focal, contrastive
-- [ ] Оптимизаторы: SGD, Momentum, Adam, AdamW, Lion
-- [ ] Регуляризация: dropout, batch/layer norm, weight decay, label smoothing
-- [ ] Инициализация весов (Xavier, He)
-- [ ] Vanishing / exploding gradients
+```python
+import torch
+from torch import nn
 
----
+torch.manual_seed(127)
+x = torch.tensor(x_train[:32], dtype=torch.float32) / 16
+y = torch.tensor(y_train[:32], dtype=torch.long)
 
-## Архитектуры
+model = nn.Sequential(nn.Linear(64, 64), nn.ReLU(), nn.Linear(64, 10))
+optimizer = torch.optim.AdamW(model.parameters(), lr=0.01)
+loss_fn = nn.CrossEntropyLoss()
 
-### Computer Vision
-- [ ] CNN: свёртки, пулинг, receptive field
-- [ ] LeNet >> AlexNet >> VGG >> ResNet >> EfficientNet
-- [ ] Detection: YOLO, Faster R-CNN, DETR
-- [ ] Segmentation: U-Net, Mask R-CNN
-- [ ] Vision Transformer (ViT), Swin
+for step in range(100):
+    optimizer.zero_grad()
+    logits = model(x)
+    loss = loss_fn(logits, y)
+    loss.backward()
+    optimizer.step()
+    if step % 20 == 0:
+        print(step, loss.item())
+```
 
-### Sequences
-- [ ] RNN, LSTM, GRU (для исторического контекста)
-- [ ] Seq2Seq, Attention
-- [ ] **Transformer** - главное (см. след. раздел)
+На шаге 0 в этом запуске значение функции потерь было 2,299, на шаге 80 оно снизилось до 0,0017. Сеть видит одни и те же 32 примера. Здесь снижение ошибки говорит о том, что параметры меняются. Судить по этому числу о качестве на новых цифрах рано.
 
-### Generative
-- [ ] Autoencoder, VAE
-- [ ] GAN, WGAN, StyleGAN
-- [ ] Diffusion (DDPM, Stable Diffusion, Kandinsky от Сбера)
+Если ошибка не убывает, проверь форму `logits` (32 строки, 10 столбцов), порядок меток и величину градиента первого слоя. В `CrossEntropyLoss` передавай выход последнего линейного слоя без дополнительного softmax.
 
----
+## Теперь весь набор
 
-## PyTorch стек
+Выдели валидацию из обучающих данных и собери `DataLoader`. Сохраняй веса по лучшей валидации. Для оценки вызови `model.eval()` и используй `torch.inference_mode()`. Первый вызов меняет поведение таких слоёв, как dropout, второй отключает расчёт градиентов.
 
-- [ ] **PyTorch** - `nn.Module`, autograd, custom datasets, DataLoader
-- [ ] **PyTorch Lightning** - для чистого кода
-- [ ] **Hugging Face Transformers / Datasets / Accelerate**
-- [ ] **timm** - pretrained CV модели
-- [ ] **Albumentations** - аугментации (оригинальный репозиторий в архиве с 2025, развитие в AlbumentationsX под AGPL; альтернатива `torchvision.transforms.v2`)
-- [ ] **Weights & Biases** / **TensorBoard** - логирование
-- [ ] Mixed precision (`torch.amp`), `torch.compile`
-- [ ] Distributed training (DDP)
-- [ ] Профилирование GPU
+Загрузи сохранённые веса в новую сеть. Сверь прогнозы на одном батче. Для возобновления прерванного обучения сохрани также состояние оптимизатора и номер эпохи.
+
+## Когда нужен GPU
+
+На маленьких рисунках попробуй CPU. Для большого набора измерь, сколько времени уходит на чтение, передачу батча и шаг модели. Если обучение ждёт чтения файлов, начни с загрузчика. В [Google Colab](notebooks.md) сохраняй контрольные точки вне временной машины.
+
+[PyTorch с нуля](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) / [Профилировщик](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) / [Dive into Deep Learning](https://d2l.ai/) / [Deep Learning School](https://dls.samcs.ru/)
 
 ---
 
-## Практика. Почему обучение тормозит
-
-- [ ] Проверь цикл обучения на одном батче. Убедись, что loss падает, а в режиме оценки градиенты не накапливаются.
-- [ ] Через [PyTorch Profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) сравни время загрузки данных, прямого и обратного прохода.
-- [ ] Меняй по одному параметру. После прогрева запиши примеры в секунду, пиковую память и метрику на валидации. Сохрани конфигурацию лучшего запуска.
-
----
-
-## Ресурсы
-
-| Ресурс | Уровень |
-|---|:---:|
-| 🥇 [Deep Learning School МФТИ](https://dls.samcs.ru/) - **топ на русском** | ⭐⭐ |
-| 🥇 [ШАД - Deep Learning Handbook](https://education.yandex.ru/handbook/ml) | ⭐⭐⭐ |
-| 🎥 [Stanford CS231n](http://cs231n.stanford.edu/) - CV | ⭐⭐⭐ |
-| 🎥 [Stanford CS224n](https://web.stanford.edu/class/cs224n/) - NLP | ⭐⭐⭐ |
-| 📘 «Deep Learning» - Goodfellow ([бесплатно онлайн](https://www.deeplearningbook.org/), RU: «Глубокое обучение») | ⭐⭐⭐ |
-| 📘 «Deep Learning: Foundations and Concepts» - Bishop, 2024 ([бесплатно онлайн](https://www.bishopbook.com/)) | ⭐⭐⭐ |
-| 📘 [«Dive into Deep Learning»](https://d2l.ai/) - бесплатно, с кодом на PyTorch | ⭐⭐ |
-| 🎥 [karpov.courses - DL](https://karpov.courses/) | ⭐⭐ |
-| 🎥 Andrej Karpathy - Neural Networks: Zero to Hero | ⭐⭐⭐ |
-
----
-
-## Контрольные проекты
-
-1. С нуля написать **MLP + backprop без autograd** (numpy).
-2. Обучить **ResNet-like модель** на CIFAR-100, выжать максимум через аугментации.
-3. **Fine-tune** предобученной модели под свою задачу + деплой через FastAPI.
-
----
-
-<!-- nav -->
-Назад - [🤖 4. Classical ML](04_classical_ml.md) / [Оглавление](../../README.md) / Далее - [💬 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md)
+[4. Как сравнивать модели](04_classical_ml.md) / [К главам](../../README.md#разделы) / [6. Поиск и языковые модели](06_modern_ai.md)
