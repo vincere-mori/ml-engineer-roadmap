@@ -1,53 +1,37 @@
-# 📊 My progress
+# Experiment log
 
-[Русский](PROGRESS.md) / **English**
+[Chapters](README.en.md#sections) / [Русский](PROGRESS.md)
 
-> This is a template. Fork the repo and keep your log right here, in your fork. Every couple of weeks sit down and write a couple of lines: what you did and what's next. Sounds boring, but half a year later it's nice to scroll back and see how far you've come.
->
-> After a [practice interview](interview/interview.md), write down one question you found difficult and what you would do differently next time.
+Keep a copy in your project. Write enough to remember why you kept a change or decided against it.
 
----
+## Example
 
-## 🎯 Current goal
+The store can call 100 customers. I wanted to know if adding purchase count to time since last order would improve the shortlist. I used the [simulated store data](lab/README.en.md#2-churn-prediction) and counted customers who made no purchase in the following 30 days.
 
-> _What I want to get done this month:_
+| Date | Recency rule | Model using groups |
+| --- | ---: | ---: |
+| Day 130, validation | 64/100 | 62/100 |
+| Day 180, test | 70/100 | 67/100 |
 
----
+I'd keep the rule for now. The model ties customers who last ordered 15 and 80 days ago if their order counts are the same. Next I'd inspect ties around position 100. I'd reserve a new date for evaluating any change.
 
-## 📅 Log
+## My experiment
 
-| Date | What I did | What's next |
-|---|---|---|
-| _YYYY-MM-DD_ | _Forked the repo, read the roadmap_ | _Start section 1 (Foundations)_ |
-|  |  |  |
+| Question | Notes |
+| --- | --- |
+| What decision am I trying to improve? | |
+| Which data, cutoff and code revision did I use? | |
+| What did I change compared with the baseline? | |
+| How did the validation and final results differ? | |
+| Which example got worse? | |
+| What will I keep, and what will I test next? | |
 
----
+## Before sharing
 
-## ✅ Sections checklist
+- [ ] Run the documented command in a [clean environment](docs/en/07_mlops.md#a-clean-run).
+- [ ] Check that the input snapshot and split can be recovered.
+- [ ] Include a failure case and your reason for choosing the final method.
 
-- [ ] 1. Foundations (Python, algorithms, CS)
-- [ ] 2. Math for ML
-- [ ] 3. Data Engineering for ML
-- [ ] 4. Classical ML
-- [ ] 5. Deep Learning
-- [ ] 6. Modern AI (NLP/LLM/RAG)
-- [ ] 7. MLOps & Production
-- [ ] 8. ML System Design
-- [ ] 9. Career in the Russian market
-- [ ] 10. Reproducible project with a baseline comparison
-- [ ] 11. Resources for remaining gaps
+After a [practice interview](interview/interview.md), record one question you'd answer differently next time.
 
-## 2027 project
-
-| Stage | What to check | Evidence |
-| --- | --- | --- |
-| Data | New events leave historical features unchanged | |
-| Model | Explain the threshold choice and mistakes | |
-| Release | Measure p95 and error rate under load | |
-| Recovery | Reference requests pass after rollback | |
-
-## Interview preparation
-
-- [ ] Pick relevant roles and map their requirements to projects
-- [ ] Run a mock interview and record weak areas
-- [ ] Revisit difficult questions a week later
+[Back to the portfolio project](docs/en/10_projects.md)

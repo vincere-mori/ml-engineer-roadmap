@@ -1,94 +1,69 @@
-# 🧠 5. Deep Learning
+# 5. Training a neural network
 
-[Chapter 5 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/05_deep_learning.md)
+Chapter 5 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/05_deep_learning.md)
 
-> **Exercise**  |  [Find the training bottleneck](#practice-debugging-slow-training)
+> **Exercise**
+>
+> [Fit a network to 32 images](#one-batch-in-pytorch)
 
-> Write one PyTorch training loop. Choose an architecture for your task and defer distributed training.
+For your first PyTorch run, try to make a small network memorize 32 examples. If it can't do that, you'd rather find out now than after a long training run.
 
----
+A **batch** is a group of examples the model processes together. Each digit has 64 pixel values. The network gives each image ten scores, one for every possible digit. For a quick introduction to tensors, see [PyTorch Basics](https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html).
 
-## Theory
+## One batch in PyTorch
 
-- [ ] Fully connected network, forward/backward pass
-- [ ] **Backpropagation** - derive it by hand
-- [ ] Activation functions: ReLU, GELU, SiLU, sigmoid, tanh, softmax
-- [ ] Loss functions: MSE, BCE, CrossEntropy, focal, contrastive
-- [ ] Optimizers: SGD, Momentum, Adam, AdamW, Lion
-- [ ] Regularization: dropout, batch/layer norm, weight decay, label smoothing
-- [ ] Weight initialization (Xavier, He)
-- [ ] Vanishing / exploding gradients
+1. Open the [digit notebook in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb). Run the imports and the cell under **Split the data once**. A CPU is enough.
+2. Check that the sizes are `(1437, 360)`. The training examples and labels are now in `x_train` and `y_train`.
+3. Insert a code cell just below the split, paste this loop and run it. If you're working locally, install [PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) in the notebook environment first.
 
----
+```python
+import torch
+from torch import nn
 
-## Architectures
+torch.manual_seed(127)
+x = torch.tensor(x_train[:32], dtype=torch.float32) / 16
+y = torch.tensor(y_train[:32], dtype=torch.long)
 
-### Computer Vision
-- [ ] CNN: convolutions, pooling, receptive field
-- [ ] LeNet >> AlexNet >> VGG >> ResNet >> EfficientNet
-- [ ] Detection: YOLO, Faster R-CNN, DETR
-- [ ] Segmentation: U-Net, Mask R-CNN
-- [ ] Vision Transformer (ViT), Swin
+model = nn.Sequential(nn.Linear(64, 64), nn.ReLU(), nn.Linear(64, 10))
+optimizer = torch.optim.AdamW(model.parameters(), lr=0.01)
+loss_fn = nn.CrossEntropyLoss()
 
-### Sequences
-- [ ] RNN, LSTM, GRU (for historical context)
-- [ ] Seq2Seq, Attention
-- [ ] **Transformer** - main topic; see next section
+for step in range(100):
+    optimizer.zero_grad()
+    logits = model(x)
+    loss = loss_fn(logits, y)
+    loss.backward()
+    optimizer.step()
+    if step % 20 == 0:
+        print(step, loss.item())
+```
 
-### Generative
-- [ ] Autoencoder, VAE
-- [ ] GAN, WGAN, StyleGAN
-- [ ] Diffusion (DDPM, Stable Diffusion, Kandinsky by Sber)
+The loss went from about 2.299 at step 0 to 0.0017 at step 80 in our run. The network saw the same 32 images every time. To see whether it recognizes new handwriting, we'll need images it hasn't seen.
 
----
+<details>
+<summary><strong>My loss stays flat. Where do I look?</strong></summary>
 
-## PyTorch stack
+Print `logits.shape`. Expect 32 rows and ten columns. Check that the labels still line up with the images. Pass the raw scores to `CrossEntropyLoss`. It already handles the transformation you need.
 
-- [ ] **PyTorch** - `nn.Module`, autograd, custom datasets, DataLoader
-- [ ] **PyTorch Lightning** - cleaner code
-- [ ] **Hugging Face Transformers / Datasets / Accelerate**
-- [ ] **timm** - pretrained CV models
-- [ ] **Albumentations** - augmentations (original repo archived in 2025, continued as AlbumentationsX under AGPL; alternative: `torchvision.transforms.v2`)
-- [ ] **Weights & Biases** / **TensorBoard** - logging
-- [ ] Mixed precision (`torch.amp`), `torch.compile`
-- [ ] Distributed training (DDP)
-- [ ] GPU profiling
+After `loss.backward()`, inspect `model[0].weight.grad.norm()`. If the gradients are missing, check that the loss still depends on the model's output and that you haven't detached the tensor.
 
----
+</details>
 
-## Practice. Debugging slow training
+## Train on more images
 
-- [ ] Run the loop on one batch. Check that loss drops and that evaluation does not accumulate gradients.
-- [ ] Compare loading, forward and backward time in the [PyTorch Profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html).
-- [ ] Change one setting per run. After warm-up, report examples per second, peak memory and validation score. Save the best configuration.
+Reserve validation images from the training set. A `Dataset` supplies examples and a `DataLoader` groups them into batches. Keep the weights with the best validation result. Use `model.eval()` to change how layers such as dropout behave and `torch.inference_mode()` to skip gradient tracking during evaluation.
 
----
+Reload the weights into a fresh model. Do you get the same predictions for one batch? To resume training after an interruption, save the optimizer state and epoch too.
 
-## Resources
+## When to use a GPU
 
-| Resource | Level |
-|---|:---:|
-| 🥇 [Deep Learning School MIPT](https://dls.samcs.ru/) - **top Russian-language course** | ⭐⭐ |
-| 🥇 [Yandex School of Data Analysis - Deep Learning Handbook](https://education.yandex.ru/handbook/ml) | ⭐⭐⭐ |
-| 🎥 [Stanford CS231n](http://cs231n.stanford.edu/) - CV | ⭐⭐⭐ |
-| 🎥 [Stanford CS224n](https://web.stanford.edu/class/cs224n/) - NLP | ⭐⭐⭐ |
-| 📘 "Deep Learning" - Goodfellow ([free online](https://www.deeplearningbook.org/)) | ⭐⭐⭐ |
-| 📘 "Deep Learning: Foundations and Concepts" - Bishop, 2024 ([free online](https://www.bishopbook.com/)) | ⭐⭐⭐ |
-| 📘 ["Dive into Deep Learning"](https://d2l.ai/) - free, PyTorch code | ⭐⭐ |
-| 🎥 [karpov.courses - DL](https://karpov.courses/) | ⭐⭐ |
-| 🎥 Andrej Karpathy - Neural Networks: Zero to Hero | ⭐⭐⭐ |
+Time one batch. If most of the time goes into opening files, a faster GPU will still be waiting for data. The [PyTorch profiler](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) helps separate loading, transfers and computation. In Colab, save checkpoints outside the temporary runtime.
 
----
-
-## Checkpoint projects
-
-1. Write **MLP + backprop without autograd** from scratch in NumPy.
-2. Train a **ResNet-like model** on CIFAR-100 and squeeze performance through augmentations.
-3. **Fine-tune** a pretrained model for your own task + deploy through FastAPI.
+Try [fast.ai](https://course.fast.ai/Lessons/lesson1.html) for a first image project or [Dive into Deep Learning](https://d2l.ai/) for more training loops.
 
 ---
 
 > [!TIP]
-> **[Go to chapter 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md)**
+> **[Go to chapter 6. Search and language models](06_modern_ai.md)**
 
 [Back](04_classical_ml.md) / [All chapters](../../README.en.md#sections)

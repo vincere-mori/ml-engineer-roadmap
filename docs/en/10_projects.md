@@ -1,110 +1,85 @@
-# 🎯 10. Pet Projects and Portfolio
+# 10. A portfolio project
 
-[Chapter 10 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/10_projects.md)
+Chapter 10 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/10_projects.md)
 
-> **Exercise**  |  [Package the churn project](#assemble-the-churn-project)
+> **Exercise**
+>
+> [Predict tomorrow's bike rentals](#forecast-the-next-day)
 
-> Choose a project you can reproduce and explain. Show a decision that changed after an experiment.
+A bike rental operator wants tomorrow's trip count by the end of today. A simple forecast for next Monday is the number of rides last Monday. Before training a model, find out how often that rule gets you into trouble.
 
----
+## Forecast the next day
 
-## 🏆 What Makes a Project Strong
+Open a fresh [Colab notebook](https://colab.research.google.com/) or use Python with pandas. This first cell reads `day.csv` directly from the [UCI Bike Sharing dataset](https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset). It contains 731 daily observations from Washington, D.C., in 2011 and 2012.
 
-- ✅ **Real problem**, not an "MNIST classification" tutorial
-- ✅ Full cycle: **data >> model >> deploy >> monitoring**
-- ✅ Clean code: typing, tests, lint, CI
-- ✅ Documentation: **README with an architecture diagram**
-- ✅ Metrics and comparison with baseline
-- ✅ Demo: video / Telegram bot / hosted service
-- ✅ **Reproducibility** (`docker compose up`)
+```python
+from urllib.request import urlopen
+from zipfile import ZipFile
+from io import BytesIO
+import pandas as pd
 
----
+url = "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip"
+with urlopen(url, timeout=30) as response:
+    archive = ZipFile(BytesIO(response.read()))
 
-## 💡 Project Ideas: Junior to Middle
+with archive.open("day.csv") as file:
+    rides = pd.read_csv(file, parse_dates=["dteday"])
 
-### 🟢 Starter level (1–2 projects during Classical ML)
-1. **Apartment price prediction in your city** - CIAN/Avito parsing >> CatBoost >> SHAP >> FastAPI
-2. **Job classifier** - predict the specialization from responsibilities without seeing the title.
-3. **Churn prediction** on an open dataset >> MLflow + Airflow for retraining
-
-### 🟡 Middle level (Deep Learning)
-4. **CV classification / detection** on your own dataset: plant species, road signs, etc.
-5. **NLP review classification** in Russian with RuBERT fine-tuning
-6. **Your own nanoGPT** trained on a Russian literature corpus, with process notes in README
-
-### 🔴 Multi-component projects
-7. **🔥 RAG bot over your own domain knowledge base** - Qdrant + GigaChat/YandexGPT + Telegram
-8. **🔥 Recommender** for anime/movies/books - two-tower + ANN (FAISS) + A/B simulation
-9. **🔥 End-to-end MLOps platform** - model + DVC + MLflow + k8s + Prometheus + Evidently
-10. **🔥 Fine-tune an open LLM (Qwen3 / T-Pro / GigaChat 3) through LoRA** for a concrete task + vLLM serving + your own eval set
-11. **🔥 Agent with MCP tools** - e.g. an assistant over your own DB or API, with Langfuse tracing and quality evaluation
-
-### 🤖 Robotics + ML, if the area is interesting
-12. **RL agent** for a manipulator in simulation (Isaac Sim / MuJoCo)
-13. **Robot CV**: detection + tracking + grasp prediction
-14. **VLA (Vision-Language-Action)** - fine-tune an open VLA (OpenVLA, π0 / LeRobot) in simulation
-
----
-
-## Assemble the churn project
-
-1. Build an [event log](01_foundations.md) and [point-in-time features](03_data.md). Include a late-data test.
-2. [Compare with a simple rule](04_classical_ml.md). Record Precision@100 by date and call counts. Evaluate [the intervention](02_math.md) separately.
-3. [Release a model](07_mlops.md) and [simulate a batch failure](08_system_design.md). Save the reproduction command and recovery result.
-
-The table below contains illustrative numbers. Replace them with measurements and report the test period, sample size and load.
-
----
-
-## 📁 Project README Template
-
-````markdown
-# Project Name
-
-> One-liner about the project
-
-## 🎯 Task and Motivation
-…
-
-## 🏗️ Architecture
-[architecture diagram - mermaid or image]
-
-## 📊 Results
-| Metric | Baseline | My model |
-|---|:---:|:---:|
-| F1 | 0.72 | **0.83** |
-| Latency p99 | 220 ms | **45 ms** |
-
-## 🚀 Run
-```bash
-docker compose up
+rides = rides.set_index("dteday").sort_index()
 ```
 
-## 🧰 Stack
-Python, PyTorch, FastAPI, Docker, …
+The `cnt` column holds the number of rides. In a second cell, shift that series by seven days and compare the forecast with the observed count. Using `asfreq("D")` keeps the dates aligned even if a row goes missing.
 
-## 📚 What was used
-- dataset: …
-- model: …
-- paper links: …
-````
+```python
+daily = rides["cnt"].asfreq("D")
+forecast = daily.shift(7)
 
----
+errors = (daily - forecast).abs().loc["2012-11-01":]
+print(errors.mean().round(1))
+print(errors.nlargest(3))
+```
 
-## 🏆 Kaggle / Competitions
+The mean absolute error (MAE) for November and December is 1,486.7 rides per day. Now replace `shift(7)` with `shift(1)`. This time, tomorrow's forecast is today's count. Which rule wins?
 
-- Save your validation design, compare local and final scores and explain one failed hypothesis. Include a medal on your resume if you earned one.
-- Russian analogues: **AI Journey Contest** (Sber), **Yandex Cup** (ML track), **DataFest** competitions
+<details>
+<summary><strong>Check the two forecasts</strong></summary>
 
----
+Over the same 61 days, yesterday's count gives an MAE of 783.5 rides. The gap is big enough to investigate. Switch back to the weekly rule and look at the three largest errors.
 
-## 🌟 GitHub Profile
+</details>
 
-- [ ] Pin 3–6 best repos
-- [ ] Filled bio with CV/Telegram link
-- [ ] Custom profile README (`username/username` repo)
-- [ ] Contributions to open source, even issues/docs, are a **big plus**
-  - PyTorch, Hugging Face, vLLM, Qdrant, CatBoost, ClearML
+## What happened on November 5?
+
+| Monday | Rides |
+| --- | ---: |
+| October 22 | 7,058 |
+| October 29 | 22 |
+| November 5 | 5,259 |
+| November 12 | 6,269 |
+
+The weekly rule predicted just 22 trips for November 5. A week earlier, [Capital Bikeshare had suspended service during Hurricane Sandy](https://www.arlnow.com/2012/10/31/bikeshare-fares-well-but-cyclists-cautioned-of-hazards/). Repeating that unusually quiet Monday cost the forecast 5,237 rides in a single day.
+
+Try the median of several previous Mondays. The November error gave you that idea, so test it on other periods before drawing a conclusion.
+
+## Add a model
+
+Start with day of week, month and a holiday flag. For a forecast indexed by the day you're predicting, use `daily.shift(1)` for the last known count and `daily.shift(1).rolling(7).mean()` for the trailing average.
+
+Two columns are particularly tempting. For the day you're predicting, `casual` and `registered` add up to the answer. Leave them out. The recorded weather also comes from the future. Use archived forecasts available the previous evening or start with calendar features and ride history alone.
+
+Use [successive time windows](https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html), training on earlier dates each time. Publish a small table of monthly errors and a chart of the forecasts against actual rides. The four Mondays would make a useful caption. Keep a [record of your experiments](../../PROGRESS.en.md).
+
+<details>
+<summary><strong>Four other projects to try</strong></summary>
+
+| Project | First comparison | Cases to inspect |
+| --- | --- | --- |
+| [MovieLens](https://grouplens.org/datasets/movielens/latest/) recommendations | Popular films from the previous period | Users with two ratings |
+| [Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail) repeat purchases | Days since last order | Returns and cancellations |
+| [CLINC150](https://github.com/clinc/oos-eval) support routing | TF-IDF and a linear classifier | Unknown topics |
+| Documentation search | Word overlap with page titles | Old pages and version numbers |
+
+</details>
 
 ---
 

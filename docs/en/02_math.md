@@ -1,95 +1,60 @@
-# 📐 2. Math for ML
+# 2. The math behind a prediction
 
-[Chapter 2 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/02_math.md)
+Chapter 2 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/02_math.md)
 
-> **Exercise**  |  [Measure the effect of an offer](#practice-measuring-retention)
+> **Exercise**
+>
+> [Pick the closer digit](#which-digit-is-closer)
 
-> Start with vectors, derivatives and probability. Revisit constrained optimization after linear models.
+A grayscale image is a list of numbers. For an 8 by 8 image, you have 64 brightness values. That list is a vector. If you can average a column and measure the distance between two points, you know enough to try the first classifier.
 
----
+## Which digit is closer?
 
-## Linear Algebra
+Open [the notebook with the plots already drawn](../../lab/digits.en.ipynb). Find **Two ways to recognize a digit**. Each picture is the average of the training images for one digit. Look at the eight. Which strokes did most writers put in the same place? Where is the outline blurry?
 
-[View the ten average digit images](../../lab/digits.ipynb) and compare pixel distances. The notebook includes the plots.
+The classifier measures the distance from a new image to each of the ten averages and picks the closest. Try it with two pixels first. The reference images are `(1, 2)` and `(5, 6)`. A new image has values `(2, 4)`. Which one wins?
 
-- [ ] Vectors, matrices, operations
-- [ ] Dot product / cross product, norms
-- [ ] Rank, determinant, inverse matrix
-- [ ] Systems of linear equations, Gaussian elimination
-- [ ] Eigenvalues and eigenvectors, SVD, PCA
-- [ ] Positive definite matrices
+<details>
+<summary><strong>Work through the distances</strong></summary>
 
-📚 **Resources:**
-- [Khan Academy - Linear Algebra](https://www.khanacademy.org/math/linear-algebra)
-- [3Blue1Brown - Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) (Russian subtitles)
-- [Yandex School of Data Analysis - ML Handbook](https://education.yandex.ru/handbook/ml)
-- Kostrikin, "Introduction to Algebra"
+The squared distances are `(2 - 1)**2 + (4 - 2)**2 = 5` and `(2 - 5)**2 + (4 - 6)**2 = 13`. The first reference is closer. With a full image, you'd add 64 terms. Taking the square root won't change the winner.
 
----
+If two features use different units, try converting just one from meters to centimeters. Its contribution to squared distance grows by a factor of 10,000. That's a good reason to check scale before using distance to find neighbors.
 
-## Calculus
+</details>
 
-- [ ] Derivatives, partial derivatives, gradient
-- [ ] Chain rule (the basis of backprop!)
-- [ ] Jacobian, Hessian
-- [ ] Taylor series
-- [ ] Multidimensional optimization, Lagrangian
-- [ ] Convexity, convex functions
+For the next chapter, that's enough math. The next two examples explain what happens when you change a model's weights and how to tell whether a discount worked.
 
-📚 **Resources:**
-- [Math for data analysis, RU](https://education.yandex.ru/handbook/math)
-- 3Blue1Brown - Essence of Calculus
+## One step of gradient descent
 
----
+Predict `w * x` and measure the squared error `(w * x - y) ** 2`. Set `x = 2`, `y = 6` and `w = 1`. The error is 16. The derivative with respect to the weight is `2 * x * (w * x - y)`, which gives -16.
 
-## Probability and Statistics
+Subtract the derivative times a step size of 0.1. The new weight is 2.6 and the error falls to 0.64. Start over with a step size of 1. You land at 17 and the error jumps to 784. A smaller step matters even when the direction is right.
 
-- [ ] Probability spaces, conditional probability, Bayes
-- [ ] Random variables, distributions (normal, Bernoulli, Poisson, exponential)
-- [ ] Expected value, variance, covariance, correlation
-- [ ] CLT, law of large numbers
-- [ ] Point and interval estimates, MLE, MAP
-- [ ] Hypothesis testing: t-test, χ², Mann-Whitney
-- [ ] A/B tests: design, power, MDE, bootstrap
-- [ ] Causal inference (introduction)
+## Did the discount work?
 
-📚 **Resources:**
-- [Karpov course - A/B tests](https://karpov.courses/simulator-ab)
-- [Yandex School of Data Analysis - Probability and Statistics](https://education.yandex.ru/handbook/ml)
-- Wasserman, "All of Statistics"
-- [Stepik - Fundamentals of Statistics (Anatoly Karpov)](https://stepik.org/course/76)
+The store randomly assigns 1,000 customers to get a discount and 1,000 to keep the usual price. Over 30 days, 310 customers return in the first group and 280 in the second. The difference is three percentage points. Here's an approximate 95% confidence interval for that difference.
 
----
+```python
+from math import sqrt
 
-## Optimization
+p, q = 310 / 1000, 280 / 1000
+se = sqrt(p * (1 - p) / 1000 + q * (1 - q) / 1000)
+print(p - q - 1.96 * se, p - q + 1.96 * se)
+```
 
-- [ ] Gradient descent (SGD, Momentum, Adam, AdamW)
-- [ ] Stochastic GD vs batch GD
-- [ ] Learning rate schedules
-- [ ] L1/L2 regularization
-- [ ] Newton method, quasi-Newton methods
-- [ ] Constrained optimization
+The interval runs from about -1 to +7 percentage points. Zero is still plausible. To judge whether the discount paid for itself, compare profit per assigned customer, including everyone who bought nothing.
 
----
+<details>
+<summary><strong>Math to revisit as you go</strong></summary>
 
-## Practice. Measuring retention
+Use [3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) for a visual explanation of matrices and [Khan Academy](https://www.khanacademy.org/math/linear-algebra) for practice. Look up partial derivatives and the chain rule when you reach [neural networks](05_deep_learning.md). For probability, try the examples in the [free books](11_resources.md#free-books).
 
-Randomly assign high-risk customers to two groups by `user_id`. Offer a discount to the first group and leave the second unchanged. Set a 30-day observation window in advance.
-
-If 310 out of 1,000 customers return in the first group and 280 out of 1,000 return in the second, the difference is 3 percentage points. Calculate a confidence interval for the difference in proportions. Explain why this alone cannot establish profitability.
-
----
-
-## What you should be able to do by the end
-
-- Explain **in simple words** what SVD is and why it is used in ML
-- **Derive** linear regression through least squares by yourself
-- Explain how **backpropagation** works through the chain rule
-- Design an **A/B test** for a given product case
+</details>
 
 ---
 
 > [!TIP]
-> **[Go to chapter 3. Data Engineering for ML](03_data.md)**
+> **[Go to chapter 3. What the store knew on Monday](03_data.md)**
 
 [Back](01_foundations.md) / [All chapters](../../README.en.md#sections)

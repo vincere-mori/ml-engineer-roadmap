@@ -1,111 +1,89 @@
-# 🗄️ 3. Data Engineering for ML
+# 3. What the store knew on Monday
 
-[Chapter 3 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/03_data.md)
+Chapter 3 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/03_data.md)
 
-> **Exercise**  |  [Rebuild a historical feature table](#year-project-point-in-time-features)
+> **Exercise**
+>
+> [Count purchases without using future data](#which-orders-count)
 
-> Start with SQL and pandas. Add Spark and message queues when you have a volume or streaming requirement.
+A purchase happens on Sunday. The warehouse receives the record on Tuesday. An export you pull today will show the sale on Sunday. A model that ran on Monday had no way to know about it.
 
----
+That small difference between event time and arrival time is enough to make a test score look better than the model could ever do in use.
 
-## SQL (Advanced)
+## Which orders count?
 
-- [ ] JOINs (INNER, LEFT, FULL, CROSS, SEMI, ANTI)
-- [ ] Window functions: `ROW_NUMBER`, `LAG/LEAD`, `SUM() OVER`
-- [ ] CTEs, recursive CTEs
-- [ ] Subqueries, EXISTS vs IN
-- [ ] Indexes, EXPLAIN, optimization
-- [ ] Partitioning, sharding
-- [ ] PostgreSQL, ClickHouse
+The store prepares its call list at the start of day 180. It uses purchases from the previous 90 days. For this exercise a row stamped as received on day 180 arrives **after** the list is ready.
 
-📚 **Resources:**
-- [Stepik - Introduction to SQL](https://stepik.org/course/63054)
-- [SQL-EX](https://sql-ex.ru/) - exercises
-- [DataLemur](https://datalemur.com/) - interview-style tasks
-- [ClickHouse documentation](https://clickhouse.com/docs/ru)
+| Purchase day | Received on |
+| ---: | ---: |
+| 89 | 90 |
+| 90 | 91 |
+| 178 | 179 |
+| 179 | 180 |
 
----
+All four rows belong to one customer. Count the purchases the store can use. How many days have passed since the most recent one?
 
-## Pandas / Polars / NumPy
+<details>
+<summary><strong>Check your answer</strong></summary>
 
-- [ ] NumPy: vectorization, broadcasting, fancy indexing
-- [ ] Pandas: groupby, merge, pivot, apply vs vectorize
-- [ ] Memory optimization (`category`, `int8`)
-- [ ] **Polars** - lazy API, scan_parquet, collect
-- [ ] **DuckDB** - SQL over Parquet/CSV right in a notebook, no server
-- [ ] EDA: dataset profiling, anomaly search
+Keep days 90 and 178. Day 89 is too old and the record for day 179 arrived too late. The two features for this customer are a purchase count of 2 and a recency of 2 days.
 
----
+</details>
 
-## Big Data Stack
+## Try the filter in SQL
 
-- [ ] **Apache Spark** (PySpark) - partitioning, shuffles and key skew
-  - DataFrame API, Spark SQL
-  - Partitioning, broadcast join
-  - UDF, Pandas UDF
-- [ ] **Hadoop / HDFS** - overview
-- [ ] **Hive / Trino / Presto** - SQL over big data
+If you're new to SQL, practice `SELECT`, `WHERE` and `GROUP BY` in [SQLBolt](https://sqlbolt.com/). Then paste this example into [Colab](https://colab.research.google.com/) or a Python script. SQLite comes with Python and the table lives in memory.
 
----
+```python
+import sqlite3
 
-## Orchestration and Pipelines
+db = sqlite3.connect(":memory:")
+db.execute("CREATE TABLE orders (customer INTEGER, day INTEGER, received INTEGER)")
+orders = [(12, 89, 90), (12, 90, 91), (12, 178, 179), (12, 179, 180)]
+db.executemany("INSERT INTO orders VALUES (?, ?, ?)", orders)
 
-- [ ] **Apache Airflow**
-  - DAG, operators, sensors, TaskFlow API
-  - XCom, branching, dynamic DAGs
-- [ ] **dbt** - transformations in DWH
-- [ ] Alternatives: Prefect, Dagster
+query = '''
+SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
+FROM orders
+WHERE day >= 90 AND day < 180 AND received < 180
+GROUP BY customer
+'''
+print(db.execute(query).fetchall())
+```
 
----
+The result `[(12, 2, 2)]` gives the customer ID, days since the last purchase and number of purchases. Remove `AND received < 180` and run the cell again. If you see `[(12, 1, 3)]`, you've let future information into the model.
 
-## Streaming
+Restore the condition and change the last arrival day to 181. The features for day 180 should stay the same. That's a useful regression test.
 
-- [ ] **Apache Kafka** (producers/consumers, topics, partitions)
-- [ ] Spark Streaming / Flink (overview)
-- [ ] Use case: online features for ML, real-time inference
+## What about customers who bought nothing?
 
----
+They don't appear in the query result. If they need a score too, start from the customer table and use a `LEFT JOIN`. Before filling missing counts with zero, check whether yesterday's file actually arrived.
 
-## Data Storages
+<details>
+<summary><strong>Repeat the exercise with pandas or a bigger dataset</strong></summary>
 
-| Type | Technologies | Where you will see it |
-|---|---|---|
-| OLTP | PostgreSQL, MySQL | Any backend |
-| OLAP | ClickHouse, Greenplum | Yandex, Avito, X5 |
-| DWH | Snowflake, BigQuery (less common in Russia) | - |
-| Data Lake | S3 / HDFS + Parquet/Iceberg | Sber, T-Bank |
-| Vector DB | Qdrant, Milvus, Weaviate, pgvector | LLM/RAG |
-| Feature Store | Feast, in-house solutions | Yandex, Sber |
+Use [merge and groupby](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) and compare the result with SQL. Try `validate="many_to_one"` when joining orders to a customer lookup. Add a duplicate customer to the lookup and see what fails.
 
----
+Once you need each customer's previous purchase, try [window functions](https://www.postgresql.org/docs/current/tutorial-window.html). To reconstruct features at many prediction times, see [point-in-time joins](https://docs.feast.dev/getting-started/concepts/point-in-time-joins). [SQL-EX](https://sql-ex.ru/) has more practice queries.
 
-## Year project. Point-in-time features
+</details>
 
-[Run the churn lab](../../lab/README.en.md#2-churn-prediction) and inspect the [feature tests](../../lab/test_churn.py).
+## Run the store example
 
-Let `t` be midnight UTC. For each customer with a purchase in the last 90 days, predict whether they will make no purchase in the next 30 days.
+These commands use Git and Python 3.10 or later. If you already have a copy, run the last two from the repository root. The [script](../../lab/churn.py) generates purchases for 2,000 fictional customers. The [tests](../../lab/test_churn.py) cover late and duplicate records.
 
-- [ ] Keep only events where `event_at < t` and `received_at < t`. Count orders over 7 and 30 days and compute time since the last purchase.
-- [ ] Set the churn label to 1 for no purchases in `[t, t + 30 days)`. Wait for the full window and late events before labeling.
-- [ ] Check that `(user_id, t)` is unique and compare training features with serving features.
-- [ ] Add a purchase made yesterday that arrived at noon today. It must be absent from this morning's features.
+```bash
+git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+python lab/churn.py
+python -m unittest discover -s lab
+```
 
-See [Feast point-in-time joins](https://docs.feast.dev/getting-started/concepts/point-in-time-joins) for the idea. SQL is enough for this exercise.
-
----
-
-## Checkpoint project
-
-An ETL pipeline in Airflow:
-1. Pulls data from a public API, for example hh.ru vacancies.
-2. Cleans/enriches it in PySpark.
-3. Loads it into PostgreSQL and ClickHouse.
-4. Builds a data mart for a dashboard (Superset/Metabase).
-5. Deploys through `docker compose`.
+Keep the output for the next chapter. We'll use the two lines under `day=130` to decide which list to send.
 
 ---
 
 > [!TIP]
-> **[Go to chapter 4. Classical ML](04_classical_ml.md)**
+> **[Go to chapter 4. Comparing models](04_classical_ml.md)**
 
 [Back](02_math.md) / [All chapters](../../README.en.md#sections)

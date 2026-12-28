@@ -1,120 +1,68 @@
-# ⚙️ 7. MLOps & Production
+# 7. Running a model again
 
-[Chapter 7 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/07_mlops.md)
+Chapter 7 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/07_mlops.md)
 
-> **Exercise**  |  [Practise a release and rollback](#year-project-release-and-rollback)
+> **Exercise**
+>
+> [Reproduce the churn scores in a clean environment](#a-clean-run)
 
-> Reproduce training and release on one machine first. Clusters and automatic retraining can wait.
+Imagine a teammate has to run your forecast tomorrow morning. They can read the repository, but they can't see the packages on your laptop or the cells you ran out of order. Try following your own instructions in a clean environment.
 
----
+## A clean run
 
-## Containerization
+Use [the churn lab](../../lab/README.en.md#2-churn-prediction). If you need a copy, follow [the setup commands](03_data.md#run-the-store-example). From the repository root, run `python lab/churn.py` once and keep the output.
 
-- [ ] **Docker**: Dockerfile, multi-stage build, slim images
-- [ ] Docker Compose
-- [ ] **Kubernetes** (minimum): pod, deployment, service, ingress, configmap
-- [ ] Helm charts (overview)
-- [ ] GPU in containers (`nvidia-container-toolkit`)
+Create a fresh environment using Python 3.10 or later. Choose a different directory name if `.venv-check` already exists.
 
----
+```bash
+python -m venv .venv-check
+```
 
-## Versioning
+Call the interpreter directly. No activation step is needed.
 
-- [ ] **Git** for code
-- [ ] **DVC** / **LakeFS** for data
-- [ ] **MLflow Model Registry** / **Weights & Biases Artifacts** for models
-- [ ] Model Cards
+**Windows PowerShell**
 
----
+```powershell
+.\.venv-check\Scripts\python.exe lab\churn.py
+```
 
-## Experiments
+**macOS and Linux**
 
-- [ ] **MLflow Tracking** - runs, metrics, artifacts
-- [ ] **Weights & Biases** - run comparison
-- [ ] **ClearML** - open source, self-hostable (useful when SaaS is unavailable)
-- [ ] Hydra / OmegaConf - experiment configs
+```bash
+.venv-check/bin/python lab/churn.py
+```
 
----
+Check day 180 in both runs. You should have 1,769 customers, 70% for `recency` and 67% for `learned`. This script uses only the standard library.
 
-## Serving (Inference)
+<details>
+<summary><strong>Same percentages, same customers?</strong></summary>
 
-| Approach | When to use |
-|---|---|
-| **FastAPI + Uvicorn** | simple models, REST/JSON |
-| **gRPC** | low latency, binary data |
-| **Triton Inference Server** | production GPU, multiple models |
-| **Ray Serve** | scaling, autoscaling |
-| **vLLM / SGLang** | LLM inference |
-| **KServe / BentoML** | serving in k8s / model packaging |
-| **ONNX Runtime / TensorRT** | hardware optimization |
+Two different lists can score 70%. In [precision_at_k](../../lab/churn.py), print `top` after sorting and compare the IDs across runs. When scores tie, the smaller ID comes first. Record that rule alongside the model.
 
-- [ ] Request batching
-- [ ] Caching (Redis)
-- [ ] A/B testing models in production
-- [ ] Canary / shadow deployment
+</details>
 
----
+## What to save
 
-## CI/CD for ML
+Keep plots and error analysis in the notebook. Put feature calculations in one module shared by training and prediction. For a larger example, see the [deployment chapter of ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/05-deployment).
 
-- [ ] **GitHub Actions** / **GitLab CI** - main options in Russia
-- [ ] Pre-commit hooks, lint, tests
-- [ ] CI: lint >> tests >> train >> eval >> deploy
-- [ ] **CT (Continuous Training)** - retraining by schedule/trigger
-- [ ] Feature stores: **Feast**
+| Keep | Why you might need it |
+| --- | --- |
+| Prediction date and input snapshot | Orders may be corrected after the run |
+| Code revision, settings and dependencies | Find out what changed between runs |
+| Fitted transformations and model weights | Apply the same encoding and scaling |
+| Customer ID, score and rank | Explain who made the call list |
 
----
+## Try a release and a rollback
 
-## Monitoring
+Run the candidate in parallel while operators keep using the old list. Compare overlaps, missing features, runtime and the number of eligible customers. Stop delivery if the inputs are incomplete. Rolling back a model won't bring back a missing file.
 
-- [ ] **Prometheus + Grafana** - service metrics
-- [ ] **Sentry** - errors
-- [ ] ML-specific metrics:
-  - latency, throughput, RPS
-  - data drift, concept drift
-  - prediction distribution
-- [ ] **Evidently AI** - ML monitoring, open source
-- [ ] LLM monitoring: tracing, token cost, answer quality (Langfuse, Phoenix)
-- [ ] Alerting
+Restore the previous model with its transformations, then repeat one prediction. Track input freshness immediately. Check actual churn 30 days later, once the outcome is known.
 
----
-
-## Platforms you may see in Russia
-
-- **Yandex DataSphere** + **Yandex Cloud ML** - Yandex
-- **Cloud.ru / SberCloud** - Sber
-- **VK Cloud** - VK
-- **Selectel ML platform**
-- Internal platforms (T-Bank, Avito, X5)
-
----
-
-## Resources
-
-| Resource | Level |
-|---|:---:|
-| 🥇 [Made With ML - MLOps course](https://madewithml.com/) | ⭐⭐⭐ |
-| 📚 [MLflow Model Registry](https://mlflow.org/docs/latest/ml/model-registry/) | ⭐⭐ |
-| 📘 "Designing Machine Learning Systems" - Chip Huyen | ⭐⭐⭐ |
-| 📘 "Machine Learning Engineering" - Andriy Burkov | ⭐⭐ |
-| 🎥 [MLOps Community](https://mlops.community/) | ⭐⭐ |
-| 📚 [Awesome MLOps](https://github.com/visenger/awesome-mlops) | - |
-
----
-
-## Year project. Release and rollback
-
-1. Record the data version, commit, parameters and metrics in MLflow. Bundle transformations, model and decision threshold.
-2. Build a batch job for the daily call list. For an online use case, add FastAPI and verify that both paths produce the same score for the same customer and date.
-3. Run the candidate in shadow mode. Score customers without changing the call list. Compare p95, errors and missing features against the current release.
-4. Assign the `champion` alias to the approved model and save the previous version number. Log the resolved version with every prediction.
-5. In staging, restore the old alias, reload the model in the service and replay reference requests.
-
-Monitor availability and feature distributions immediately. Once labels mature, recompute Precision@100 by prediction date. Analyze contacted customers separately.
+[MLflow registry](https://mlflow.org/docs/latest/ml/model-registry/) / [Made With ML](https://madewithml.com/) / [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) / [Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/)
 
 ---
 
 > [!TIP]
-> **[Go to chapter 8. ML System Design](08_system_design.md)**
+> **[Go to chapter 8. ML system design](08_system_design.md)**
 
 [Back](06_modern_ai.md) / [All chapters](../../README.en.md#sections)

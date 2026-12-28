@@ -1,77 +1,84 @@
-# 🐍 1. Foundations - Python, algorithms, CS
+# 1. Python and your first tests
 
-[Chapter 1 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/01_foundations.md)
+Chapter 1 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/01_foundations.md)
 
-> **Exercise**  |  [Check a store event log for duplicates](#checkpoint-project)
+> **Exercise**
+>
+> [Count each order once](#duplicate-orders)
 
-> Start with functions, dictionaries, files, Git and tests. Return to concurrency and OS internals when building a service.
+The first job is to work out how much a store sold yesterday. Someone imported the same file twice. If you add up every row, the store has had a suspiciously good day.
 
----
+You'll need a loop, a dictionary and a function. If `order["amount"]` looks unfamiliar, try the sections on functions and data structures in the [Python tutorial](https://docs.python.org/3/tutorial/). Come back when you can read one order and print its amount.
 
-## What an ML Engineer should know
+## Duplicate orders
 
-### Python (Advanced)
-- [ ] Data types, mutable/immutable, copy/deepcopy
-- [ ] OOP: classes, inheritance, mixins, dataclasses, `__slots__`
-- [ ] Decorators, context managers, generators, iterators
-- [ ] Typing (`typing`, `mypy`), `pydantic`
-- [ ] Async: `asyncio`, `async/await`
-- [ ] Multithreading vs multiprocessing, GIL
-- [ ] Tests: `pytest`, fixtures, mocks, coverage
-- [ ] Virtual environments, `pyproject.toml` and a lockfile such as `uv.lock` or `poetry.lock`
-- [ ] Linters/formatters: `ruff` (lint + format, replaced black/isort/flake8), `pre-commit`, type checker `mypy` / `pyright`
+Open [Colab](https://colab.research.google.com/), create a blank notebook and paste the whole example into one cell. Press Shift+Enter. On your own machine, you can save it as `orders.py` and run `python orders.py`.
 
-### Computer Science
-- [ ] Data structures: list, dict, set, deque, heap, trie
-- [ ] Algorithms: sorting, BFS/DFS, DP, two pointers, sliding window
-- [ ] Time and memory complexity (Big-O)
-- [ ] OS basics: processes, threads, memory, IPC
-- [ ] Networking: HTTP/HTTPS, TCP/UDP, REST, gRPC, WebSockets
+Two orders from the same customer can look identical. The store gives each purchase an `event_id`, so we can tell a repeat purchase from a repeat import.
 
-### Developer tools
-- [ ] Git: branching, rebase, conflict resolution, git hooks
-- [ ] Linux: bash, grep/sed/awk, systemd, ssh, screen/tmux
-- [ ] IDE: PyCharm / VS Code + plugins
-- [ ] Docker basics; deeper dive in MLOps
+```python
+def unique_orders(orders):
+    seen = {}
+    for order in orders:
+        key = order["event_id"]
+        if key in seen and seen[key] != order:
+            raise ValueError(f"Conflicting event {key}")
+        seen[key] = order
+    return list(seen.values())
 
----
+orders = [
+    {"event_id": 7, "user_id": 12, "amount": 500},
+    {"event_id": 7, "user_id": 12, "amount": 500},
+    {"event_id": 8, "user_id": 12, "amount": 500},
+]
 
-## Resources
+print(sum(row["amount"] for row in unique_orders(orders)))
+```
 
-| Type | Resource | Level |
-|---|---|:---:|
-| 📖 Book | "Fluent Python" by Luciano Ramalho, 2nd ed. | ⭐⭐⭐ |
-| 🎥 Course | [Generation Python (Stepik)](https://stepik.org/course/58852) | ⭐ |
-| 🎥 Course | [Algorithms: Theory and Practice - Computer Science Center](https://stepik.org/course/217) | ⭐⭐ |
-| 🎥 Course | [Yandex School of Data Analysis - Algorithms and Data Structures](https://contest.yandex.ru/tracks/algorithms/) | ⭐⭐⭐ |
-| 💻 Practice | [LeetCode](https://leetcode.com) - 100–150 Easy/Medium problems | ⭐⭐ |
-| 💻 Practice | [Codeforces](https://codeforces.com) | ⭐⭐ |
-| 🎥 Linux | [Introduction to Linux (Stepik)](https://stepik.org/course/73) | ⭐ |
-| 🎥 Git | [Git for beginners - Khiryanov](https://www.youtube.com/watch?v=zZBiln_2FhM) | ⭐ |
+You should get 1,000. There are three rows worth 500 each, but only two distinct orders.
 
----
+1. Change the final ID from 8 to 7 and run it again.
+2. Leave the ID at 7 and change just the last amount to 600. Which price should the store use?
 
-## Checkpoint project
+<details>
+<summary><strong>Check the two results</strong></summary>
 
-Write a Python **CLI utility** that:
-- parses CSV/JSON,
-- calculates simple statistics,
-- is covered with `pytest` tests (≥80% coverage),
-- is packaged with `uv` (`pyproject.toml` + `uv.lock`),
-- has a `Dockerfile`,
-- is published on GitHub with README + GitHub Actions (lint + tests).
+With three identical rows, sales come to 500. Once the amounts disagree, the function raises `ValueError`. Picking the last row would silently assume that files always arrive in order. Ask how the source records corrections before making that choice.
 
----
+</details>
 
-### Year project. Event log
+<details>
+<summary><strong>Turn the duplicate check into a test</strong></summary>
 
-Generate fictional store events. Store `event_id`, `user_id`, `event_type`, event time `event_at` and arrival time `received_at` in UTC. Include two records with the same ID and one late purchase.
+Add this cell below the function. The test passes even if you left the conflicting row in the previous cell because it supplies its own orders.
 
-Check that reloading the file leaves purchase counts unchanged. Report the rejected rows and reasons.
+```python
+import unittest
+
+class OrderTests(unittest.TestCase):
+    def test_duplicate(self):
+        order = {"event_id": 7, "amount": 500}
+        self.assertEqual(unique_orders([order, order]), [order])
+
+unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests))
+```
+
+Look for `OK`. For the conflicting case, make a copy called `other` with a different amount and try `self.assertRaises(ValueError, unique_orders, [order, other])` in a second test method. See [unittest](https://docs.python.org/3/library/unittest.html).
+
+</details>
+
+<details>
+<summary><strong>What changes when the file gets too big?</strong></summary>
+
+Read the orders a line at a time. That cuts the memory used by the input list, but `seen` still grows with every distinct order. Try timing a list lookup and a dictionary lookup on 1,000 rows, then on 100,000. If the same orders arrive every day, consider enforcing unique IDs in the database.
+
+For your next experiment, keep the code in [Git](https://git-scm.com/book/en/v2) and give the project its own [Python environment](https://docs.python.org/3/library/venv.html). Run `git diff` before training. It's an easy way to spot an accidental change to the test split.
+
+</details>
 
 ---
 
 > [!TIP]
-> **[Go to chapter 2. Math for ML](02_math.md)**
+> **[Go to chapter 2. The math behind a prediction](02_math.md)**
 
 [All chapters](../../README.en.md#sections)

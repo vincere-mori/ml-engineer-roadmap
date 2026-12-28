@@ -1,64 +1,86 @@
 # FAQ
 
-[All chapters](../../README.en.md) / [Русский](../ru/notebooks.md)
+[All chapters](../../README.en.md#sections) / [Русский](../ru/notebooks.md)
 
 ## Getting started
 
 <details>
-<summary><strong>Can I skip the first chapters if I know Python and SQL?</strong></summary>
+<summary><strong>How much math do I need first?</strong></summary>
 
-> Try the [historical features exercise](03_data.md). If you can explain which purchases were known at prediction time, continue to [model comparison](04_classical_ml.md).
+> For [the digit classifier](02_math.md#which-digit-is-closer), start with an average and the distance between two points. Can you tell which of two reference images is closer to a new picture?
+>
+> Pick up derivatives when you start updating weights. Return to probability when you compare two groups in the [discount experiment](02_math.md#did-the-discount-work).
 
 </details>
 
 <details>
-<summary><strong>How much math do I need for the first classifier?</strong></summary>
+<summary><strong>I know Python and SQL. Where do I start?</strong></summary>
 
-> Start with averages and distances between vectors. In the [digit notebook](../../lab/digits.ipynb), look for the ten average images. Each pixel is one coordinate. Return to derivatives when you start training a network.
+> Try the [late purchase exercise](03_data.md#which-orders-count). If you can explain why the store couldn't use Sunday's purchase on Monday, go straight to [model comparison](04_classical_ml.md).
+
+</details>
+
+<details>
+<summary><strong>Which chapters cover tabular data?</strong></summary>
+
+> Start with [features](03_data.md) and [model selection](04_classical_ml.md). Build the [bike rental forecast](10_projects.md), then try [reproducing a run](07_mlops.md). You can leave neural networks and language models for later.
 
 </details>
 
 ## Reading the results
 
 <details>
-<summary><strong>Why do I get a different score on the digit test?</strong></summary>
+<summary><strong>Why is my SVM score different?</strong></summary>
 
-> Compare your split with the [notebook](../../lab/digits.ipynb). It uses `random_state=127` and `stratify=y`, with 1,437 training images and 360 test images. Check `C=5` in the SVM and compare the indices of the mistakes.
+> Check the [split](../../lab/digits.en.ipynb) first. You should have 1,437 training images and 360 test images. Use both `random_state=127` and `stratify=y`.
+>
+> The SVM uses `C=5`. Compare the indices of the mistakes too. Two classifiers can get the same score while missing different images.
 
 </details>
 
 <details>
-<summary><strong>Is the churn project worth showing if the rule wins?</strong></summary>
+<summary><strong>Is a losing model worth showing?</strong></summary>
 
-> In the [churn lab](../../lab/README.en.md#2-churn-prediction), the rule wins on both dates. Show the comparison, explain which clients moved in the ranking, and describe how you ruled out future purchases. Measuring the effect of calling those clients requires a separate experiment.
+> Yes, if you can explain the decision. In the [churn example](04_classical_ml.md#who-gets-a-call), the simple rule found 70 inactive customers out of 100 on the test date. The model found 67.
+>
+> Show [both dates](../../PROGRESS.en.md#example) and one pair of customers the model scored identically. That gives you a reason to keep the rule and a specific idea for the next experiment.
 
 </details>
 
 ## Running the code
 
 <details>
-<summary><strong>How can I change the inputs in Colab?</strong></summary>
+<summary><strong>How do I switch models in Colab?</strong></summary>
 
-> In [Google Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb), choose Runtime, then Run all. A CPU is enough. The notebook labels are in Russian. Change `model` and run that cell and all later cells again.
+> [View the plots on GitHub](../../lab/digits.en.ipynb) or [open Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb). Choose **Runtime** and **Run all**.
+>
+> Under **Which errors keep coming up?**, choose **Nearest centroid** in the `model` field. Run that cell and both plotting cells again. Compare the mistakes with the SVM.
 
 </details>
 
 <details>
 <summary><strong>How do I run marimo locally?</strong></summary>
 
-> GitHub shows the [marimo source](../../lab/explore_digits.py) as plain Python. For the interactive notebook use Git and Python 3.11+. If you already cloned the repository, run just the last two commands from its root.
+> You'll need Git and Python 3.11 or later. If you already cloned the repository, run just the last two commands from its root.
 >
 > ```bash
 > git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
 > cd ml-engineer-roadmap
 > python -m pip install marimo numpy pandas scikit-learn matplotlib
-> python -m marimo run lab/explore_digits.py
+> python -m marimo edit lab/explore_digits_en.py
 > ```
 >
-> Replace `run` with `edit` to modify cells. Keep the entire lab directory together.
+> Switch models above the confusion matrix. The plots will update automatically. To hide the editor, replace `edit` with `run`. [View the Python source](../../lab/explore_digits_en.py).
+
+</details>
+
+<details>
+<summary><strong>Why can't Python find lab/churn.py?</strong></summary>
+
+> The instructions assume you're in the folder containing both `README.md` and `lab`. Use `dir` on Windows or `ls` on macOS or Linux to check. If you're already inside `lab`, run `python churn.py`.
 
 </details>
 
 ---
 
-[All chapters](../../README.en.md)
+[All chapters](../../README.en.md#sections)

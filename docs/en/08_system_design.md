@@ -1,80 +1,54 @@
-# 🏗️ 8. ML System Design
+# 8. ML system design
 
-[Chapter 8 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/08_system_design.md)
+Chapter 8 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/08_system_design.md)
 
-> **Exercise**  |  [Investigate a failed batch](#year-project-morning-batch-failure)
+> **Exercise**
+>
+> [Decide whether to send the morning list](#the-morning-batch)
 
-> Pick one case. Spend 30 minutes explaining the data, metric and failure handling.
+“Build a churn model” leaves out the most useful design question. Who will act on the prediction, and when? A call center needs a list at the beginning of each shift. A customer looking at a checkout page might leave before a slow prediction arrives.
 
----
+For the call center, a scheduled job is a reasonable starting point. Draw the data flow before choosing any infrastructure.
 
-## Answer Framework
+```text
+orders >> input checks >> customer features >> scores >> call list
+```
 
-1. **Clarify the task**: business/ML metrics, load, SLA, constraints
-2. **Metrics**: business >> product >> ML offline >> ML online
-3. **Data**: sources, volume, annotation, labeling, GDPR/152-FZ
-4. **Baseline >> iterations**: from simple to complex
-5. **Features**: feature engineering, feature store
-6. **Model**: candidates, choice, validation
-7. **Inference**: latency, batching, caching, GPU/CPU
-8. **Deployment**: A/B, canary, shadow
-9. **Monitoring**: metrics, drift, alerts, retraining
-10. **Trade-offs**: what you saved, what you sacrificed
+## The morning batch
 
----
+The list goes out at 9 a.m. It's 8:40. Usually 4% of customers have no recorded purchases in the last week. Today it's 70%. The job finished successfully.
 
-## Typical Cases to Study
+Would you send the list? Write down the first two numbers you'd check and how you'd prevent a second call to the same customer after a rerun.
 
-| Case | Example products and teams |
-|---|---|
-| 📺 **Video/product recommendations** | Yandex Kinopoisk, VK Clips, Wildberries, Ozon |
-| 🔎 **Search / ranking** | Yandex Search, Avito, Wildberries |
-| 💳 **Anti-fraud / scoring** | T-Bank, Sber, Alfa |
-| 📨 **Spam / moderation** | VK, Avito, Yandex Mail |
-| 💬 **Chatbot / RAG** | Sber GigaChat, Yandex, T-Bank |
-| 🚗 **ETA / time prediction** | Yandex Go, Yandex Eats, Samokat |
-| 📈 **Demand forecasting** | X5, Wildberries, Ozon |
-| 🎨 **Image generation** | Sber Kandinsky, Yandex Shedevrum |
-| 👀 **Detection / face ID** | Yandex, VK, banks |
+<details>
+<summary><strong>One way to handle the incident</strong></summary>
 
----
+Pause delivery and tell the shift lead. Save the prediction date, model version and input counts. Compare the newest order timestamp and the row count per day in the source and the feature table.
 
-## Year project. Morning batch failure
+If the source looks right, check the load schedule, time zone and recent SQL changes. If the source itself is empty, investigate ingestion before touching the model.
 
-Operators need 100 names by 09:00. Usually 4% of customers have no orders in the previous week. Today that share is 70%. The service responds quickly. Labels arrive in a month.
+After recovery, recompute for the original date. Remove duplicates, exclude anyone already contacted and replace the old list. Check the ID of the published batch before resuming calls.
 
-1. Check when the latest partition arrived. Reconcile order counts and distinct customers with the source before and after the join.
-2. Find affected regions. Compare the old and new models on the same feature snapshot.
-3. If the inputs broke, pause delivery and rebuild features. If only the candidate is faulty, restore the approved model.
-4. Recompute using the same batch ID. Confirm that retries produce no duplicate calls.
+</details>
 
-Explain why batch scoring fits this scenario and what would warrant online serving.
+## Sketch the system on one page
 
----
+Mark where data can arrive late, where you decide to stop the job and who gets notified. Add a deadline for each step, then trace a single order through the diagram. How would you explain a customer's rank a month later?
 
-## Resources
+For an interview, start with the action and constraints, define the target and a simple baseline, then explain validation, deployment and monitoring. Finish by changing one assumption.
 
-| Resource | Level |
-|---|:---:|
-| 🥇 "Machine Learning System Design Interview" - Ali Aminian, Alex Xu | ⭐⭐⭐ |
-| 🥇 "Machine Learning System Design" - Valerii Babushkin, Arseny Kravchenko (Manning, RU translation exists) | ⭐⭐⭐ |
-| 📚 [Production ML systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) | ⭐⭐ |
-| 📘 "Designing ML Systems" - Chip Huyen | ⭐⭐⭐ |
-| 📚 [Eugene Yan - applied-ml](https://github.com/eugeneyan/applied-ml) - FAANG cases | ⭐⭐⭐ |
-| 🎥 Yandex ML Trainings recordings | ⭐⭐ |
+<details>
+<summary><strong>What changes if the team needs a live score?</strong></summary>
 
----
+The call list can wait for a batch. A live request needs a latency budget, an available set of features and a fallback for timeouts. Identify which values can be computed in advance. Then think through what the customer sees when a real-time feature is missing.
 
-## What you should be able to do
+</details>
 
-- Design a **recommendation system** for a marketplace in 60 minutes.
-- Explain why **two-tower** is almost always the first candidate for retrieval.
-- Compare **online learning vs batch retraining** for a given case.
-- Calculate an end-to-end **latency budget**: DB >> feature >> model >> response.
+Try one of the [eight design cases](../../interview/interview.md#ml-system-design-cases). For worked examples, see [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) and [Eugene Yan's applied ML collection](https://github.com/eugeneyan/applied-ml).
 
 ---
 
 > [!TIP]
-> **[Go to chapter 9. Career in the Russian Market](09_career.md)**
+> **[Go to chapter 9. Your first ML job](09_career.md)**
 
 [Back](07_mlops.md) / [All chapters](../../README.en.md#sections)

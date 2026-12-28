@@ -4,165 +4,88 @@
 
 [Русский](README.md) / **English**
 
-[Start](#where-to-start) / [Sections](#sections) / [12-month plan](#12-month-plan) / [Free resources](docs/en/11_resources.md) / [Interview practice](#interview-practice)
+[Chapters](#sections) / [Free books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md)
 
 </div>
 
-A self-study guide to machine learning engineering. The examples use handwritten digits and a store's purchase history.
+A self-study guide for your first machine learning job. You'll use handwritten digits to see how classifiers make mistakes, then work with a store's order history to decide which customers to call.
 
 ## Where to start
 
 > [!TIP]
 > **[Start with chapter 1. Python and your first tests](docs/en/01_foundations.md)**
 >
-> Each chapter includes an exercise and a link to the next one. [Notebook FAQ](docs/en/notebooks.md)
+> A store imported the same orders twice. Work out yesterday's sales in a single Python cell. You can run it in your browser.
 
-- **First project.** Run [digit recognition](lab/README.en.md). New to Python? Try the [free tutorial](https://docs.python.org/3/tutorial/).
-- **Already work with data?** Start with [churn prediction](lab/churn.py) and [feature checks](docs/en/03_data.md).
-- **Interview coming up?** Try the [checklist](#interview-checklist), [system design exercises](docs/en/08_system_design.md) and [salary ranges](#salaries).
-- **Building an LLM app?** The [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) covers RAG and agents.
-
-## Two experiments
-
-[View the results on GitHub](lab/digits.ipynb) / [Google Colab, RU](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Free books](docs/en/11_resources.md#free-books)
-
-| Task | Baseline | Model |
-| --- | --- | --- |
-| [Recognize a digit](lab/digits.py) | Nearest centroid, 88.89% | **SVM, 98.61%** |
-| [Select 100 customers](lab/churn.py) | **Recency, 70%** | Group risk, 67% |
-
-The first row reports accuracy on 360 held-out images. The second reports churn among 100 selected customers in simulated data. [Reproduce both results and study the errors](lab/README.en.md).
+Already comfortable with Python? Try [recognizing digits by distance](docs/en/02_math.md#which-digit-is-closer). If you work with SQL, see whether you can [rebuild what the store knew on Monday](docs/en/03_data.md#which-orders-count).
 
 ## Sections
 
-Start with chapters 1-4 and 7. Add deep learning and LLMs if relevant to your task. Save results in the [progress log](PROGRESS.en.md).
+| Chapter | What you'll try |
+| --- | --- |
+| [01. Python](docs/en/01_foundations.md) | Count each order once |
+| [02. Math for ML](docs/en/02_math.md) | Pick the closer digit |
+| [03. Preparing data](docs/en/03_data.md) | Count purchases without using future data |
+| [04. Comparing models](docs/en/04_classical_ml.md) | Choose a list for the call center |
+| [05. Neural networks](docs/en/05_deep_learning.md) | Fit a network to 32 images |
+| [06. Language models](docs/en/06_modern_ai.md) | Find out why the assistant gave a bad answer |
+| [07. MLOps](docs/en/07_mlops.md) | Reproduce the churn scores in a clean environment |
+| [08. System design](docs/en/08_system_design.md) | Decide whether to send the morning list |
+| [09. Your first ML job](docs/en/09_career.md) | Describe a project in two sentences |
+| [10. Portfolio](docs/en/10_projects.md) | Predict tomorrow's bike rentals |
+| [11. Courses and books](docs/en/11_resources.md) | Find a chapter to read next |
 
-| # | Topic | Exercise |
-| --- | --- | --- |
-| 01 | [Python and algorithms](docs/en/01_foundations.md) | Deduplicate an event log |
-| 02 | [Math for ML](docs/en/02_math.md) | Estimate a discount's effect |
-| 03 | [Data engineering](docs/en/03_data.md) | Build point-in-time features |
-| 04 | [Classical ML](docs/en/04_classical_ml.md) | Compare models and select a cutoff |
-| 05 | [Deep learning](docs/en/05_deep_learning.md) | Profile PyTorch training |
-| 06 | [NLP, LLMs and RAG](docs/en/06_modern_ai.md) | Separate retrieval and generation errors |
-| 07 | [MLOps](docs/en/07_mlops.md) | Release and roll back a model |
-| 08 | [ML system design](docs/en/08_system_design.md) | Diagnose a data incident |
-| 09 | [Careers in Russia](docs/en/09_career.md) | Match experience to openings |
-| 10 | [Portfolio](docs/en/10_projects.md) | Report an experiment and its limits |
-| 11 | [Free courses and books](docs/en/11_resources.md) | Pick a resource for your task |
+The first four chapters cover what you need for a project with tabular data. If that's your goal, you can jump to [bike rentals](docs/en/10_projects.md) after chapter 4. Come back to [reproducible runs](docs/en/07_mlops.md) when you have a forecast to share.
+
+## Two experiments
+
+Each exercise is linked from the chapter where you'll need it. To repeat a run, open the [digit notebook with plots](lab/digits.en.ipynb) or the [store experiment](lab/README.en.md#2-churn-prediction). Both work on a CPU.
+
+<details>
+<summary><strong>Which course should I use alongside the guide?</strong></summary>
+
+Try [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/) if you'd like exercises with solutions. For a project you can follow from data preparation through deployment, try [ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp).
+
+If you want to build an application around an existing language model, use the [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md).
+
+</details>
 
 ## 12-month plan
 
-Allow 15-20 hours a week. The axis shows months in 2027. If you focus on tabular ML, swap the LLM block for time series and forecasting.
-
-| Period | What to show in a churn prediction project |
-| --- | --- |
-| January - March | A [feature table](docs/en/03_data.md) as of prediction time. Adding future events leaves past rows unchanged. |
-| April - June | A [model comparison](docs/en/04_classical_ml.md) and a cutoff based on error costs and call capacity. |
-| July - September | A [service](docs/en/07_mlops.md) with a model version, tests and latency measurements under load. |
-| October - December | A [failure review](docs/en/08_system_design.md). Detect a broken feature, roll back and verify recovery. |
-
 <details>
-<summary>Specialization map</summary>
+<summary><strong>A suggested pace if you're studying alongside work</strong></summary>
 
-```mermaid
-flowchart TD
-    A[Python, SQL and math] --> B[Data and features]
-    B --> C[Baseline and validation]
-    C --> D[Tabular ML and forecasting]
-    C --> E[Recommendations and search]
-    C --> F[Deep learning, CV and NLP]
-    D --> G[Serving and monitoring]
-    E --> G
-    F --> G
-    G --> H[System design and project review]
-```
+| Months | Focus | A useful stopping point |
+| --- | --- | --- |
+| 1-3 | Python, SQL and data preparation | A test that catches duplicate or late orders |
+| 4-6 | Models, validation and metrics | A baseline comparison on a date you kept aside |
+| 7-9 | A specialization and a project | A run someone else can reproduce |
+| 10-12 | Deployment and interview practice | A demo, a failure you can explain and a recovery plan |
+
+Keep an [experiment log](PROGRESS.en.md). If you already have a project, use these milestones to decide what to work on next.
 
 </details>
-
-<details>
-<summary>2027 calendar</summary>
-
-```mermaid
-gantt
-    title Study plan for 2027
-    dateFormat  YYYY-MM-DD
-    axisFormat  %m
-
-    section Foundations
-    Python and algorithms          :a1, 2027-01-01, 45d
-    Math and statistics            :a2, 2027-01-01, 60d
-
-    section Data
-    SQL and Pandas                 :b1, after a1, 30d
-    Spark and Airflow              :b2, after b1, 30d
-
-    section ML
-    Model and validation           :c1, after b1, 75d
-    Deep Learning with PyTorch     :c2, after c1, 75d
-    NLP, LLM, RAG                  :c3, after c2, 60d
-
-    section MLOps
-    Docker, FastAPI, MLflow, CI/CD :d1, after c2, 45d
-    Load tests and rollback        :d2, after d1, 30d
-
-    section Practice
-    ML System Design               :d3, 2027-10-01, 30d
-
-    section Career
-    Pet projects and GitHub        :e1, 2027-02-01, 300d
-    Applications and interviews    :e2, 2027-07-01, 180d
-```
-
-</details>
-
-## Interview checklist
-
-- [ ] Write a Python function, explain its complexity and test edge cases.
-- [ ] Build SQL features for a given date and catch duplicate rows after a join.
-- [ ] Justify the split, metric and baseline. Show an example of leakage.
-- [ ] Compare logistic regression with boosting. Explain why the decision threshold can change at the same ROC-AUC.
-- [ ] For DL roles, write a PyTorch training loop and diagnose a rising loss.
-- [ ] For LLM roles, separate retrieval from generation errors and measure latency and cost.
-- [ ] Demonstrate a reproducible run, tests, a monitoring chart and a rollback.
-- [ ] Walk through a project failure and show how the fix was verified.
 
 ## Interview practice
 
-Choose from [61 questions with answer notes](interview/questions.md), [eight system design cases](interview/interview.md#ml-system-design-cases) and [seven coding tasks](interview/interview.md#ml-coding-tasks). Try answering before you expand the notes. The [topic index](interview/roadmap.md) links each subject to the corresponding chapter.
+[61 questions with answer notes](interview/questions.md) / [Eight design cases](interview/interview.md#ml-system-design-cases) / [Seven coding tasks](interview/interview.md#ml-coding-tasks)
+
+<details>
+<summary><strong>What should I be able to explain about my own project?</strong></summary>
+
+- What did you know at the time of prediction? Show a row that would leak the answer.
+- How did you choose a baseline? Where did it beat your model?
+- Which errors matter most to the person using the prediction?
+- If today's input file were empty, who would notice before the result went out?
+
+</details>
 
 ## Salaries
 
-Historical ranges for 2025-2026. The source provides no 2027 forecast.
-
-All figures in thousands of RUB.
-
-| Location | Junior | Middle |
-| --- | ---: | ---: |
-| Moscow | 104-181 | 200-300 |
-| St Petersburg | 90-147 | 180-250 |
-| Regions | 70-122 | 128-200 |
-| Remote | 61-150 | 150-260 |
-
-| Location | Senior | Lead / Architect |
-| --- | ---: | ---: |
-| Moscow | 290-400 | 375-550 |
-| St Petersburg | 300-420 | 380-442 |
-| Regions | 296-346 | 365-528 |
-| Remote | 275-400 | 320-460 |
-
-From the [Habr Education ML engineer profile](https://edu.habr.com/professions/ml-inzhener), checked in December 2026. The source table does not specify whether the figures are before or after tax and has no separate intern row.
-
-To compare an offer, check listings for your role, city and work arrangement on [Habr Career](https://career.habr.com/vacancies), [getmatch](https://getmatch.ru) and [hh.ru](https://hh.ru).
-
-### Where to look
-
-Compare roles that solve the same problem. Look at retailers and marketplaces for demand forecasting, search and recommendation teams for ranking, banks and payment services for fraud detection. See [career planning](docs/en/09_career.md) for a sample job review.
+[Chapter 9](docs/en/09_career.md#salaries) includes historical salary ranges for Russia, job boards and an example of an entry-level resume.
 
 ## Contributing
 
-Found a dead link, an outdated tool, or know a great resource that's missing? Open an [issue](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose) or send a PR, see [CONTRIBUTING.en.md](CONTRIBUTING.en.md). Links are checked automatically once a month.
+[Report a broken link](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose) or read the [contribution guide](CONTRIBUTING.en.md).
 
-## License
-
-The text is licensed under [CC BY-SA 4.0](LICENSE): you can copy, translate and remix it, just credit this repo and keep the same license.
+[CC BY-SA 4.0](LICENSE)

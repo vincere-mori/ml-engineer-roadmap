@@ -1,124 +1,49 @@
-# 💬 6. Modern AI - NLP, LLM, RAG
+# 6. Search and language models
 
-[Chapter 6 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/06_modern_ai.md)
+Chapter 6 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/06_modern_ai.md)
 
-> **Exercise**  |  [Build a retrieval project](#checkpoint-projects)
+> **Exercise**
+>
+> [Find out why the assistant gave a bad answer](#check-the-evidence)
 
-> For search, start with BM25 and embeddings. For generation, study attention, tokenization and answer evaluation.
+A support assistant needs to know what the delivery company actually promises. In a retrieval-augmented generation (RAG) system, a search step finds relevant passages. A language model then uses them to answer the question. You can check the two steps separately.
 
----
+## Check the evidence
 
-## Classical NLP
+A customer asks how many times they can use a locker code. Search returns the right article. It says, “The locker code expires in 48 hours.” The assistant replies, “Once.”
 
-- [ ] Tokenization (BPE, WordPiece, SentencePiece)
-- [ ] Word embeddings: Word2Vec, GloVe, FastText
-- [ ] TF-IDF, BM25 (important for RAG!)
-- [ ] Named Entity Recognition, sentiment analysis
-- [ ] spaCy, NLTK, Natasha (RU NLP)
+Which step worked? Would finding more synonyms for the word *code* fix the problem?
 
----
+<details>
+<summary><strong>Compare your diagnosis with the saved run</strong></summary>
 
-## Transformers
+Search found the article on the right topic. The article gives a time limit and says nothing about a usage limit. A better response would acknowledge that gap and refer the question to support.
 
-- [ ] **Attention is All You Need** - read the original paper **yourself**
-- [ ] Self-attention, multi-head, positional encoding (RoPE, ALiBi)
-- [ ] Encoder (BERT) vs Decoder (GPT) vs Encoder-Decoder (T5)
-- [ ] Pre-training: MLM, CLM, NSP
-- [ ] Fine-tuning vs prompt engineering vs in-context learning
+Look for `q18` in the [Qwen3 report](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/lab/README.en.md#four-original-errors). Then compare `q06`. In that case search missed the article because the customer wrote *PIN*. That's where a synonym helps.
 
----
+</details>
 
-## Large Language Models
+## Evaluate the two steps
 
-- [ ] Architecture of GPT-style models
-- [ ] Scaling laws (Chinchilla)
-- [ ] Tokenization tricks, KV-cache
-- [ ] **Instruction tuning, RLHF, DPO**
-- [ ] Quantization (GPTQ, AWQ, bitsandbytes)
-- [ ] **PEFT / LoRA / QLoRA** - fine-tune on your own hardware
-- [ ] **Reasoning models and RL post-training**: chain-of-thought, test-time compute, GRPO / RLVR
-- [ ] Architecture trends: MoE, GQA/MLA, long context, FlashAttention
-- [ ] Inference optimization: **vLLM**, **SGLang**, llama.cpp, speculative decoding, **Triton Inference Server**
-- [ ] Structured outputs (JSON schema), constrained decoding
-- [ ] **Evals**: benchmarks, LLM-as-a-judge, your own task eval set; Russian benchmarks MERA, ruMTEB
+| Step | What to save | What to check |
+| --- | --- | --- |
+| Search | Top five passages and their versions | Did the right passage appear? |
+| Evidence | The question and a short quote | Does the quote contain the requested fact? |
+| Reply | Answer, citation or handoff | Can you verify each claim against the quote? |
 
-### Russian LLMs
-- [ ] **YandexGPT** API, **GigaChat** API (Sber)
-- [ ] Open weights: **GigaChat 3** (`ai-sage`, MoE), **T-Pro 2.0** (`t-tech`), **YandexGPT-5-Lite-8B** (`yandex`)
-- [ ] Compare an open-weight model and an available API on identical Russian requests. Check the weights license and memory use.
+Try the [four-article search exercise](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/01_service.md#run-a-search). Add one question about a locker PIN and one about a bank PIN. A synonym that fixes the first can introduce an error on the second.
 
----
+## Pick a direction
 
-## RAG (Retrieval-Augmented Generation)
+For search, compare word matching with embeddings on questions phrased differently from the handbook. Include product codes where exact matches matter. Hold out whole groups of paraphrases and record both retrieval quality and the number of unsupported replies.
 
-> When policies change, keep the document revision and indexing date with each answer.
+For language models, start with the tokenizer in the [Hugging Face course](https://huggingface.co/learn/llm-course). Inspect the tokens for the same sentence in two languages. Then try [Stanford CS336](https://stanford-cs336.github.io/) or the [code for Build a Large Language Model](https://github.com/rasbt/LLMs-from-scratch) to work through attention and training.
 
-- [ ] Pipeline: chunking >> embeddings >> vector DB >> retrieve >> rerank >> generate
-- [ ] Embedding models (e5, BGE-M3), Russian: `ai-forever/FRIDA`, `ai-sage/Giga-Embeddings-instruct`, `deepvk/USER-bge-m3`, `intfloat/multilingual-e5` (compare on ruMTEB)
-- [ ] **Vector DB**: **Qdrant**, Milvus, pgvector
-- [ ] Hybrid search (BM25 + dense)
-- [ ] Rerankers (Cohere, BGE-reranker)
-- [ ] Frameworks: **LangChain**, **LlamaIndex**, **Haystack**
-- [ ] RAG quality evaluation (ragas, your own golden dataset)
-
----
-
-## Modern CV
-
-- [ ] CLIP / SigLIP, SAM 2, DINOv3
-- [ ] VLMs: Qwen-VL, LLaVA (as a learning architecture)
-- [ ] Diffusion and flow matching: SD, FLUX, ControlNet, LoRA
-- [ ] **Kandinsky** (Sber) - open-source, can be fine-tuned
-
----
-
-## Agents
-
-- [ ] Function/tool calling
-- [ ] ReAct, plan-and-execute
-- [ ] Frameworks: LangGraph, PydanticAI, smolagents (CrewAI / AutoGen as an overview)
-- [ ] **MCP (Model Context Protocol)** - the standard way to plug in tools
-- [ ] Agent evals and tracing: Langfuse, Arize Phoenix
-- [ ] Security: prompt injection, guardrails
-
----
-
-## Before release
-
-- [ ] Hold out paraphrases and unanswerable questions. Compare BM25 and vector search using Hit@3.
-- [ ] Give the model the reference article first, then the retrieved one. Separate retrieval errors, factual errors and incorrect refusals.
-- [ ] Evaluate the base model and LoRA on identical inputs. Report cost per successful task, p95 latency and the share of fully supported answers.
-- [ ] Check access before tool execution. Simulate a timeout after a write and verify that a retry creates no duplicate ticket.
-
-Start with the [offline experiment](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md#first-experiment) and explain why stricter retrieval misses a relevant article.
-
----
-
-## Resources
-
-| Resource | Level |
-|---|:---:|
-| 🥇 [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) | ⭐⭐ |
-| 🥇 [Stanford CS336 - Language Modeling from Scratch](https://stanford-cs336.github.io/) | ⭐⭐⭐ |
-| 🥇 [Stanford CS224n](https://web.stanford.edu/class/cs224n/) | ⭐⭐⭐ |
-| 🎥 Andrej Karpathy - "Let's build GPT" / nanoGPT | ⭐⭐⭐ |
-| 📘 "Build a Large Language Model from Scratch" - Sebastian Raschka ([free code](https://github.com/rasbt/LLMs-from-scratch)) | ⭐⭐⭐ |
-| 📘 "AI Engineering" - Chip Huyen, 2025 | ⭐⭐ |
-| 📚 [The Ultra-Scale Playbook (HF)](https://huggingface.co/spaces/nanotron/ultrascale-playbook) - distributed LLM training | ⭐⭐⭐ |
-| 🎥 [karpov.courses - NLP / LLM](https://karpov.courses/) | ⭐⭐ |
-| 📚 [ai-russia.ru](https://ai-russia.ru/) - AI Alliance Russia, showcase of AI cases from Russian companies | ⭐ |
-
----
-
-## Checkpoint projects
-
-1. Write **GPT-mini** from scratch (nanoGPT-style) and train it on a Russian dataset.
-2. **RAG bot over your own knowledge base**: documents >> Qdrant >> YandexGPT/GigaChat >> Telegram bot.
-3. **Fine-tune an open model (Qwen3 / T-Pro / GigaChat 3)** through LoRA for your own task, deploy through vLLM, and compare with the base model on your own eval set.
+The [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) continues with API design, tools, permissions and evaluation.
 
 ---
 
 > [!TIP]
-> **[Go to chapter 7. MLOps & Production](07_mlops.md)**
+> **[Go to chapter 7. Running a model again](07_mlops.md)**
 
 [Back](05_deep_learning.md) / [All chapters](../../README.en.md#sections)

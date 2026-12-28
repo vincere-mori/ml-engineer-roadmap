@@ -2,11 +2,13 @@
 
 [Roadmap](../README.en.md) / [Русский](README.md)
 
+If you're following the roadmap, start with [distances in chapter 2](../docs/en/02_math.md#which-digit-is-closer) or [purchase dates in chapter 3](../docs/en/03_data.md#which-orders-count). For a local run, [clone the repository](../docs/en/03_data.md#run-the-store-example) and run the commands from its root.
+
 ## 1. Digit recognition
 
-**[View results](digits.ipynb)** / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [FAQ and local marimo setup](../docs/en/notebooks.md)
+**[View results](digits.en.ipynb)** / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) / [FAQ and local marimo setup](../docs/en/notebooks.md)
 
-The Russian notebooks let you switch models and inspect the misclassified images. Find test index 40. The simpler model got that one right.
+Start with the gallery of average digits. Which ones have the sharpest outlines? Then switch models above the confusion matrix. The final table shows the image that only the simpler model recognized correctly.
 
 [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) contains 1,797 handwritten digits, each an 8 by 8 image. The baseline averages training images within each class. It predicts the digit with the nearest average image by Euclidean distance.
 
@@ -26,7 +28,7 @@ The SVM made five errors. Three eights became ones, another eight became a nine 
 
 Measured with Python 3.12 and scikit-learn 1.9.0. The split is by image. Testing on previously unseen writers requires writer IDs and a group split.
 
-**[Return to the exercise](../docs/en/02_math.md)**
+**[Return to the distance exercise](../docs/en/02_math.md#which-digit-is-closer)**
 
 ## 2. Churn prediction
 
@@ -72,8 +74,8 @@ Recency won on both dates in this run. Bucketing loses the distinction between 1
 1. Remove the `received` filter locally. Run the [tests](test_churn.py), diagnose the failure and restore the filter.
 2. Compare recency boundaries on validation. Generate another future period for a fresh final check, including a complete label window.
 3. Add 7-day and 30-day order counts. Compare with logistic regression on the same dates.
-4. Explain why high risk does not imply a call will help. Design a [control group](../docs/en/02_math.md).
+4. Explain why high risk does not imply a call will help. Design a [control group](../docs/en/02_math.md#did-the-discount-work).
 
-[Features](../docs/en/03_data.md) / [Cutoff](../docs/en/04_classical_ml.md) / [Release](../docs/en/07_mlops.md)
+[Features](../docs/en/03_data.md) / [Choosing a metric](../docs/en/04_classical_ml.md) / [Release](../docs/en/07_mlops.md)
 
-**[Continue to model comparison](../docs/en/04_classical_ml.md)**
+**[Choose the call list in chapter 4](../docs/en/04_classical_ml.md#who-gets-a-call)**

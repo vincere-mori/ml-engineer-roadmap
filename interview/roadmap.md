@@ -1,27 +1,25 @@
 # Topics to review
 
-[Roadmap](../README.en.md) / [Question bank](questions.md) / [Practice cases](interview.md)
+[Roadmap](../README.en.md) / [Questions](questions.md) / [Practice cases](interview.md)
 
-| # | Section | File | Core of the section | Typical time |
-|---|---|---|---|---|
-| 1 | Foundations | [EN](../docs/en/01_foundations.md) / [RU](../docs/ru/01_foundations.md) | Python beyond basics (OOP, generators, typing, asyncio, GIL, pytest), algorithms and Big-O, Linux, Git, uv/ruff | 1-2 months |
-| 2 | Math | [EN](../docs/en/02_math.md) / [RU](../docs/ru/02_math.md) | Linear algebra (SVD, PCA), calculus and chain rule, probability and statistics, hypothesis tests, A/B tests, optimization | in parallel |
-| 3 | Data | [EN](../docs/en/03_data.md) / [RU](../docs/ru/03_data.md) | Advanced SQL (window functions, EXPLAIN), Pandas/Polars/DuckDB, Spark, Airflow, Kafka, ClickHouse | 1-2 months |
-| 4 | Classical ML | [EN](../docs/en/04_classical_ml.md) / [RU](../docs/ru/04_classical_ml.md) | Linear models, trees, gradient boosting (CatBoost!), metrics, validation, leakage, recsys basics | 2-3 months |
-| 5 | Deep Learning | [EN](../docs/en/05_deep_learning.md) / [RU](../docs/ru/05_deep_learning.md) | Backprop, optimizers, normalization, CNN, Transformer, PyTorch, mixed precision, DDP | 2-3 months |
-| 6 | Modern AI | [EN](../docs/en/06_modern_ai.md) / [RU](../docs/ru/06_modern_ai.md) | Transformers, LLM training and inference, LoRA, RAG, evals, agents and MCP, Russian LLMs | 2-3 months |
-| 7 | MLOps | [EN](../docs/en/07_mlops.md) / [RU](../docs/ru/07_mlops.md) | Docker, k8s, MLflow, DVC, serving (FastAPI, Triton, vLLM), CI/CD, monitoring and drift | 2 months |
-| 8 | ML System Design | [EN](../docs/en/08_system_design.md) / [RU](../docs/ru/08_system_design.md) | Interview framework, typical cases: recommendations, search, antifraud, RAG, ETA, demand | 1 month |
-| 9 | Career | [EN](../docs/en/09_career.md) / [RU](../docs/ru/09_career.md) | Internships, job boards, resume, interview stages, negotiation | ongoing |
-| 10 | Projects | [EN](../docs/en/10_projects.md) / [RU](../docs/ru/10_projects.md) | What makes a pet project strong, project ideas by level, README template | ongoing |
-| 11 | Resources | [EN](../docs/en/11_resources.md) / [RU](../docs/ru/11_resources.md) | Courses, books (with legal free versions), channels, conferences | - |
+Pick a question you found difficult and open the corresponding exercise. Try explaining your answer with one specific example from the lab.
 
-## 2027 project track
+| Interview prompt | Practice |
+| --- | --- |
+| How can two purchases look identical without being duplicates? | [Chapter 1](../docs/en/01_foundations.md#duplicate-orders) / [RU](../docs/ru/01_foundations.md) |
+| What does the interval around a three-point lift tell you? | [Chapter 2](../docs/en/02_math.md#which-digit-is-closer) / [RU](../docs/ru/02_math.md) |
+| Can a Sunday purchase leak into Monday's forecast? | [Chapter 3](../docs/en/03_data.md#which-orders-count) / [RU](../docs/ru/03_data.md) |
+| When should you keep a simple rule? | [Chapter 4](../docs/en/04_classical_ml.md#who-gets-a-call) / [RU](../docs/ru/04_classical_ml.md) |
+| What can you learn by fitting one batch? | [Chapter 5](../docs/en/05_deep_learning.md#one-batch-in-pytorch) / [RU](../docs/ru/05_deep_learning.md) |
+| How can the right article lead to the wrong answer? | [Chapter 6](../docs/en/06_modern_ai.md#check-the-evidence) / [RU](../docs/ru/06_modern_ai.md) |
+| Do matching scores guarantee the same call list? | [Chapter 7](../docs/en/07_mlops.md#a-clean-run) / [RU](../docs/ru/07_mlops.md) |
+| Would you publish the batch if the code ran but the input counts changed? | [Chapter 8](../docs/en/08_system_design.md#the-morning-batch) / [RU](../docs/ru/08_system_design.md) |
+| How would you describe a model that lost to its baseline? | [Chapter 9](../docs/en/09_career.md#writing-a-resume-entry) / [RU](../docs/ru/09_career.md) |
+| What made the weekly bike rental forecast fail? | [Chapter 10](../docs/en/10_projects.md#forecast-the-next-day) / [RU](../docs/ru/10_projects.md) |
+| Which book would help you check your validation method? | [Chapter 11](../docs/en/11_resources.md#free-books) / [RU](../docs/ru/11_resources.md) |
 
-For a hands-on plan, reuse the churn prediction case across chapters. Start with deduplicated events (1), separate the effect of outreach from churn risk (2), build features as of midnight (3) and evaluate a daily list of up to 100 customers (4). Then release a versioned model (7), rehearse a missing batch (8) and publish the evidence (10).
+## Practicing with one project
 
-For deep learning, try the profiling exercise in chapter 5. For LLM systems, compare retrieval and generation in chapter 6.
+Start with the [churn results](../lab/README.en.md#2-churn-prediction). Describe the input cutoff, the outcome window and why the team only calls 100 customers. Then change one constraint. What would break if yesterday's orders arrived a day late?
 
-## Choosing questions
-
-Start with the junior questions on data, validation and model evaluation. Once you can explain your choices with an example, try a middle or senior question on the same topic. For system design practice, choose a case close to your project and change one constraint.
+For a follow-up, have a partner pick a [design case](interview.md#ml-system-design-cases). Spend the first few minutes agreeing on the decision, the cost of a mistake and the information available at prediction time.

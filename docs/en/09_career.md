@@ -1,96 +1,73 @@
-# 💼 9. Career in the Russian Market
+# 9. Your first ML job
 
-[Chapter 9 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/09_career.md)
+Chapter 9 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/09_career.md)
 
-> **Exercise**  |  [Choose a target role](#choose-a-direction)
+> **Exercise**
+>
+> [Describe a project in two sentences](#writing-a-resume-entry)
 
----
+Open five listings you'd actually apply for. Highlight the tasks that turn up more than once. For each one, find something you could show an interviewer. A link to a query that catches late purchases says more than a list of database products.
 
-## Choose a direction
-
-Take five relevant job listings and list recurring tasks. Separate requirements from preferences. Link each requirement to code, a report or an experiment.
-
-| Sample requirement | Interview evidence |
+| The role mentions | Evidence you could bring |
 | --- | --- |
-| Time-dependent data | Point-in-time SQL and a leakage test |
-| Model training and evaluation | Baseline comparison on a held-out period |
-| Serving | p95 under load and a rollback example |
-| RAG | Labeled questions, retrieval metrics and a failed answer review |
+| Time-dependent features | [A query and a leakage test](03_data.md#try-the-filter-in-sql) |
+| Model selection | [Two scores on a held-out period](04_classical_ml.md#who-gets-a-call) |
+| Reproducibility | [A clean run](07_mlops.md#a-clean-run) with the input snapshot |
+| RAG | [A reply that got the right document but the wrong answer](06_modern_ai.md#check-the-evidence) |
 
-Coming from data engineering? Start with features and validation. Coming from backend? Serve an existing model, reproduce training and check its metrics.
+## Writing a resume entry
 
-## Where to look
+Pick an experiment you ran yourself. In the first sentence, name the decision. In the second, say what you compared and how it turned out. Label simulated data as such.
 
-### Internships
+<details>
+<summary><strong>Example for the churn lab</strong></summary>
 
-Check each program's application dates, eligibility and hours. Look at Yandex, T-Bank, Sber, VK, Avito, Ozon, MTS and X5. Available teams and intake dates vary throughout the year.
+I compared two ways to prioritize 100 customers for a call using simulated order histories. On the test date, a rule based on time since purchase identified 70 customers who made no further purchases in 30 days, compared with 67 for the model.
 
-### Platforms
-- 🎯 **[hh.ru](https://hh.ru)** - main platform
-- 🎯 **[getmatch.ru](https://getmatch.ru)** - IT offers, transparent salaries
-- 🎯 **[habr.com/career](https://career.habr.com)** - Habr Career
-- 🎯 **[geekjob.ru](https://geekjob.ru)**
-- 💬 **Telegram**: [Data Science Jobs](https://t.me/datasciencejobs), job posts in the [ODS](https://ods.ai) community
+You can explain why you kept the rule. You'd need a separate experiment to claim the calls prevented churn.
 
-### Additional tracks
-- 🎓 [Yandex School of Data Analysis](https://shad.yandex.ru/) offers advanced training in data analysis and ML. Yandex has a separate [application process for internships](https://yandex.ru/yaintern/internship).
-- 🎓 **AI Talent Hub ITMO** - AI programs
-- 🎓 **AIRI** - Skoltech + AI Research Institute
-- 🎓 **AI Master's degree** at ITMO / MIPT / HSE / Skoltech
+</details>
 
----
+If you need a project, try [forecasting bike rentals](10_projects.md#forecast-the-next-day). Be ready to explain which facts you could have known the evening before the forecast.
 
-## 📝 Resume: What Matters in Russia
+## Preparing for an interview
 
-- 1 page, no fluff
-- **Technology stack** in a separate block near the top
-- Projects with **metrics**: "improved precision from 0.72 to 0.81", "sped up inference 3.2× with ONNX"
-- GitHub profile with **pinned** projects
-- No photo for Habr Career / getmatch; hh allows it
+Pick a topic in the [question bank](../../interview/questions.md). Answer aloud before opening the notes. For a design round, ask a friend to change a constraint halfway through a [case](../../interview/interview.md#ml-system-design-cases). For coding practice, choose a [task](../../interview/interview.md#ml-coding-tasks) and write a small example with the expected output first.
 
-### Structure
-1. Contacts + Telegram + GitHub
-2. About me, 3–4 lines
-3. Skills / stack
-4. Experience / projects
-5. Education
-6. Extra: competitions, articles, certificates
+## Looking for work in Russia
 
----
+[Habr Career](https://career.habr.com/vacancies), [hh.ru](https://hh.ru), [getmatch](https://getmatch.ru) and [ODS](https://ods.ai) are starting points. For internships, check dates, hours and eligibility on the program page, such as [Yandex internships](https://yandex.ru/yaintern/internship). Compare base pay, bonus rules, taxes and on-call duties over the same period.
 
-## 🎤 Typical Russian Interview Structure
+## Salaries
 
-| Stage | What they ask | Preparation |
-|---|---|---|
-| HR | motivation, soft skills, grade | prepare answers in advance |
-| Coding | LeetCode Easy/Medium | explain complexity and edge cases |
-| ML/DL theory | classical + DL + sometimes LLM | deep, with derivations |
-| ML System Design | product case | books + cases |
-| Final / cross-team | culture fit, questions | prepare your own |
+<details>
+<summary><strong>Historical salary ranges in Russia</strong></summary>
 
----
+These ranges are historical figures for 2025-2026, in thousands of RUB.
 
-## 💸 How to Negotiate
+| Location | Junior | Middle |
+| --- | ---: | ---: |
+| Moscow | 104-181 | 200-300 |
+| St Petersburg | 90-147 | 180-250 |
+| Regions | 70-122 | 128-200 |
+| Remote | 61-150 | 150-260 |
 
-- Compare the offer with ranges for similar roles and ask whether the amount is before or after tax
-- Clarify the company's **grading system**
-- Compare 2–3 offers **in parallel**, even if you like the main one
-- **Do not name** your current/desired number first at early stages
-- Compare fixed pay, bonus terms and payment dates
+| Location | Senior | Lead / Architect |
+| --- | ---: | ---: |
+| Moscow | 290-400 | 375-550 |
+| St Petersburg | 300-420 | 380-442 |
+| Regions | 296-346 | 365-528 |
+| Remote | 275-400 | 320-460 |
 
----
+From the [Habr Education ML engineer profile](https://edu.habr.com/professions/ml-inzhener). The source table does not specify whether the figures are before or after tax and has no separate intern row.
 
-## 🗣️ Communities
+To compare an offer, check listings for your role, city and work arrangement on [Habr Career](https://career.habr.com/vacancies), [getmatch](https://getmatch.ru) and [hh.ru](https://hh.ru).
 
-- [ODS.ai](https://ods.ai) - a Russian-speaking ML community
-- **ML Trainings** - Yandex meetups
-- **Data Coffee** - podcast
-- Local meetups and student labs at technical universities
-- Local events: ML Party (T-Bank), Data Fest, AI Journey (Sber)
+</details>
 
 ---
 
 > [!TIP]
-> **[Go to chapter 10. Pet Projects and Portfolio](10_projects.md)**
+> **[Go to chapter 10. A portfolio project](10_projects.md)**
 
 [Back](08_system_design.md) / [All chapters](../../README.en.md#sections)

@@ -1,34 +1,28 @@
-# 🤝 How to help the roadmap
+# Suggest a change
 
-[Русский](CONTRIBUTING.md) · **English**
+[Русский](CONTRIBUTING.md) / **English**
 
-Thanks for stopping by. ML moves fast and I can't keep track of everything alone, so any help is genuinely useful.
+[Open an issue](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose) with the chapter, the part that caused trouble and your suggested fix. If an example failed, include the command, Python version and error message. Remove personal details first.
 
-## What helps the most
+## Suggest a resource
 
-- **Dead and outdated links.** A course moved, a repo got archived, a tool nobody uses anymore. Links are checked automatically once a month, but human eyes still catch more.
-- **Good resources that are missing.** Especially free ones, and especially in Russian.
-- **Market experience.** If you've been interviewing recently and see that something here is off (they ask different things, the stack changed, salaries moved), tell me. That's the most valuable kind of feedback.
-- **Typos and clumsy wording.** Also welcome.
+Link to the author, publisher or course page. Tell readers which section to open and what they can try. If only the sample chapters or code are free, say so next to the link. Skip referral links and unauthorized copies of paid books.
 
-## How to suggest something
+## Change a lab
 
-**The easiest way** is to open an [issue](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose). There are templates for "Suggest a resource" and "Error or dead link". A couple of lines is enough.
+Keep the baseline, describe the split and give a command that reproduces the result. From the repository root, run the tests and the example you changed.
 
-**If you want to fix it yourself**, send a PR:
+```bash
+python -m unittest discover -s lab
+python lab/churn.py
+```
 
-1. Fork the repo and create a branch.
-2. Update **both** versions, `docs/ru/` and `docs/en/`. If Russian is hard for you, update only the English one and say so in the PR, I'll do the rest.
-3. Briefly explain why in the PR description. For example: "TGI was archived in 2026, replaced it with SGLang".
-4. Give each [interview question](interview/questions.md) a level (J/M/S) and put the answer notes in a collapsible section. Add [design cases and coding tasks](interview/interview.md) separately.
+For the [digit experiment](lab/README.en.md#1-digit-recognition), check the [marimo source](lab/explore_digits_en.py) and [Colab notebook](lab/digits.en.ipynb) if you change the split. Compare the results with the Russian versions as well.
 
-## A few rules to keep things tidy
+## Send a pull request
 
-- **No pirated books.** No PDFs and no file-sharing links to paid books. Only official pages, and if the author published the book for free, a link to their site.
-- **No ads.** Paid courses are fine if they're really strong and there's something to say about them, but no referral links.
-- **Check a link before adding it.** Obvious, but half of all dead links start this way.
-- **Less but better.** This is a roadmap, not an awesome list. If a section already has three good courses on a topic, a fourth one only makes sense if it's clearly better.
+Create a branch in your fork. Explain what changes for the reader and how you checked it. Update both language versions for shared changes, or flag the passage that needs translation.
 
-## License
+For [interview questions](interview/questions.md), include a level and keep the answer notes inside a collapsible section. [Design cases and coding tasks](interview/interview.md) have their own page.
 
-Everything in this repo is under [CC BY-SA 4.0](LICENSE). By sending a PR you agree that your change is released under the same license.
+Contributions use the repository's [CC BY-SA 4.0 license](LICENSE).
