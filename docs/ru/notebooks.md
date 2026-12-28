@@ -1,55 +1,86 @@
 # FAQ
 
-[Все главы](../../README.md) / [English](../en/notebooks.md)
+[Все главы](../../README.md#разделы) / [English](../en/notebooks.md)
 
-**[Посмотреть блокнот с результатами](../../lab/digits.ipynb)** или [запустить в Google Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb).
+## С чего начать
 
 <details>
-<summary>В каком порядке проходить главы и практику?</summary>
+<summary><strong>Сколько математики нужно до первой модели?</strong></summary>
 
-Начни с [первой главы](01_foundations.md). В начале каждой главы есть ссылка на задание, в конце переход к следующей теме. Блокнот понадобится в разделе про рисунки. Список [примеров кода](../../lab/README.md) можно открывать по мере надобности.
+Для [первого классификатора](02_math.md#на-что-похож-рисунок) достаточно понимать, что такое среднее и расстояние между точками. Попробуй посчитать, какой из двух образцов ближе к новому рисунку.
+
+Производные пригодятся, когда дойдёшь до изменения весов, а вероятность и статистика понадобятся для сравнения экспериментов. В [главе 2](02_math.md) есть примеры для каждой темы.
 
 </details>
 
 <details>
-<summary>Что посмотреть в блокноте?</summary>
+<summary><strong>Я знаю Python и SQL. Что можно пропустить?</strong></summary>
 
-Сравни средние рисунки цифр, затем посмотри, какие цифры путает SVM. В последней таблице индекс относится к тестовой выборке.
-
-В Colab поменяй значение `model` и выполни ячейки ниже. В marimo выбери другую модель над матрицей ошибок.
+Попробуй [задачу с запоздавшими покупками](03_data.md#как-собрать-признаки-на-конкретную-дату). Если можешь восстановить покупки на нужную дату и объяснить, почему некоторые строки пришлось отбросить, переходи к [сравнению моделей](04_classical_ml.md).
 
 </details>
 
 <details>
-<summary>Как запустить без установки Python?</summary>
+<summary><strong>Какие главы нужны для проекта с таблицами?</strong></summary>
 
-Открой [Google Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb). В меню «Среда выполнения» выбери «Выполнить все». Для этого примера хватит CPU. Если хочешь сохранить правки, сделай копию на Google Диске. [FAQ Colab](https://research.google.com/colaboratory/faq.html)
+Пройди [подготовку данных](03_data.md) и [классический ML](04_classical_ml.md), затем возьми [задачу велопроката](10_projects.md). Когда появится первый прогноз, вернись к [повторному запуску](07_mlops.md). Нейросети и языковые модели для этого проекта можно отложить.
+
+</details>
+
+## Разбор результатов
+
+<details>
+<summary><strong>Почему у меня другая точность на цифрах?</strong></summary>
+
+Сверь разбиение с [блокнотом](../../lab/digits.ipynb). В обучении 1437 рисунков, в тесте 360. Параметры разбиения заданы в разделе «Одинаковый тест». Важны и `random_state=127`, и `stratify=y`.
+
+У SVM проверь `C=5`. Если всё совпало, сравни индексы ошибок. Одинаковое число промахов ещё не означает, что модели ошибаются на одних рисунках.
 
 </details>
 
 <details>
-<summary>Почему на GitHub виден только код? Как открыть marimo?</summary>
+<summary><strong>Модель проиграла правилу. Это провал проекта?</strong></summary>
 
-GitHub показывает [файл marimo](../../lab/explore_digits.py) как обычный Python-код. Для чтения с выводом ячеек открой [версию .ipynb](../../lab/digits.ipynb). Если предпросмотр GitHub не загрузился, есть [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb).
+В [примере с оттоком](04_classical_ml.md#когда-важны-первые-сто-мест) правило оказалось точнее на обеих датах. Для списка звонков пока разумно оставить его.
 
-Для локального запуска нужны Git и Python 3.11+. Если репозиторий уже есть, открой терминал в его корне и пропусти первые две команды.
+В отчёте покажи, на каких клиентах изменился порядок и как ты проверил, что обе версии видели одни и те же покупки. [Пример такой записи](../../PROGRESS.md#пример-записи).
+
+</details>
+
+## Запуск кода
+
+<details>
+<summary><strong>Где менять код и смотреть графики?</strong></summary>
+
+**[Посмотреть готовые графики](../../lab/digits.ipynb)** можно прямо на GitHub.
+
+**[Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)**. Войди в аккаунт Google и выбери «Среда выполнения» >> «Выполнить все». Для сравнения выбери «Ближайший центр» в поле `model` и выполни эту и следующие ячейки ещё раз.
+
+</details>
+
+<details>
+<summary><strong>Как открыть marimo на своём компьютере?</strong></summary>
+
+Понадобятся Git и Python 3.11 или новее. Если проект уже скачан, начни с третьей команды из папки `ml-engineer-roadmap`.
 
 ```bash
 git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
 cd ml-engineer-roadmap
 python -m pip install marimo numpy pandas scikit-learn matplotlib
-marimo run lab/explore_digits.py
+python -m marimo edit lab/explore_digits.py
 ```
 
-Чтобы менять код, замени `marimo run` на `marimo edit`. [Как работает пересчёт ячеек](https://docs.marimo.io/guides/reactivity/)
+В [блокноте marimo](../../lab/explore_digits.py) выбери другую модель над матрицей ошибок. Графики пересчитаются сами. Для просмотра без редактора замени `edit` на `run`.
 
 </details>
 
 <details>
-<summary>Что делать, если команда marimo не найдена?</summary>
+<summary><strong>Почему Python не находит lab/churn.py?</strong></summary>
 
-Установи библиотеки из предыдущего пункта в том же окружении, из которого запускаешь Python. Вместо `marimo run` можно вызвать `python -m marimo run lab/explore_digits.py` из корня проекта.
+Команды из глав рассчитаны на запуск из папки, где рядом лежат `README.md` и каталог `lab`. В Windows проверь содержимое командой `dir`, в macOS или Linux командой `ls`. Если ты уже внутри `lab`, выполни `python churn.py`.
 
 </details>
 
-**[Вернуться к заданию главы 2](02_math.md#на-что-похож-рисунок)**
+---
+
+[Вернуться к списку глав](../../README.md#разделы)
