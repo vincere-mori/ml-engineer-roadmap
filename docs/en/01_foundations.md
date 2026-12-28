@@ -1,6 +1,8 @@
 # 🐍 1. Foundations - Python, algorithms, CS
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/01_foundations.md)
+[Chapter 1 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/01_foundations.md)
+
+> **Exercise**  |  [Check a store event log for duplicates](#checkpoint-project)
 
 > Start with functions, dictionaries, files, Git and tests. Return to concurrency and OS internals when building a service.
 
@@ -69,5 +71,7 @@ Check that reloading the file leaves purchase counts unchanged. Report the rejec
 
 ---
 
-<!-- nav -->
-[Contents](../../README.en.md) / Next - [📐 2. Math for ML](02_math.md)
+> [!TIP]
+> **[Go to chapter 2. Math for ML](02_math.md)**
+
+[All chapters](../../README.en.md#sections)

@@ -1,6 +1,8 @@
 # 🗄️ 3. Data Engineering for ML
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/03_data.md)
+[Chapter 3 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/03_data.md)
+
+> **Exercise**  |  [Rebuild a historical feature table](#year-project-point-in-time-features)
 
 > Start with SQL and pandas. Add Spark and message queues when you have a volume or streaming requirement.
 
@@ -79,6 +81,8 @@
 
 ## Year project. Point-in-time features
 
+[Run the churn lab](../../lab/README.en.md#2-churn-prediction) and inspect the [feature tests](../../lab/test_churn.py).
+
 Let `t` be midnight UTC. For each customer with a purchase in the last 90 days, predict whether they will make no purchase in the next 30 days.
 
 - [ ] Keep only events where `event_at < t` and `received_at < t`. Count orders over 7 and 30 days and compute time since the last purchase.
@@ -101,5 +105,7 @@ An ETL pipeline in Airflow:
 
 ---
 
-<!-- nav -->
-Back - [📐 2. Math for ML](02_math.md) / [Contents](../../README.en.md) / Next - [🤖 4. Classical ML](04_classical_ml.md)
+> [!TIP]
+> **[Go to chapter 4. Classical ML](04_classical_ml.md)**
+
+[Back](02_math.md) / [All chapters](../../README.en.md#sections)

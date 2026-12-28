@@ -1,6 +1,8 @@
 # 💬 6. Modern AI - NLP, LLM, RAG
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/06_modern_ai.md)
+[Chapter 6 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/06_modern_ai.md)
+
+> **Exercise**  |  [Build a retrieval project](#checkpoint-projects)
 
 > For search, start with BM25 and embeddings. For generation, study attention, tokenization and answer evaluation.
 
@@ -116,5 +118,7 @@ Start with the [offline experiment](https://github.com/vincere-mori/ai-engineer-
 
 ---
 
-<!-- nav -->
-Back - [🧠 5. Deep Learning](05_deep_learning.md) / [Contents](../../README.en.md) / Next - [⚙️ 7. MLOps & Production](07_mlops.md)
+> [!TIP]
+> **[Go to chapter 7. MLOps & Production](07_mlops.md)**
+
+[Back](05_deep_learning.md) / [All chapters](../../README.en.md#sections)

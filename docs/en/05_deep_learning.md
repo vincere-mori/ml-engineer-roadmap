@@ -1,6 +1,8 @@
 # 🧠 5. Deep Learning
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/05_deep_learning.md)
+[Chapter 5 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/05_deep_learning.md)
+
+> **Exercise**  |  [Find the training bottleneck](#practice-debugging-slow-training)
 
 > Write one PyTorch training loop. Choose an architecture for your task and defer distributed training.
 
@@ -86,5 +88,7 @@
 
 ---
 
-<!-- nav -->
-Back - [🤖 4. Classical ML](04_classical_ml.md) / [Contents](../../README.en.md) / Next - [💬 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md)
+> [!TIP]
+> **[Go to chapter 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md)**
+
+[Back](04_classical_ml.md) / [All chapters](../../README.en.md#sections)

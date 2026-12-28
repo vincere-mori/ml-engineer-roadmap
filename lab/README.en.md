@@ -4,7 +4,7 @@
 
 ## 1. Digit recognition
 
-[Explore in marimo](explore_digits.py) / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Setup and exercises](../docs/en/notebooks.md)
+**[View results](digits.ipynb)** / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [FAQ and local marimo setup](../docs/en/notebooks.md)
 
 The Russian notebooks let you switch models and inspect the misclassified images. Find test index 40. The simpler model got that one right.
 
@@ -25,6 +25,8 @@ The [script](digits.py) holds out a stratified 20% sample. Both models train on 
 The SVM made five errors. Three eights became ones, another eight became a nine and one nine became a five. Plot them beside the average digits. What does a single centroid per class miss?
 
 Measured with Python 3.12 and scikit-learn 1.9.0. The split is by image. Testing on previously unseen writers requires writer IDs and a group split.
+
+**[Return to the exercise](../docs/en/02_math.md)**
 
 ## 2. Churn prediction
 
@@ -73,3 +75,5 @@ Recency won on both dates in this run. Bucketing loses the distinction between 1
 4. Explain why high risk does not imply a call will help. Design a [control group](../docs/en/02_math.md).
 
 [Features](../docs/en/03_data.md) / [Cutoff](../docs/en/04_classical_ml.md) / [Release](../docs/en/07_mlops.md)
+
+**[Continue to model comparison](../docs/en/04_classical_ml.md)**

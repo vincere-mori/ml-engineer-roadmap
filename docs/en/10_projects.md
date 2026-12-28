@@ -1,6 +1,8 @@
 # 🎯 10. Pet Projects and Portfolio
 
-> [📋 Contents](../../README.en.md) / [🇷🇺 Русский](../ru/10_projects.md)
+[Chapter 10 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/10_projects.md)
+
+> **Exercise**  |  [Package the churn project](#assemble-the-churn-project)
 
 > Choose a project you can reproduce and explain. Show a decision that changed after an experiment.
 
@@ -106,5 +108,7 @@ Python, PyTorch, FastAPI, Docker, …
 
 ---
 
-<!-- nav -->
-Back - [💼 9. Career in the Russian Market](09_career.md) / [Contents](../../README.en.md) / Next - [📖 11. Free courses and books](11_resources.md)
+> [!TIP]
+> **[Go to chapter 11. Free courses and books](11_resources.md)**
+
+[Back](09_career.md) / [All chapters](../../README.en.md#sections)

@@ -1,12 +1,16 @@
 # 📐 2. Math for ML
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/02_math.md)
+[Chapter 2 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/02_math.md)
+
+> **Exercise**  |  [Measure the effect of an offer](#practice-measuring-retention)
 
 > Start with vectors, derivatives and probability. Revisit constrained optimization after linear models.
 
 ---
 
 ## Linear Algebra
+
+[View the ten average digit images](../../lab/digits.ipynb) and compare pixel distances. The notebook includes the plots.
 
 - [ ] Vectors, matrices, operations
 - [ ] Dot product / cross product, norms
@@ -85,5 +89,7 @@ If 310 out of 1,000 customers return in the first group and 280 out of 1,000 ret
 
 ---
 
-<!-- nav -->
-Back - [🐍 1. Foundations - Python, algorithms, CS](01_foundations.md) / [Contents](../../README.en.md) / Next - [🗄️ 3. Data Engineering for ML](03_data.md)
+> [!TIP]
+> **[Go to chapter 3. Data Engineering for ML](03_data.md)**
+
+[Back](01_foundations.md) / [All chapters](../../README.en.md#sections)

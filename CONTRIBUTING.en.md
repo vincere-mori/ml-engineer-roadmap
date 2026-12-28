@@ -20,7 +20,7 @@ Thanks for stopping by. ML moves fast and I can't keep track of everything alone
 1. Fork the repo and create a branch.
 2. Update **both** versions, `docs/ru/` and `docs/en/`. If Russian is hard for you, update only the English one and say so in the PR, I'll do the rest.
 3. Briefly explain why in the PR description. For example: "TGI was archived in 2026, replaced it with SGLang".
-4. Working on ML Coach? It lives in `plugins/ml-roadmap/skills/ml-coach/`. Interview questions are in `references/questions.md`, system design cases in `references/interview.md`. Add new questions with a level (J/M/S) and the key points of a good answer.
+4. Give each [interview question](interview/questions.md) a level (J/M/S) and put the answer notes in a collapsible section. Add [design cases and coding tasks](interview/interview.md) separately.
 
 ## A few rules to keep things tidy
 

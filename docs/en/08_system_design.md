@@ -1,6 +1,8 @@
 # 🏗️ 8. ML System Design
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/08_system_design.md)
+[Chapter 8 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/08_system_design.md)
+
+> **Exercise**  |  [Investigate a failed batch](#year-project-morning-batch-failure)
 
 > Pick one case. Spend 30 minutes explaining the data, metric and failure handling.
 
@@ -72,5 +74,7 @@ Explain why batch scoring fits this scenario and what would warrant online servi
 
 ---
 
-<!-- nav -->
-Back - [⚙️ 7. MLOps & Production](07_mlops.md) / [Contents](../../README.en.md) / Next - [💼 9. Career in the Russian Market](09_career.md)
+> [!TIP]
+> **[Go to chapter 9. Career in the Russian Market](09_career.md)**
+
+[Back](07_mlops.md) / [All chapters](../../README.en.md#sections)

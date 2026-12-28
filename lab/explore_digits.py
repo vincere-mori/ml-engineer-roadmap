@@ -59,7 +59,7 @@ def _(mo):
     mo.md(r"""
     ## Два прогноза
 
-    Усредни изображения каждой цифры на обучении. Ближайший средний рисунок даст первый прогноз. Второй получим с помощью метода опорных векторов (SVM).
+    Для каждой цифры усредним яркости пикселей на обучающих рисунках. Получится десять образцов. Первый алгоритм выбирает ближайший к рисунку образец. С ним сравним метод опорных векторов (SVM).
     """)
     return
 
@@ -71,7 +71,20 @@ def _(SVC, np, pairwise_distances_argmin, x_test, x_train, y_train):
 
     svm = SVC(C=5).fit(x_train, y_train)
     predictions = {"Ближайший центр": baseline, "SVM": svm.predict(x_test)}
-    return (baseline, predictions)
+    return (baseline, centers, predictions)
+
+
+@app.cell
+def _(centers, plt):
+    gallery, _axes = plt.subplots(2, 5, figsize=(7, 3))
+    for _digit, _ax in enumerate(_axes.flat):
+        _ax.imshow(centers[_digit].reshape(8, 8), cmap="gray", vmin=0, vmax=16)
+        _ax.set_title(str(_digit))
+        _ax.axis("off")
+
+    gallery.tight_layout()
+    gallery
+    return
 
 
 @app.cell
@@ -163,7 +176,7 @@ def _(baseline, pd, predictions, y_test):
         "Метка": y_test, "Центр": baseline, "SVM": predictions["SVM"]
     })
     regressions = comparison[(baseline == y_test) & (predictions["SVM"] != y_test)]
-    regressions
+    regressions.rename_axis("Индекс в тесте").reset_index()
     return
 
 
@@ -173,6 +186,8 @@ def _(mo):
     Выбери один индекс из таблицы и выведи рисунок через `plt.imshow(x_test[индекс].reshape(8, 8))`. Попробуй назвать цифру, закрыв подписи.
 
     В следующем эксперименте выдели валидацию из обучающей части и подбирай параметр `C` только на ней. Для честной оценки после изучения этих ошибок пригодятся новые изображения.
+
+    **[Вернуться к математике в главе 2](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md)**
     """)
     return
 

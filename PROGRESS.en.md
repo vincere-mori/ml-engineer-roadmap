@@ -4,7 +4,7 @@
 
 > This is a template. Fork the repo and keep your log right here, in your fork. Every couple of weeks sit down and write a couple of lines: what you did and what's next. Sounds boring, but half a year later it's nice to scroll back and see how far you've come.
 >
-> You can also skip the manual log: [ML Coach](README.en.md#ml-coach-interview-trainer) keeps track of your progress after every session. Or open an issue from the "My progress" template in your fork and tick things off there.
+> After a [practice interview](interview/interview.md), write down one question you found difficult and what you would do differently next time.
 
 ---
 

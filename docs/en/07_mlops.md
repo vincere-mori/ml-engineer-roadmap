@@ -1,6 +1,8 @@
 # ⚙️ 7. MLOps & Production
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/07_mlops.md)
+[Chapter 7 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/07_mlops.md)
+
+> **Exercise**  |  [Practise a release and rollback](#year-project-release-and-rollback)
 
 > Reproduce training and release on one machine first. Clusters and automatic retraining can wait.
 
@@ -112,5 +114,7 @@ Monitor availability and feature distributions immediately. Once labels mature, 
 
 ---
 
-<!-- nav -->
-Back - [💬 6. Modern AI - NLP, LLM, RAG](06_modern_ai.md) / [Contents](../../README.en.md) / Next - [🏗️ 8. ML System Design](08_system_design.md)
+> [!TIP]
+> **[Go to chapter 8. ML System Design](08_system_design.md)**
+
+[Back](06_modern_ai.md) / [All chapters](../../README.en.md#sections)

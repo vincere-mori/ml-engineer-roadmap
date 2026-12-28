@@ -1,6 +1,8 @@
 # 8. Как устроена ML-система
 
-[Маршрут](../../README.md) / [Практикум](../../lab/README.md) / [Книги](11_resources.md#бесплатные-книги) / [English](../en/08_system_design.md)
+[Глава 8 из 11](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/08_system_design.md)
+
+> **Задание**  |  [Разобраться, почему изменился утренний список](#задача-для-самопроверки)
 
 На собеседовании по ML System Design обычно дают задачу с неполным условием. Прежде чем рисовать архитектуру, я бы выяснил, кто пользуется прогнозом и сколько времени может ждать.
 
@@ -51,8 +53,11 @@
 
 На собеседовании начни с частоты прогнозов, допустимой задержки и цены ошибки. Нарисуй простую схему. Затем измени одно условие. Например, операторам понадобилась оценка сразу после покупки. Объясни, какие части придётся переделать, а что останется прежним.
 
-[Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) / [Задачи на проектирование](../../plugins/ml-roadmap/skills/ml-coach/references/interview.md)
+[Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) / [Задачи на проектирование](../../interview/interview.md)
 
 ---
 
-[7. Как выпустить модель](07_mlops.md) / [К главам](../../README.md#разделы) / [9. Первая работа в ML](09_career.md)
+> [!TIP]
+> **[Перейти к главе 9. Первая работа в ML](09_career.md)**
+
+[Назад](07_mlops.md) / [Все главы](../../README.md#разделы)

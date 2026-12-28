@@ -13,7 +13,7 @@ cd ml-engineer-roadmap
 
 ## 1. Распознавание цифр
 
-[Блокнот marimo](explore_digits.py) / [Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Как запустить и что проверить](../docs/ru/notebooks.md)
+**[Посмотреть результаты](digits.ipynb)** / [Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [FAQ и запуск marimo](../docs/ru/notebooks.md)
 
 В Colab можно сразу выполнить все ячейки. Ниже есть вариант для тех, кому удобнее запускать обычный скрипт из терминала.
 
@@ -34,6 +34,8 @@ python lab/digits.py
 У SVM пять ошибок. Три восьмёрки она приняла за единицы, одну за девятку, а девятку за пятёрку. Нарисуй эти примеры и сравни со средними образцами. В чём недостаток одного центра на класс?
 
 Результат получен на Python 3.12 и scikit-learn 1.9.0. Разбиение сделано по изображениям. Для проверки на почерке новых людей нужны идентификаторы авторов и отдельное разбиение по ним.
+
+**[Вернуться к заданию](../docs/ru/02_math.md#на-что-похож-рисунок)**
 
 ## 2. Прогноз оттока
 
@@ -82,3 +84,5 @@ python -m unittest discover -s lab
 4. Объясни, почему высокий риск оттока не гарантирует пользу звонка. Спроектируй [контрольную группу](../docs/ru/02_math.md).
 
 [Подготовка признаков](../docs/ru/03_data.md) / [Выбор порога](../docs/ru/04_classical_ml.md) / [Выпуск модели](../docs/ru/07_mlops.md)
+
+**[Сравнить два списка клиентов в главе 4](../docs/ru/04_classical_ml.md#когда-важны-первые-сто-мест)**

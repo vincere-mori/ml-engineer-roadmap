@@ -4,13 +4,18 @@
 
 [Русский](README.md) / **English**
 
-[Start](#where-to-start) / [Sections](#sections) / [12-month plan](#12-month-plan) / [Free resources](docs/en/11_resources.md) / [ML Coach](#ml-coach-interview-trainer)
+[Start](#where-to-start) / [Sections](#sections) / [12-month plan](#12-month-plan) / [Free resources](docs/en/11_resources.md) / [Interview practice](#interview-practice)
 
 </div>
 
-**How do you train a model and decide whether to ship it?** Start with digit recognition. Then build a churn prediction service, check for leakage and recover from a failed release.
+A self-study guide to machine learning engineering. The examples use handwritten digits and a store's purchase history.
 
 ## Where to start
+
+> [!TIP]
+> **[Start with chapter 1. Python and your first tests](docs/en/01_foundations.md)**
+>
+> Each chapter includes an exercise and a link to the next one. [Notebook FAQ](docs/en/notebooks.md)
 
 - **First project.** Run [digit recognition](lab/README.en.md). New to Python? Try the [free tutorial](https://docs.python.org/3/tutorial/).
 - **Already work with data?** Start with [churn prediction](lab/churn.py) and [feature checks](docs/en/03_data.md).
@@ -19,7 +24,7 @@
 
 ## Two experiments
 
-[Explore mistakes in marimo](docs/en/notebooks.md) / [Google Colab, RU](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Free books](docs/en/11_resources.md#free-books)
+[View the results on GitHub](lab/digits.ipynb) / [Google Colab, RU](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Free books](docs/en/11_resources.md#free-books)
 
 | Task | Baseline | Model |
 | --- | --- | --- |
@@ -122,40 +127,9 @@ gantt
 - [ ] Demonstrate a reproducible run, tests, a monitoring chart and a rollback.
 - [ ] Walk through a project failure and show how the fix was verified.
 
-## ML Coach: interview trainer
+## Interview practice
 
-ML Coach runs mock interviews in English and Russian. Practice with [61 questions](plugins/ml-roadmap/skills/ml-coach/references/questions.md) and [system design cases](plugins/ml-roadmap/skills/ml-coach/references/interview.md) in an agent that supports `SKILL.md`.
-
-Try "Give me a data leakage case. Ask one question at a time, then make a plan for the next week."
-
-### Install
-
-Copy this and send it to your agent:
-
-```
-Install the ML Coach skill following these instructions: https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/INSTALL.md
-```
-
-See [INSTALL.md](INSTALL.md) for agent-specific instructions.
-
-<details>
-<summary>Install manually</summary>
-
-**Claude Code**, inside a session:
-
-```
-/plugin marketplace add vincere-mori/ml-engineer-roadmap
-/plugin install ml-roadmap@ml-engineer-roadmap
-```
-
-**Codex** (and other agents with skills), in a terminal:
-
-```bash
-git clone --depth 1 https://github.com/vincere-mori/ml-engineer-roadmap.git
-mkdir -p ~/.agents/skills && cp -r ml-engineer-roadmap/plugins/ml-roadmap/skills/ml-coach ~/.agents/skills/
-```
-
-</details>
+Choose from [61 questions with answer notes](interview/questions.md), [eight system design cases](interview/interview.md#ml-system-design-cases) and [seven coding tasks](interview/interview.md#ml-coding-tasks). Try answering before you expand the notes. The [topic index](interview/roadmap.md) links each subject to the corresponding chapter.
 
 ## Salaries
 

@@ -1,8 +1,8 @@
 # 11. Free courses and books
 
-[Sections](../../README.en.md) / [Русский](../ru/11_resources.md) / [Lab](../../lab/README.en.md)
+[Chapter 11 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/11_resources.md)
 
-[Error analysis in marimo and Google Colab](notebooks.md) / [Free books](#free-books)
+> **Books**  |  [Choose a book for your project](#free-books)
 
 ## Where to start
 
@@ -134,5 +134,9 @@ Look for *Hands-On Machine Learning* by Aurélien Géron, *Designing Machine Lea
 
 </details>
 
-<!-- nav -->
-Back - [🎯 10. Pet Projects and Portfolio](10_projects.md) / [Contents](../../README.en.md)
+---
+
+> [!TIP]
+> **[Start interview practice](../../interview/interview.md)**
+
+[Back](10_projects.md) / [All chapters](../../README.en.md#sections)

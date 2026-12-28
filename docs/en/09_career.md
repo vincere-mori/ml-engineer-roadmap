@@ -1,6 +1,8 @@
 # 💼 9. Career in the Russian Market
 
-> [📋 Contents](../../README.en.md) / [🇷🇺 Русский](../ru/09_career.md)
+[Chapter 9 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/09_career.md)
+
+> **Exercise**  |  [Choose a target role](#choose-a-direction)
 
 ---
 
@@ -88,5 +90,7 @@ Check each program's application dates, eligibility and hours. Look at Yandex, T
 
 ---
 
-<!-- nav -->
-Back - [🏗️ 8. ML System Design](08_system_design.md) / [Contents](../../README.en.md) / Next - [🎯 10. Pet Projects and Portfolio](10_projects.md)
+> [!TIP]
+> **[Go to chapter 10. Pet Projects and Portfolio](10_projects.md)**
+
+[Back](08_system_design.md) / [All chapters](../../README.en.md#sections)

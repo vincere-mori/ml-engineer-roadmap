@@ -1,6 +1,8 @@
 # 🤖 4. Classical ML
 
-> [📋 Contents](../../README.en.md) / [Free resources](11_resources.md) / [Русский](../ru/04_classical_ml.md)
+[Chapter 4 of 11](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/04_classical_ml.md)
+
+> **Exercise**  |  [Choose whom to call first](#year-project-who-gets-a-call)
 
 > Try [digit recognition](../../lab/README.en.md). For churn, prioritize temporal validation, logistic regression and boosting.
 
@@ -104,5 +106,7 @@ Churn risk and the effect of a call are different quantities. Estimate the latte
 
 ---
 
-<!-- nav -->
-Back - [🗄️ 3. Data Engineering for ML](03_data.md) / [Contents](../../README.en.md) / Next - [🧠 5. Deep Learning](05_deep_learning.md)
+> [!TIP]
+> **[Go to chapter 5. Deep Learning](05_deep_learning.md)**
+
+[Back](03_data.md) / [All chapters](../../README.en.md#sections)
