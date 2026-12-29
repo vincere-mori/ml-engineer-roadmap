@@ -1,10 +1,8 @@
 # 3. What the store knew on Monday
 
-Chapter 3 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/03_data.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/03_data.md)
 
-> **Exercise**
->
-> [Count purchases without using future data](#which-orders-count)
+> **Exercise** / [Count purchases without using future data](#which-orders-count)
 
 A purchase happens on Sunday. The warehouse receives the record on Tuesday. An export you pull today will show the sale on Sunday. A model that ran on Monday had no way to know about it.
 
@@ -84,7 +82,7 @@ python -m unittest discover -s lab
 Keep the output for the next chapter. We'll use the two lines under `day=130` to decide which list to send.
 
 <details>
-<summary><strong>Code review. Can you reproduce Monday's report on Friday?</strong></summary>
+<summary><strong>Code review</strong> / Can you reproduce Monday's report on Friday?</summary>
 <p></p>
 
 Save a snapshot for the start of day 130. Add an order placed on day 129 but received on day 131. Rebuild snapshots for days 130 and 132.
@@ -97,7 +95,6 @@ For training on day 90, the last possible purchase in the label window is on day
 
 ---
 
-> [!TIP]
-> **[Go to chapter 4. Comparing models](04_classical_ml.md)**
+**[Chapter 4. Comparing models](04_classical_ml.md)**
 
 [Back](02_math.md) / [All chapters](../../README.en.md#sections)

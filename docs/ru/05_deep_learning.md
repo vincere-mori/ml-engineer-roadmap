@@ -1,10 +1,8 @@
 # 5. Нейросети на PyTorch
 
-Глава 5 из 11 / [Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/05_deep_learning.md)
+[Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/05_deep_learning.md)
 
-> **Задание**
->
-> [Обучить сеть на одном батче](#зачем-учить-сеть-на-одном-батче)
+> **Задание** / [Обучить сеть на одном батче](#зачем-учить-сеть-на-одном-батче)
 
 В scikit-learn ты вызываешь `fit()` и ждёшь. В [примере на PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html) можно остановиться после первого шага и посмотреть, изменились ли веса.
 
@@ -60,10 +58,19 @@ for step in range(100):
 
 На маленьких рисунках попробуй CPU. Для большого набора измерь, сколько времени уходит на чтение, передачу батча и шаг модели. Если обучение ждёт чтения файлов, начни с загрузчика. В Google Colab сохраняй контрольные точки вне временной машины.
 
-[PyTorch с нуля](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) / [Профилировщик](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) / [Dive into Deep Learning](https://d2l.ai/) / [Deep Learning School](https://dls.samcs.ru/)
+<details>
+<summary><strong>Почитать по теме</strong></summary>
+<p></p>
+
+- [PyTorch с нуля](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
+- [Профилировщик](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html)
+- [Dive into Deep Learning](https://d2l.ai/)
+- [Deep Learning School](https://dls.samcs.ru/)
+
+</details>
 
 <details>
-<summary><strong>На ревью. После перезапуска сеть учится иначе</strong></summary>
+<summary><strong>На ревью</strong> / После перезапуска сеть учится иначе</summary>
 <p></p>
 
 Сделай два запуска с одной инициализацией на тех же 32 рисунках. В первом выполни 20 шагов подряд. Во втором сохранись после десятого, создай сеть и оптимизатор заново, загрузи состояние и продолжи.
@@ -74,7 +81,6 @@ for step in range(100):
 
 ---
 
-> [!TIP]
-> **[Перейти к главе 6. Поиск и языковые модели](06_modern_ai.md)**
+**[Глава 7. Как выпустить модель](07_mlops.md)**
 
-[Назад](04_classical_ml.md) / [Все главы](../../README.md#разделы)
+[К выбору темы](04_classical_ml.md) / [Все главы](../../README.md#разделы)

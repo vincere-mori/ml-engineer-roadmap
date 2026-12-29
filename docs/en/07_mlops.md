@@ -1,10 +1,8 @@
 # 7. Running a model again
 
-Chapter 7 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/07_mlops.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/07_mlops.md)
 
-> **Exercise**
->
-> [Reproduce the churn scores in a clean environment](#a-clean-run)
+> **Exercise** / [Reproduce the churn scores in a clean environment](#a-clean-run)
 
 Imagine a teammate has to run your forecast tomorrow morning. They can read the repository, but they can't see the packages on your laptop or the cells you ran out of order. Try following your own instructions in a clean environment.
 
@@ -59,10 +57,19 @@ Run the candidate in parallel while operators keep using the old list. Compare o
 
 Restore the previous model with its transformations, then repeat one prediction. Track input freshness immediately. Check actual churn 30 days later, once the outcome is known.
 
-[MLflow registry](https://mlflow.org/docs/latest/ml/model-registry/) / [Made With ML](https://madewithml.com/) / [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) / [Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/)
+<details>
+<summary><strong>Further reading</strong></summary>
+<p></p>
+
+- [MLflow registry](https://mlflow.org/docs/latest/ml/model-registry/)
+- [Made With ML](https://madewithml.com/)
+- [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp)
+- [Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/)
+
+</details>
 
 <details>
-<summary><strong>Code review. What if the job crashes after delivery?</strong></summary>
+<summary><strong>Code review</strong> / What if the job crashes after delivery?</summary>
 <p></p>
 
 Write the list to a temporary file. Check the date, unique customer count and order before replacing the published file atomically on the same filesystem.
@@ -73,7 +80,6 @@ Now let the call center accept a list and lose its acknowledgment. A retry with 
 
 ---
 
-> [!TIP]
-> **[Go to chapter 8. ML system design](08_system_design.md)**
+**[Chapter 8. ML system design](08_system_design.md)**
 
-[Back](06_modern_ai.md) / [All chapters](../../README.en.md#sections)
+[Project options](04_classical_ml.md) / [All chapters](../../README.en.md#sections)

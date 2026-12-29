@@ -1,150 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title desc">
-  <title id="title">ML Engineer / Карта глав</title>
-  <desc id="desc">01 Python и тесты. 02 Математика. 03 Подготовка данных. 04 Выбор модели. 11 Книги и курсы. 05 Нейросети. 06 Поиск и LLM. 10 Велопрокат. 07 Выпуск модели. 08 ML-система. 09 Собеседование.</desc>
-  <defs>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1.2" fill="#62f5c3" opacity=".12"/>
-    </pattern>
-    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 8 4 0 8Z" fill="#62f5c3"/>
-    </marker>
-    <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0 9 5 0 10Z" fill="#ffcb89"/>
-    </marker>
-  </defs>
-  <rect width="1200" height="1100" rx="20" fill="#071d25"/>
-  <rect width="1200" height="1100" rx="20" fill="url(#dots)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="959" viewBox="0 0 1160 959" role="img" aria-labelledby="title desc">
+  <title id="title">ML Engineer / карта глав</title>
+  <desc id="desc">После главы 4 выбери 5, 6 или 10. Продолжи с главы 7. Глава 11 пригодится на любом этапе.</desc>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
   <g font-family="Arial,Helvetica,sans-serif">
-    <g transform="translate(64 34) skewX(-20)" fill="#62f5c3"><rect width="8" height="24"/><rect x="14" width="8" height="24" opacity=".72"/><rect x="28" width="8" height="24" opacity=".44"/></g>
-    <text x="114" y="56" font-size="30" text-anchor="start" fill="#f7faff" font-weight="bold">ML Engineer</text>
-    <path d="M557 46h54" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <text x="626" y="53" font-size="20" text-anchor="start" fill="#bbd4d8">Порядок работы</text>
-    <path d="M862 46h54" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
-    <text x="931" y="53" font-size="20" text-anchor="start" fill="#bbd4d8">Куда вернуться</text>
-    <path d="M224 226v20q0 18 18 18h716q18 0 18-18v-20" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
-    <path d="M600 226v74" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <circle cx="600" cy="264" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
-    <path d="M388 365h40" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M808 365h-40" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
-    <path d="M600 434v70" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M600 469H242q-18 0-18 18v17" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M600 469h358q18 0 18 18v17" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <circle cx="600" cy="469" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
-    <path d="M976 638v19q0 18-18 18H242q-18 0-18-18v-19" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
-    <path d="M600 638v37" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
-    <circle cx="600" cy="675" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
-    <path d="M224 638v70" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M392 777h36" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M768 777h36" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <path d="M1144 573h12q19 0 19-19V178q0-17-17-17h-10" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
-    <path d="M56 777h-8q-22 0-22-22V389q0-20 20-20h36" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
-    <text x="169" y="453" font-size="20" text-anchor="middle" fill="#ffcb89" font-weight="bold">Падение качества</text>
-    <path d="M26 446h39" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3"/>
-    <text x="998" y="455" font-size="20" text-anchor="middle" fill="#ffcb89" font-weight="bold">Утечка данных</text>
-    <path d="M1100 448h75" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3"/>
-    <g transform="translate(56 96)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">01</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Python и тесты</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Словари, дубли заказов</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Ошибки и unit-тесты</text>
+    <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M25 -5h39" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="64" cy="-5" r="7" fill="#9e2f19"/>
+    <text x="81" y="3" font-size="22" font-weight="normal" fill="#9e2f19" text-anchor="start">По желанию</text>
+    <path d="M967 72H1080Q1125 72 1125 109V211Q1125 262 1070 262H580" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M184 383V348Q184 318 214 318H946Q976 318 976 348V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 318V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 291V318" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="419" y="233" width="322" height="58" rx="0" fill="#eae0cd"/>
+    <text x="580" y="271" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
+    <path d="M184 383H71Q39 383 39 415V552Q39 602 89 602H190" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M976 383h119Q1125 383 1125 413V465Q1125 521 1069 521H81Q39 521 39 563" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 383H421Q382 383 382 422V484Q382 521 345 521" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M1117 178.0l8 8l8 -8" fill="none" stroke="#544539" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M31 454.0l8 8l8 -8" fill="none" stroke="#544539" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M924 513l-8 8l8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M961 254l-8 8l8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="184" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
+    <text x="184" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">05</text>
+    <text x="184" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">Нейросети</text>
+    <text x="184" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">PyTorch, 32 рисунка</text>
+    <circle cx="580" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
+    <text x="580" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
+    <text x="580" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
+    <text x="580" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Поиск и генерация</text>
+    <circle cx="976" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
+    <text x="976" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">10</text>
+    <text x="976" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">Велопрокат</text>
+    <text x="976" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Прогноз на завтра</text>
+    <path d="M149 72H988" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="149" cy="72" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="149" y="82" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
+    <text x="149" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Python и тесты</text>
+    <text x="149" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Повторные заказы</text>
+    <path d="M285.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M430 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="391" cy="-6" r="7" fill="#9e2f19"/>
+    <text x="372" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">A/B-тест</text>
+    <circle cx="430" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="430" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
+    <text x="430" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Математика</text>
+    <text x="430" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Расстояния, градиент</text>
+    <path d="M566.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M711 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="672" cy="-6" r="7" fill="#9e2f19"/>
+    <text x="653" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Запрос в SQL</text>
+    <circle cx="711" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="711" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
+    <text x="711" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Данные для ML</text>
+    <text x="711" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">SQL и утечки</text>
+    <path d="M845.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M988 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="949" cy="-6" r="7" fill="#9e2f19"/>
+    <text x="930" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Список звонков</text>
+    <circle cx="988" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="988" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
+    <text x="988" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Выбор модели</text>
+    <text x="988" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">precision@100</text>
+    <path d="M183 602H966" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M204 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="301" cy="737" r="7" fill="#9e2f19"/>
+    <text x="282" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Откат релиза</text>
+    <circle cx="183" cy="602" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="183" y="612" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
+    <text x="183" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">MLOps</text>
+    <path d="M377.5 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M601 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="698" cy="737" r="7" fill="#9e2f19"/>
+    <text x="679" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Схема системы</text>
+    <circle cx="580" cy="602" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="580" y="612" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
+    <text x="580" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">ML System Design</text>
+    <path d="M769.0 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M987 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="1084" cy="737" r="7" fill="#9e2f19"/>
+    <text x="1065" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Вопросы к собесу</text>
+    <circle cx="966" cy="602" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="966" y="612" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">09</text>
+    <text x="966" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Собеседование</text>
+    <path d="M42 791H1118" fill="none" stroke="#cdc1af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="391" cy="842" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="391" y="849" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
+    <text x="431" y="850" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="start">Книги и курсы к каждой теме</text>
     </g>
-    <g transform="translate(432 96)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">02</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Математика</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Векторы и градиенты</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Проверка гипотез</text>
-    </g>
-    <g transform="translate(808 96)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">03</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Подготовка данных</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">SQL, pandas, признаки</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Срез на дату прогноза</text>
-    </g>
-    <text x="224" y="337" font-size="20" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">Precision@100</text>
-    <text x="224" y="376" font-size="22" text-anchor="middle" fill="#f7faff">Кому позвонить?</text>
-    <text x="224" y="406" font-size="22" text-anchor="middle" fill="#bbd4d8">Лимит на смену</text>
-    <g transform="translate(432 304)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#153e46" stroke="#62f5c3" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#62f5c3" stroke="#62f5c3" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#071d25" font-weight="bold" font-family="Consolas,Menlo,monospace">04</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Выбор модели</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Базовое правило и метрика</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Проверка на новых датах</text>
-    </g>
-    <g transform="translate(808 304)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">11</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Книги и курсы</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">ISL, главы 4 и 5</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Классификация и проверка</text>
-    </g>
-    <g transform="translate(56 508)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">05</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Нейросети</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">PyTorch, обучение на батче</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Сохранение весов</text>
-    </g>
-    <g transform="translate(432 508)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">06</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Поиск и LLM</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Эмбеддинги, RAG</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Ошибки поиска и ответа</text>
-    </g>
-    <g transform="translate(808 508)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">10</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Велопрокат</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Прогноз спроса на завтра</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Проверка по датам</text>
-    </g>
-    <g transform="translate(56 712)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">07</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Выпуск модели</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Версии данных, мониторинг</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Повторный запуск и откат</text>
-    </g>
-    <g transform="translate(432 712)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">08</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">ML-система</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Пакетный расчёт, сбои</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Что делать без прогноза</text>
-    </g>
-    <g transform="translate(808 712)">
-    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
-    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">09</text>
-    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Собеседование</text>
-    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Разбор проекта и резюме</text>
-    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Вопросы по архитектуре</text>
-    </g>
-    <rect x="56" y="889" width="1088" height="169" rx="15" fill="#071d25" stroke="#31606a" stroke-width="2"/>
-    <path d="M85 912v23" stroke="#ffcb89" stroke-width="5"/>
-    <text x="100" y="932" font-size="24" text-anchor="start" fill="#ffcb89" font-weight="bold">Разбор перед выпуском / 100 звонков за смену</text>
-    <text x="224" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">265</text>
-    <text x="224" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">равных оценок</text>
-    <path d="M367 991h90" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <text x="600" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">67 / 100</text>
-    <text x="600" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">выбор по ID</text>
-    <path d="M743 991h90" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
-    <text x="976" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">72 / 100</text>
-    <text x="976" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">учли давность заказа</text>
-    <path d="M976 843v46" stroke="#62f5c3" stroke-width="3"/>
-    <circle cx="976" cy="889" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
   </g>
 </svg>

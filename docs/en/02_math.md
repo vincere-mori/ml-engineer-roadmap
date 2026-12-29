@@ -1,10 +1,8 @@
 # 2. The math behind a prediction
 
-Chapter 2 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/02_math.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/02_math.md)
 
-> **Exercise**
->
-> [Pick the closer digit](#which-digit-is-closer)
+> **Exercise** / [Pick the closer digit](#which-digit-is-closer)
 
 A grayscale image is a list of numbers. For an 8 by 8 image, you have 64 brightness values. That list is a vector. If you can average a column and measure the distance between two points, you know enough to try the first classifier.
 
@@ -55,7 +53,7 @@ Use [3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVF
 </details>
 
 <details>
-<summary><strong>Code review. Can you treat the two percentages as independent?</strong></summary>
+<summary><strong>Code review</strong> / Can you treat the two percentages as independent?</summary>
 <p></p>
 
 In the [call list review](review.md), 46 people appear on both model lists. Their outcomes cancel. Only the customers who moved can change the difference.
@@ -66,7 +64,6 @@ Assign +1 to a churner added to the list, -1 to a churner removed and 0 to every
 
 ---
 
-> [!TIP]
-> **[Go to chapter 3. What the store knew on Monday](03_data.md)**
+**[Chapter 3. What the store knew on Monday](03_data.md)**
 
 [Back](01_foundations.md) / [All chapters](../../README.en.md#sections)

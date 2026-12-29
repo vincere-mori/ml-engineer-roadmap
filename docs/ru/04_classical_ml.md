@@ -1,10 +1,8 @@
 # 4. Как сравнивать модели
 
-Глава 4 из 11 / [Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/04_classical_ml.md)
+[Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/04_classical_ml.md)
 
-> **Задание**
->
-> [Сравнить два списка клиентов для звонка](#когда-важны-первые-сто-мест)
+> **Задание** / [Сравнить два списка клиентов для звонка](#когда-важны-первые-сто-мест)
 
 Сколько клиент потратит в следующем месяце? Это регрессия. Вернётся ли он вообще? Это классификация.
 
@@ -78,10 +76,18 @@
 
 На [цифрах](../../lab/digits.ipynb) сравни расстояние до центра класса и SVM. Для таблиц разбери деревья, случайный лес и бустинг. Если нет разметки, попробуй кластеризацию и посмотри, сохраняются ли группы при изменении выборки.
 
-[Учебник ШАД](https://education.yandex.ru/handbook/ml) / [Типичные утечки](https://scikit-learn.org/stable/common_pitfalls.html) / [Выбор порога](https://scikit-learn.org/stable/modules/classification_threshold.html)
+<details>
+<summary><strong>Почитать по теме</strong></summary>
+<p></p>
+
+- [Учебник ШАД](https://education.yandex.ru/handbook/ml)
+- [Типичные утечки](https://scikit-learn.org/stable/common_pitfalls.html)
+- [Выбор порога](https://scikit-learn.org/stable/modules/classification_threshold.html)
+
+</details>
 
 <details>
-<summary><strong>На ревью. Что решает исход при одинаковых баллах?</strong></summary>
+<summary><strong>На ревью</strong> / Что решает исход при одинаковых баллах?</summary>
 <p></p>
 
 В [коде ранжирования](../../lab/review.py) замени сортировку по ID при равенстве баллов на сортировку по давности. Оставь ID последним ключом. До запуска запиши, каких покупателей ожидаешь увидеть в новой сотне.
@@ -94,7 +100,8 @@
 
 ---
 
-> [!TIP]
-> **[Перейти к главе 5. Нейросети на PyTorch](05_deep_learning.md)**
+**Что попробуешь дальше?**
+
+[Нейросети](05_deep_learning.md) / [NLP и RAG](06_modern_ai.md) / [Прогноз для велопроката](10_projects.md)
 
 [Назад](03_data.md) / [Все главы](../../README.md#разделы)

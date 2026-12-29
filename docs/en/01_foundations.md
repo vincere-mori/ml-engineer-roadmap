@@ -1,10 +1,8 @@
 # 1. Python and your first tests
 
-Chapter 1 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/01_foundations.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/01_foundations.md)
 
-> **Exercise**
->
-> [Count each order once](#duplicate-orders)
+> **Exercise** / [Count each order once](#duplicate-orders)
 
 The first job is to work out how much a store sold yesterday. Someone imported the same file twice. If you add up every row, the store has had a suspiciously good day.
 
@@ -49,6 +47,8 @@ You should get 1,000. There are three rows worth 500 each, but only two distinct
 
 </details>
 
+<a name="unittest"></a>
+
 <details>
 <summary><strong>Turn the duplicate check into a test</strong></summary>
 <p></p>
@@ -81,7 +81,7 @@ For your next experiment, keep the code in [Git](https://git-scm.com/book/en/v2)
 </details>
 
 <details>
-<summary><strong>Code review. An order arrives twice. When is it safe to skip it?</strong></summary>
+<summary><strong>Code review</strong> / An order arrives twice. When is it safe to skip it?</summary>
 <p></p>
 
 Put one copy of order 7 at the end of a file and another at the start of the next one. A fresh `seen` dictionary for each file will double-count that order.
@@ -94,7 +94,6 @@ You should have two rows and 1,000 in sales. Change the second copy of order 7 t
 
 ---
 
-> [!TIP]
-> **[Go to chapter 2. The math behind a prediction](02_math.md)**
+**[Chapter 2. The math behind a prediction](02_math.md)**
 
 [All chapters](../../README.en.md#sections)

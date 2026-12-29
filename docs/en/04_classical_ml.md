@@ -1,10 +1,8 @@
 # 4. Comparing models
 
-Chapter 4 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/04_classical_ml.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/04_classical_ml.md)
 
-> **Exercise**
->
-> [Choose a list for the call center](#who-gets-a-call)
+> **Exercise** / [Choose a list for the call center](#who-gets-a-call)
 
 Predicting a car's price is regression. Deciding whether a message is spam is classification. The store has a classification problem with a practical limit. Even if 400 customers look likely to leave, the team can only call 100.
 
@@ -52,7 +50,7 @@ If a score looks too good, check [common sources of leakage](https://scikit-lear
 </details>
 
 <details>
-<summary><strong>Code review. What breaks a tie at the cutoff?</strong></summary>
+<summary><strong>Code review</strong> / What breaks a tie at the cutoff?</summary>
 <p></p>
 
 In the [ranking code](../../lab/review.py), sort equal scores by time since the last purchase. Keep customer ID as the final key. Before you run it, write down who you expect to enter the new list.
@@ -65,7 +63,8 @@ Count how many names change as well as how many hits you get. What happens if a 
 
 ---
 
-> [!TIP]
-> **[Go to chapter 5. Training a neural network](05_deep_learning.md)**
+**Pick a project**
+
+[Neural nets](05_deep_learning.md) / [NLP and RAG](06_modern_ai.md) / [Bike rentals](10_projects.md)
 
 [Back](03_data.md) / [All chapters](../../README.en.md#sections)

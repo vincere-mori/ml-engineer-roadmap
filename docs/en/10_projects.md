@@ -1,10 +1,8 @@
 # 10. A portfolio project
 
-Chapter 10 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/10_projects.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/10_projects.md)
 
-> **Exercise**
->
-> [Predict tomorrow's bike rentals](#forecast-the-next-day)
+> **Exercise** / [Predict tomorrow's bike rentals](#forecast-the-next-day)
 
 A bike rental operator wants tomorrow's trip count by the end of today. A simple forecast for next Monday is the number of rides last Monday. Before training a model, find out how often that rule gets you into trouble.
 
@@ -84,7 +82,7 @@ Use [successive time windows](https://scikit-learn.org/stable/auto_examples/appl
 </details>
 
 <details>
-<summary><strong>Code review. Is the forecast ready for the rental team?</strong></summary>
+<summary><strong>Code review</strong> / Is the forecast ready for the rental team?</summary>
 <p></p>
 
 Choose three non-overlapping 28-day windows. Each evening, predict the next day using only what you knew that evening. Freeze the model selection rule before the last window.
@@ -95,7 +93,6 @@ For each window, compare model MAE and the weekly baseline on the same dates. Re
 
 ---
 
-> [!TIP]
-> **[Go to chapter 11. Free courses and books](11_resources.md)**
+**[Chapter 7. Shipping a model](07_mlops.md)**
 
-[Back](09_career.md) / [All chapters](../../README.en.md#sections)
+[Choose another topic](04_classical_ml.md) / [All chapters](../../README.en.md#sections) / [Books and courses](11_resources.md)

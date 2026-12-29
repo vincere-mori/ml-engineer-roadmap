@@ -1,10 +1,8 @@
 # 11. Free courses and books
 
-Chapter 11 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/11_resources.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/11_resources.md)
 
-> **Reading**
->
-> [Find a chapter to read next](#free-books)
+> **Reading** / [Find a chapter to read next](#free-books)
 
 If you'd like a course to follow alongside the exercises, try [Inria's scikit-learn course](https://inria.github.io/scikit-learn-mooc/). If you prefer to work through one problem at a time, find the subject below and try the exercise before reading further.
 
@@ -78,7 +76,6 @@ Look for *Hands-On Machine Learning* by Aurélien Géron, *Designing Machine Lea
 
 ---
 
-> [!TIP]
-> **[Practise with the interview questions](../../interview/questions.md)**
+**[Practise with the interview questions](../../interview/questions.md)**
 
 [Back](10_projects.md) / [All chapters](../../README.en.md#sections)

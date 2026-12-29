@@ -1,10 +1,8 @@
 # 5. Training a neural network
 
-Chapter 5 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/05_deep_learning.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/05_deep_learning.md)
 
-> **Exercise**
->
-> [Fit a network to 32 images](#one-batch-in-pytorch)
+> **Exercise** / [Fit a network to 32 images](#one-batch-in-pytorch)
 
 For your first PyTorch run, try to make a small network memorize 32 examples. If it can't do that, you'd rather find out now than after a long training run.
 
@@ -63,7 +61,7 @@ Time one batch. If most of the time goes into opening files, a faster GPU will s
 Try [fast.ai](https://course.fast.ai/Lessons/lesson1.html) for a first image project or [Dive into Deep Learning](https://d2l.ai/) for more training loops.
 
 <details>
-<summary><strong>Code review. Training changes after a restart</strong></summary>
+<summary><strong>Code review</strong> / Training changes after a restart</summary>
 <p></p>
 
 Start two runs from identical weights on the same 32 images. Run 20 steps straight through. In the second run save after step 10, rebuild the network and optimizer, restore the checkpoint and finish.
@@ -74,7 +72,6 @@ Compare logits on the same batch in `eval()` using `torch.testing.assert_close`.
 
 ---
 
-> [!TIP]
-> **[Go to chapter 6. Search and language models](06_modern_ai.md)**
+**[Chapter 7. Shipping a model](07_mlops.md)**
 
-[Back](04_classical_ml.md) / [All chapters](../../README.en.md#sections)
+[Choose another topic](04_classical_ml.md) / [All chapters](../../README.en.md#sections)

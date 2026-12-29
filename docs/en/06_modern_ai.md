@@ -1,10 +1,8 @@
 # 6. Search and language models
 
-Chapter 6 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/06_modern_ai.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/06_modern_ai.md)
 
-> **Exercise**
->
-> [Find out why the assistant gave a bad answer](#check-the-evidence)
+> **Exercise** / [Find out why the assistant gave a bad answer](#check-the-evidence)
 
 A support assistant needs to know what the delivery company actually promises. In a retrieval-augmented generation (RAG) system, a search step finds relevant passages. A language model then uses them to answer the question. You can check the two steps separately.
 
@@ -43,7 +41,7 @@ For language models, start with the tokenizer in the [Hugging Face course](https
 The [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) continues with API design, tools, permissions and evaluation.
 
 <details>
-<summary><strong>Code review. Which part of RAG should you fix?</strong></summary>
+<summary><strong>Code review</strong> / Which part of RAG should you fix?</summary>
 <p></p>
 
 Label ten questions with the passage and fact you expect. Include two questions that the handbook can't answer.
@@ -54,7 +52,6 @@ Run the same prompt twice. Use retrieved passages first, then supply the referen
 
 ---
 
-> [!TIP]
-> **[Go to chapter 7. Running a model again](07_mlops.md)**
+**[Chapter 7. Shipping a model](07_mlops.md)**
 
-[Back](05_deep_learning.md) / [All chapters](../../README.en.md#sections)
+[Choose another topic](04_classical_ml.md) / [All chapters](../../README.en.md#sections)

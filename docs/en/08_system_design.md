@@ -1,10 +1,8 @@
 # 8. ML system design
 
-Chapter 8 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/08_system_design.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/08_system_design.md)
 
-> **Exercise**
->
-> [Decide whether to send the morning list](#the-morning-batch)
+> **Exercise** / [Decide whether to send the morning list](#the-morning-batch)
 
 “Build a churn model” leaves out the most useful design question. Who will act on the prediction, and when? A call center needs a list at the beginning of each shift. A customer looking at a checkout page might leave before a slow prediction arrives.
 
@@ -49,7 +47,7 @@ The call list can wait for a batch. A live request needs a latency budget, an av
 Try one of the [eight design cases](../../interview/interview.md#ml-system-design-cases). For worked examples, see [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) and [Eugene Yan's applied ML collection](https://github.com/eugeneyan/applied-ml).
 
 <details>
-<summary><strong>Code review. Will the list be ready for the morning shift?</strong></summary>
+<summary><strong>Code review</strong> / Will the list be ready for the morning shift?</summary>
 <p></p>
 
 The team needs a list at 09:00. At 08:48 a six-million-row file arrives. Reading and scoring together process 10,000 rows per second. Delivery takes another minute.
@@ -60,7 +58,6 @@ You finish at 08:59 if nothing fails. A crash eight minutes in leaves no time fo
 
 ---
 
-> [!TIP]
-> **[Go to chapter 9. Your first ML job](09_career.md)**
+**[Chapter 9. Your first ML job](09_career.md)**
 
 [Back](07_mlops.md) / [All chapters](../../README.en.md#sections)

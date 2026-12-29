@@ -2,44 +2,46 @@
 
 <div align="center">
 
-[Русский](README.md) / **English**
-
-[Map](#map) / [Chapters](#sections) / [Free books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md)
+[Русский](README.md) / **English** / [Chapters](#sections) / [Books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md)
 
 </div>
 
-If you know basic Python, try building a model for a store. The team can call a hundred customers per shift. You decide who makes the list and what happens when the morning order file is late.
+A store can make 100 calls per shift. Can a model beat a list sorted by time since the last order? You can start in a browser with basic Python.
 
-## Where to start
-
-> [!TIP]
-> **[Chapter 1. Count each order once](docs/en/01_foundations.md)**
->
-> Run the example in a browser. What happens if two copies of the same order disagree on the amount?
-
-Already trained a few models? In the [call list review](docs/en/review.md), changing one sort key puts 54 different people on the list. For mid-level interview practice, try the **Code review** exercise at the end of each hands-on chapter.
+**[Chapter 1. Count each order once](docs/en/01_foundations.md)**
 
 ## Map
 
-![ML roadmap. Python, math and training data lead into model selection, project work, deployment and interviews. Dashed lines show where to revisit a decision.](assets/map.en.svg)
+<a href="#sections">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map-mobile.en.svg">
+    <img width="100%" alt="Follow chapters 1-4, pick 5, 6 or 10, then continue with 7-9. Find books in chapter 11." src="assets/map.en.svg">
+  </picture>
+</a>
 
 ## Sections
 
-Already comfortable with tables? Try [rebuilding what the store knew on Monday](docs/en/03_data.md#which-orders-count). After chapter 4 you can jump to the [bike rental project](docs/en/10_projects.md) or follow the chapters in order.
-
-| Chapter | What you'll try |
+| Chapter | Optional |
 | --- | --- |
-| [01. Python](docs/en/01_foundations.md) | Count each order once |
-| [02. Math for ML](docs/en/02_math.md) | Pick the closer digit |
-| [03. Preparing data](docs/en/03_data.md) | Count purchases without using future data |
-| [04. Comparing models](docs/en/04_classical_ml.md) | Choose a list for the call center |
-| [05. Neural networks](docs/en/05_deep_learning.md) | Fit a network to 32 images |
-| [06. Language models](docs/en/06_modern_ai.md) | Find out why the assistant gave a bad answer |
-| [07. MLOps](docs/en/07_mlops.md) | Reproduce the churn scores in a clean environment |
-| [08. System design](docs/en/08_system_design.md) | Decide whether to send the morning list |
-| [09. Your first ML job](docs/en/09_career.md) | Describe a project in two sentences |
-| [10. Portfolio](docs/en/10_projects.md) | Predict tomorrow's bike rentals |
-| [11. Courses and books](docs/en/11_resources.md) | Find a chapter to read next |
+| [01. Python and tests](docs/en/01_foundations.md) | [A duplicate test](docs/en/01_foundations.md#unittest) |
+| [02. Math for ML](docs/en/02_math.md) | [A/B test a discount](docs/en/02_math.md#did-the-discount-work) |
+| [03. Training data](docs/en/03_data.md) | [SQL filter](docs/en/03_data.md#try-the-filter-in-sql) |
+| [04. Model selection](docs/en/04_classical_ml.md) | [Why 54 names changed](docs/en/review.md) |
+| [05. Neural nets](docs/en/05_deep_learning.md) | [When to use a GPU](docs/en/05_deep_learning.md#when-to-use-a-gpu) |
+| [06. NLP and RAG](docs/en/06_modern_ai.md) | [Check the evidence](docs/en/06_modern_ai.md#evaluate-the-two-steps) |
+| [07. MLOps](docs/en/07_mlops.md) | [Roll back a release](docs/en/07_mlops.md#try-a-release-and-a-rollback) |
+| [08. System design](docs/en/08_system_design.md) | [Sketch the system](docs/en/08_system_design.md#sketch-the-system-on-one-page) |
+| [09. Interviews](docs/en/09_career.md) | [Interview questions](interview/questions.md) |
+| [10. Bike rentals](docs/en/10_projects.md) | [A hurricane in the data](docs/en/10_projects.md#what-happened-on-november-5) |
+| [11. Books and courses](docs/en/11_resources.md) | [Project references](docs/en/11_resources.md#project-references) |
+
+<details>
+<summary><strong>If you’ve trained a model before</strong></summary>
+<p></p>
+
+Know SQL and pandas? Start with [the late order](docs/en/03_data.md#which-orders-count). For interview practice, try **Code review** at the end of each chapter.
+
+</details>
 
 ## Two experiments
 
@@ -73,8 +75,6 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 </details>
 
-## 12-month plan
-
 <details>
 <summary><strong>How can I fit this around work?</strong></summary>
 <p></p>
@@ -88,7 +88,7 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 </details>
 
-## Interview practice
+### Interview practice
 
 [61 questions with answer notes](interview/questions.md) / [Eight design cases](interview/interview.md#ml-system-design-cases) / [Seven coding tasks](interview/interview.md#ml-coding-tasks)
 
@@ -102,15 +102,13 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 - [ ] Which errors matter most to the person using the prediction?
 - [ ] If today's input file were empty, who would notice before the result went out?
 
+[Chapter 9](docs/en/09_career.md#salaries) includes historical salary ranges for Russia, job boards and an example of an entry-level resume.
+
 </details>
 
 Building an app around a language model? Try the [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md).
 
-## Salaries
-
-[Chapter 9](docs/en/09_career.md#salaries) includes historical salary ranges for Russia, job boards and an example of an entry-level resume.
-
-## Contributing
+---
 
 [Report a broken link](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose) or read the [contribution guide](CONTRIBUTING.en.md).
 

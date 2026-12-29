@@ -1,6 +1,6 @@
 # Who gets a call tomorrow?
 
-[Map](../../README.en.md#sections) / [Русский](../ru/review.md) / [Code](../../lab/review.py)
+[Chapters](../../README.en.md#sections) / [Русский](../ru/review.md) / [Code](../../lab/review.py)
 
 A call center gets a list of 100 customers each morning. On Friday someone reruns the job. Half the names change, even though no new orders have arrived. Where would you look first?
 
@@ -29,6 +29,8 @@ Read the sort keys in [ranking](../../lab/review.py). The last two methods assig
 <p></p>
 
 On day 180, 265 customers tie for the highest score. Sorting that group by ID rewards smaller account numbers.
+
+![The list kept 46 customers and added 54.](../../assets/review.en.svg)
 
 The two model lists have 46 names in common. Of the 54 people added, 40 churned. Of the 54 removed, 35 churned. That gives us `67 + 40 - 35 = 72`.
 

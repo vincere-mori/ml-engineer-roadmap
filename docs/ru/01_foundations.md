@@ -1,10 +1,8 @@
 # 1. Python и первые тесты
 
-Глава 1 из 11 / [Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/01_foundations.md)
+[Оглавление](../../README.md#разделы) / [FAQ](notebooks.md) / [English](../en/01_foundations.md)
 
-> **Задание**
->
-> [Посчитать выручку без повторов](#пример-с-повторными-заказами)
+> **Задание** / [Посчитать выручку без повторов](#пример-с-повторными-заказами)
 
 Для первой задачи хватит цикла и словаря. Если запись `order["amount"]` пока непривычна, загляни в разделы 3 и 4 [учебника по Python](https://education.yandex.ru/handbook/python).
 
@@ -48,6 +46,8 @@ print(sum(row["amount"] for row in unique_orders(orders)))
 2. Код остановится с `ValueError`. У заказа 7 две суммы, 500 и 600. Какая из них верная, из файла не понять.
 
 </details>
+
+<a name="unittest"></a>
 
 <details>
 <summary><strong>Как проверить дубли тестом</strong></summary>
@@ -93,7 +93,7 @@ unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(O
 </details>
 
 <details>
-<summary><strong>На ревью. Файл пришёл второй раз. Когда можно пропустить строку?</strong></summary>
+<summary><strong>На ревью</strong> / Файл пришёл второй раз. Когда можно пропустить строку?</summary>
 <p></p>
 
 На небольшом файле словаря хватает. Теперь один заказ лежит в конце первого файла и в начале второго. Если создать `seen` заново, выручка удвоится для этого заказа.
@@ -106,7 +106,6 @@ unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(O
 
 ---
 
-> [!TIP]
-> **[Перейти к главе 2. Математика на примерах](02_math.md)**
+**[Глава 2. Математика на примерах](02_math.md)**
 
 [Все главы](../../README.md#разделы)

@@ -1,10 +1,8 @@
 # 9. Your first ML job
 
-Chapter 9 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/09_career.md)
+[Contents](../../README.en.md#sections) / [FAQ](notebooks.md) / [Русский](../ru/09_career.md)
 
-> **Exercise**
->
-> [Describe a project in two sentences](#writing-a-resume-entry)
+> **Exercise** / [Describe a project in two sentences](#writing-a-resume-entry)
 
 Open five listings you'd actually apply for. Highlight the tasks that turn up more than once. For each one, find something you could show an interviewer. A link to a query that catches late purchases says more than a list of database products.
 
@@ -68,7 +66,7 @@ To compare an offer, check listings for your role, city and work arrangement on 
 </details>
 
 <details>
-<summary><strong>Code review. How many customers did you retain?</strong></summary>
+<summary><strong>Code review</strong> / How many customers did you retain?</summary>
 <p></p>
 
 Use the [experiment](review.md) to explain what 72 out of 100 measures, who wasn't contacted and what you still don't know.
@@ -79,7 +77,6 @@ If your résumé says “retained 72 customers”, rewrite it. We know who stopp
 
 ---
 
-> [!TIP]
-> **[Go to chapter 10. A portfolio project](10_projects.md)**
+**[Interview questions](../../interview/questions.md)**
 
-[Back](08_system_design.md) / [All chapters](../../README.en.md#sections)
+[Back](08_system_design.md) / [All chapters](../../README.en.md#sections) / [Another project](10_projects.md)
