@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 431 160 135" font-family="Arial,Helvetica,sans-serif">
+  <title>07. MLOps</title>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
+  <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
+  <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M400 307H449q18 0 18 18V389q0 20 -20 20H33q-20 0 -20 20" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M80 307H31q-18 0 -18 18V468q0 22 22 22H80" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M7 435.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M80 490H400" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M93 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H80" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <circle cx="80" cy="490" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+  <text x="80" y="497" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
+  <text x="80" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">MLOps</text>
+  <path d="M156 484l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

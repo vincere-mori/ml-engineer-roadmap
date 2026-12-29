@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="580 93 290 187" font-family="Arial,Helvetica,sans-serif">
+  <title>03. Training data</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M967 72H1080Q1125 72 1125 109V211Q1125 262 1070 262H580" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M149 72H988" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M711 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="711" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="711" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
+    <text x="711" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Training data</text>
+    <text x="711" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">SQL and leakage</text>
+    <path d="M845.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

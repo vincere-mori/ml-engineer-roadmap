@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="386.66667 607 386.66667 165" font-family="Arial,Helvetica,sans-serif">
+  <title>08. System design</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M976 383h119Q1125 383 1125 413V465Q1125 521 1069 521H81Q39 521 39 563" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M183 602H966" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M377.5 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M601 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="580" cy="602" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="580" y="612" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
+    <text x="580" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">ML system design</text>
+    <path d="M769.0 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

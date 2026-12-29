@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="386.66667 772 386.66667 84" font-family="Arial,Helvetica,sans-serif">
+  <title>Схема системы</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <path d="M601 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="698" cy="737" r="7" fill="#9e2f19"/>
+    <text x="679" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Схема системы</text>
+    <path d="M42 791H1118" fill="none" stroke="#cdc1af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

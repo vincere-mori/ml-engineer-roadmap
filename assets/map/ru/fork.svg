@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 280 1160 120" font-family="Arial,Helvetica,sans-serif">
+  <title>Выбери одну тему</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M967 72H1080Q1125 72 1125 109V211Q1125 262 1070 262H580" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M184 383V348Q184 318 214 318H946Q976 318 976 348V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 318V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 291V318" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="420" y="233" width="320" height="58" rx="0" fill="#eae0cd"/>
+    <text x="580" y="271" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
+    <path d="M961 254l-8 8l8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="580 0 290 93" font-family="Arial,Helvetica,sans-serif">
+  <title>SQL filter</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <path d="M711 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="711" cy="2" r="6" fill="#9e2f19"/>
+    <text x="711" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">SQL filter</text>
+  </g>
+</svg>

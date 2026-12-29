@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 566 160 86" font-family="Arial,Helvetica,sans-serif">
+  <title>Sketch the system</title>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
+  <path d="M253 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H240" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <circle cx="240" cy="582" r="5" fill="#9e2f19"/>
+  <text x="240" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Sketch</text>
+  <path d="M18 653H462" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

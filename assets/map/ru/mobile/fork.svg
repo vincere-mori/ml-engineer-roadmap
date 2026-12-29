@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 193 480 84" font-family="Arial,Helvetica,sans-serif">
+  <title>Выбери одну тему</title>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
+  <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
+  <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M419 108H449q18 0 18 18v85q0 17 -17 17H365" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="240" y="235" font-size="21" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
+  <path d="M240 250v18 M80 307v-21q0 -18 18 -18H382q18 0 18 18v21" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M240 268v39" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

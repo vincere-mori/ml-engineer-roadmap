@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 277 160 154" font-family="Arial,Helvetica,sans-serif">
+  <title>06. NLP и RAG</title>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
+  <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
+  <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M240 250v18 M80 307v-21q0 -18 18 -18H382q18 0 18 18v21" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M240 268v39" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M400 307H449q18 0 18 18V389q0 20 -20 20H33q-20 0 -20 20" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M240 307H178q-14 0 -14 14v72q0 16 -16 16" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="240" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+  <text x="240" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
+  <text x="240" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
+</svg>

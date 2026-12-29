@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="386.66667 400 386.66667 207" font-family="Arial,Helvetica,sans-serif">
+  <title>06. NLP и RAG</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M184 383V348Q184 318 214 318H946Q976 318 976 348V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 318V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M976 383h119Q1125 383 1125 413V465Q1125 521 1069 521H81Q39 521 39 563" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M580 383H421Q382 383 382 422V484Q382 521 345 521" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="580" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
+    <text x="580" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
+    <text x="580" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
+    <text x="580" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Поиск и генерация</text>
+  </g>
+</svg>

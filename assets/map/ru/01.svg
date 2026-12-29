@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 93 290 187" font-family="Arial,Helvetica,sans-serif">
+  <title>01. Python и тесты</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
+    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M149 72H988" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M149 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="149" cy="72" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
+    <text x="149" y="82" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
+    <text x="149" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Python и тесты</text>
+    <text x="149" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Повторные заказы</text>
+    <path d="M285.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+</svg>

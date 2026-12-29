@@ -6,14 +6,11 @@
     <g transform="translate(0 65)">
     <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
     <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M25 -5h39" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="64" cy="-5" r="7" fill="#9e2f19"/>
-    <text x="81" y="3" font-size="22" font-weight="normal" fill="#9e2f19" text-anchor="start">По желанию</text>
     <path d="M967 72H1080Q1125 72 1125 109V211Q1125 262 1070 262H580" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M184 383V348Q184 318 214 318H946Q976 318 976 348V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M580 318V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M580 291V318" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <rect x="419" y="233" width="322" height="58" rx="0" fill="#eae0cd"/>
+    <rect x="420" y="233" width="320" height="58" rx="0" fill="#eae0cd"/>
     <text x="580" y="271" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
     <path d="M184 383H71Q39 383 39 415V552Q39 602 89 602H190" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M976 383h119Q1125 383 1125 413V465Q1125 521 1069 521H81Q39 521 39 563" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
@@ -35,30 +32,33 @@
     <text x="976" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">Велопрокат</text>
     <text x="976" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Прогноз на завтра</text>
     <path d="M149 72H988" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M149 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="149" cy="2" r="6" fill="#9e2f19"/>
+    <text x="149" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">Тест на дубли</text>
     <circle cx="149" cy="72" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
     <text x="149" y="82" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
     <text x="149" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Python и тесты</text>
     <text x="149" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Повторные заказы</text>
     <path d="M285.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M430 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="391" cy="-6" r="7" fill="#9e2f19"/>
-    <text x="372" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">A/B-тест</text>
+    <path d="M430 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="430" cy="2" r="6" fill="#9e2f19"/>
+    <text x="430" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">A/B-тест</text>
     <circle cx="430" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
     <text x="430" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
     <text x="430" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Математика</text>
     <text x="430" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Расстояния, градиент</text>
     <path d="M566.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M711 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="672" cy="-6" r="7" fill="#9e2f19"/>
-    <text x="653" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Запрос в SQL</text>
+    <path d="M711 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="711" cy="2" r="6" fill="#9e2f19"/>
+    <text x="711" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">Запрос в SQL</text>
     <circle cx="711" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
     <text x="711" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
     <text x="711" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Данные для ML</text>
     <text x="711" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">SQL и утечки</text>
     <path d="M845.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M988 40v-23q0 -23 -23 -23h-16" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="949" cy="-6" r="7" fill="#9e2f19"/>
-    <text x="930" y="2" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Список звонков</text>
+    <path d="M988 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="988" cy="2" r="6" fill="#9e2f19"/>
+    <text x="988" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">Список звонков</text>
     <circle cx="988" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
     <text x="988" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
     <text x="988" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Выбор модели</text>

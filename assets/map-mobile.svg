@@ -1,71 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="442" height="1010" viewBox="0 0 442 1010" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="744" viewBox="0 0 480 744" role="img" aria-labelledby="title desc">
   <title id="title">ML Engineer / карта глав</title>
   <desc id="desc">После главы 4 выбери 5, 6 или 10. Продолжи с главы 7. Глава 11 пригодится на любом этапе.</desc>
-  <rect width="442" height="1010" rx="8" fill="#f4eedf"/>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
   <g font-family="Arial,Helvetica,sans-serif">
-    <rect x="0" y="425" width="442" height="212" rx="0" fill="#eae0cd"/>
-    <path d="M0 425h442M0 637h442" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M25 31h38" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="64" cy="31" r="5" fill="#9e2f19"/>
-    <text x="81" y="37" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="start">По желанию</text>
-    <path d="M36 96V473q0 17 -13 20q-12 3 -12 17V595q0 16 13 18q12 3 12 15V856" fill="none" stroke="#544539" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="36" cy="96" r="21" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="103" font-size="18" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
-    <text x="72" y="103" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">Python и тесты</text>
-    <path d="M36 188v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="206" r="5" fill="#9e2f19"/>
-    <text x="96" y="212" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">A/B-тест</text>
-    <circle cx="36" cy="168" r="21" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="175" font-size="18" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
-    <text x="72" y="175" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">Математика</text>
-    <path d="M36 280v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="298" r="5" fill="#9e2f19"/>
-    <text x="96" y="304" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">Запрос в SQL</text>
-    <circle cx="36" cy="260" r="21" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="267" font-size="18" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
-    <text x="72" y="267" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">Данные для ML</text>
-    <path d="M36 372v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="390" r="5" fill="#9e2f19"/>
-    <text x="96" y="396" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">Список звонков</text>
-    <circle cx="36" cy="352" r="21" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="359" font-size="18" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
-    <text x="72" y="359" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">Выбор модели</text>
-    <path d="M36 692v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="710" r="5" fill="#9e2f19"/>
-    <text x="96" y="716" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">Откат релиза</text>
-    <circle cx="36" cy="672" r="21" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="679" font-size="18" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
-    <text x="72" y="679" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">MLOps</text>
-    <path d="M36 784v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="802" r="5" fill="#9e2f19"/>
-    <text x="96" y="808" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">Схема системы</text>
-    <circle cx="36" cy="764" r="21" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="771" font-size="18" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
-    <text x="72" y="771" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">ML System Design</text>
-    <path d="M36 876v3q0 15 18 15h26" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="894" r="5" fill="#9e2f19"/>
-    <text x="96" y="900" font-size="19" font-weight="normal" fill="#9e2f19" text-anchor="start">Вопросы к собесу</text>
-    <circle cx="36" cy="856" r="21" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.0"/>
-    <text x="36" y="863" font-size="18" font-weight="bold" fill="#f4eedf" text-anchor="middle">09</text>
-    <text x="72" y="863" font-size="22" font-weight="bold" fill="#26211e" text-anchor="start">Собеседование</text>
-    <text x="72" y="462" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="start">Выбери одну тему</text>
-    <path d="M29 491H349q16 0 16 16v22" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M85 491v38" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="85" cy="529" r="19" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.8"/>
-    <text x="85" y="535" font-size="16" font-weight="bold" fill="#9e2f19" text-anchor="middle">05</text>
-    <text x="85" y="578" font-size="19" font-weight="bold" fill="#26211e" text-anchor="middle">Нейросети</text>
-    <path d="M223 491v38" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="223" cy="529" r="19" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.8"/>
-    <text x="223" y="535" font-size="16" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
-    <text x="223" y="578" font-size="19" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
-    <circle cx="365" cy="529" r="19" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.8"/>
-    <text x="365" y="535" font-size="16" font-weight="bold" fill="#9e2f19" text-anchor="middle">10</text>
-    <text x="365" y="578" font-size="19" font-weight="bold" fill="#26211e" text-anchor="middle">Велопрокат</text>
-    <path d="M30 430.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M30 630.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M21 926H416" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="36" cy="967" r="19" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.8"/>
-    <text x="36" y="973" font-size="16" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
-    <text x="73" y="974" font-size="21" font-weight="bold" fill="#9e2f19" text-anchor="start">Книги и курсы к каждой теме</text>
+    <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
+    <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M419 108H449q18 0 18 18v85q0 17 -17 17H365" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="240" y="235" font-size="21" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
+    <path d="M461 177.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M240 250v18 M80 307v-21q0 -18 18 -18H382q18 0 18 18v21" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M240 268v39" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M400 307H449q18 0 18 18V389q0 20 -20 20H33q-20 0 -20 20" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M80 307H31q-18 0 -18 18V468q0 22 22 22H80" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M240 307H178q-14 0 -14 14v72q0 16 -16 16" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M7 435.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="80" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="80" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">05</text>
+    <text x="80" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Нейросети</text>
+    <circle cx="240" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="240" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
+    <text x="240" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
+    <circle cx="400" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="400" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">10</text>
+    <text x="400" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Велопрокат</text>
+    <path d="M60 108H420" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M60 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="60" cy="55" r="5" fill="#9e2f19"/>
+    <text x="60" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">Дубли</text>
+    <circle cx="60" cy="108" r="22" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="60" y="115" font-size="19" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
+    <text x="60" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Python</text>
+    <path d="M116 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M180 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="180" cy="55" r="5" fill="#9e2f19"/>
+    <text x="180" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">A/B-тест</text>
+    <circle cx="180" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="180" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
+    <text x="180" y="169" font-size="18" font-weight="bold" fill="#26211e" text-anchor="middle">Математика</text>
+    <path d="M236 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M300 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="300" cy="55" r="5" fill="#9e2f19"/>
+    <text x="300" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">SQL</text>
+    <circle cx="300" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="300" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
+    <text x="300" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Данные</text>
+    <path d="M356 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M420 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="420" cy="55" r="5" fill="#9e2f19"/>
+    <text x="420" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">Звонки</text>
+    <circle cx="420" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="420" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
+    <text x="420" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Модели</text>
+    <path d="M80 490H400" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M93 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H80" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="80" cy="582" r="5" fill="#9e2f19"/>
+    <text x="80" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Откат</text>
+    <circle cx="80" cy="490" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="80" y="497" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
+    <text x="80" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">MLOps</text>
+    <path d="M156 484l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M253 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H240" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="240" cy="582" r="5" fill="#9e2f19"/>
+    <text x="240" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Схема</text>
+    <circle cx="240" cy="490" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="240" y="497" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
+    <text x="240" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">ML-система</text>
+    <path d="M316 484l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M413 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H400" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+    <circle cx="400" cy="582" r="5" fill="#9e2f19"/>
+    <text x="400" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Вопросы</text>
+    <circle cx="400" cy="490" r="22" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="400" y="497" font-size="19" font-weight="bold" fill="#f4eedf" text-anchor="middle">09</text>
+    <text x="400" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Интервью</text>
+    <path d="M18 653H462" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="131" cy="698" r="20" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.9"/>
+    <text x="131" y="704" font-size="17" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
+    <text x="167" y="705" font-size="22" font-weight="bold" fill="#9e2f19" text-anchor="start">Книги и курсы</text>
   </g>
 </svg>

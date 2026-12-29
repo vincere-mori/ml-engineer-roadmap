@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 77 120 116" font-family="Arial,Helvetica,sans-serif">
+  <title>02. Математика</title>
+  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
+  <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
+  <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M60 108H420" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M116 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M180 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
+  <circle cx="180" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+  <text x="180" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
+  <text x="180" y="169" font-size="18" font-weight="bold" fill="#26211e" text-anchor="middle">Математика</text>
+  <path d="M236 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

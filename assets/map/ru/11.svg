@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 856 1160 103" font-family="Arial,Helvetica,sans-serif">
+  <title>11. Книги и курсы</title>
+  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
+  <g transform="translate(0 65)">
+    <path d="M42 791H1118" fill="none" stroke="#cdc1af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="391" cy="842" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
+    <text x="391" y="849" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
+    <text x="431" y="850" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="start">Книги и курсы к каждой теме</text>
+  </g>
+</svg>
