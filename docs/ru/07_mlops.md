@@ -55,6 +55,63 @@ python -m venv .venv-check
 
 </details>
 
+## Что даст переобучение перед сменой?
+
+До сих пор модель училась на срезе за день 90. В магазине предлагают переобучать её перед каждой сменой. Сравни этот вариант с правилом по давности на днях 130 и 180 при лимите 100 звонков.
+
+<details>
+<summary><strong>Написать <code>backtest</code> и пройти тесты</strong></summary>
+<p></p>
+
+Допиши `backtest(orders, day, k, as_of)` в [lab/practice.py](../../lab/practice.py). Понадобятся [срез из главы 3](03_data.md#заказ-пришёл-второй-раз) и [список из главы 4](04_classical_ml.md#список-с-отказами-от-звонков). Заказы приходят с задержкой до двух дней.
+
+1. Для обучения нужны 90 дней истории, 30 дней на ответ и два дня на доставку данных. С какого последнего среза можно учиться утром `day`? При `day < 122` или `as_of < day + 32` вызови `ValueError`.
+2. Обучи `fit` на этом срезе. Для разметки используй `churned` только на заказах, пришедших до `day`. На утро смены собери два списка. Для модели используй `shortlist` без исключений, для правила сортируй по убыванию давности, затем по возрастанию ID.
+3. Для оценки возьми заказы, пришедшие до `as_of`. Верни тройку `(попадания правила, попадания модели, сколько человек только в списке модели)`. Попадание означает, что клиент не купил ничего за следующие 30 дней.
+
+[Как запустить тесты](notebooks.md#задания-с-тестами) из корня проекта
+
+```bash
+python lab/check_practice.py Backtest
+```
+
+<details>
+<summary><strong>Подсказка</strong></summary>
+<p></p>
+
+На день 130 последний доступный срез для обучения приходится на день 98. Восстанови признаки на утро 98-го дня. Заказы, пришедшие позже, могут участвовать в разметке, но в признаки уже не попадут.
+
+</details>
+
+<details>
+<summary><strong>Сверить код и разобрать результат</strong></summary>
+<p></p>
+
+```python
+def backtest(orders, day, k, as_of):
+    if day < 122 or as_of < day + 32:
+        raise ValueError(day)
+
+    train_day = day - 32
+    known = [o for o in orders if o.received < day]
+    train = snapshot(known, train_day)
+    risk = fit(train, churned(known, train_day, train))
+
+    rows = snapshot(known, day)
+    model = set(shortlist(rows, risk, set(), k))
+    baseline = set(sorted(rows, key=lambda u: (-rows[u][0], u))[:k])
+
+    observed = [o for o in orders if o.received < as_of]
+    lost = churned(observed, day, rows)
+    return len(baseline & lost), len(model & lost), len(model - baseline)
+```
+
+На данных `make_orders()` при `as_of=212` получаются `(64, 69, 39)` и `(70, 56, 59)`. На второй дате модель уступила правилу 14 попаданий. В [прежнем эксперименте](04_classical_ml.md) обучение шло на другой дате, а равные баллы разбирались по ID. Как поставить опыт, чтобы измерить только эффект переобучения?
+
+</details>
+
+</details>
+
 ## Что должно остаться после запуска
 
 | Что сохранить | Зачем |

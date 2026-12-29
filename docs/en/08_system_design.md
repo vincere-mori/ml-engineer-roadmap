@@ -58,9 +58,19 @@ Try one of the [eight design cases](../../interview/interview.md#ml-system-desig
 <summary><strong>Code review</strong> / Will the list be ready for the morning shift?</summary>
 <p></p>
 
-The team needs a list at 09:00. At 08:48 a six-million-row file arrives. Reading and scoring together process 10,000 rows per second. Delivery takes another minute.
+A file with six million rows arrives at 08:48. The job handles 10,000 rows per second. Delivery takes a minute. How much slack do you have before 09:00?
 
-You finish at 08:59 if nothing fails. A crash eight minutes in leaves no time for a full restart. Mark where to checkpoint, how to verify that checkpoint's version and when to stop retrying. Agree on a fallback with the call center.
+The job crashes at 08:56. The last checkpoint covers 4,200,000 rows. Recovery takes 20 seconds. Can you still deliver on time? Find the minimum number of checkpointed rows and name the versions you need to verify.
+
+<details>
+<summary><strong>Check the numbers</strong></summary>
+<p></p>
+
+A clean run finishes at 08:59. After the crash, recovery and delivery leave `240 - 20 - 60 = 160` seconds for processing. That covers 1.6 million rows. The checkpoint needs at least 4.4 million. With the one you have, delivery is 20 seconds late.
+
+Verify the input snapshot, row order, scoring code and model. If they changed, the old offset may no longer be safe. Offer the shift lead a fallback.
+
+</details>
 
 </details>
 

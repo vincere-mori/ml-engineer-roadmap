@@ -2,6 +2,8 @@
 
 [All chapters](../../README.en.md#sections) / [Русский](../ru/notebooks.md)
 
+[Running the code](#running-the-code) / [Saving your work](#saving-your-work) / [Coding exercises](#coding-exercises) / [Reading the results](#reading-the-results)
+
 ## Getting started
 
 <details>
@@ -15,14 +17,6 @@
 </details>
 
 <details>
-<summary><strong>I know Python and SQL. Where do I start?</strong></summary>
-<p></p>
-
-> Try the [late purchase exercise](03_data.md#which-orders-count). If you can explain why the store couldn't use Sunday's purchase on Monday, go straight to [model comparison](04_classical_ml.md).
-
-</details>
-
-<details>
 <summary><strong>Which chapters cover tabular data?</strong></summary>
 <p></p>
 
@@ -30,25 +24,21 @@
 
 </details>
 
-## Reading the results
-
 <details>
-<summary><strong>Why is my SVM score different?</strong></summary>
+<summary><strong>I already write Python. Where are the harder exercises?</strong></summary>
 <p></p>
 
-> Check the [split](../../lab/digits.en.ipynb) first. You should have 1,437 training images and 360 test images. Use both `random_state=127` and `stratify=y`.
->
-> The SVM uses `C=5`. Compare the indices of the mistakes too. Two classifiers can get the same score while missing different images.
+> If you already write Python, start with [90 days of orders](03_data.md#the-same-order-arrived-twice). Then [rank eligible customers](04_classical_ml.md#a-call-list-with-opt-outs) and [test both dates](07_mlops.md#retraining-before-each-shift). For interview practice, [explain why 54 names changed](review.md).
 
 </details>
 
 <details>
-<summary><strong>Is a losing model worth showing?</strong></summary>
+<summary><strong>How do I fit this around work?</strong></summary>
 <p></p>
 
-> Yes, if you can explain the decision. In the [churn example](04_classical_ml.md#who-gets-a-call), the simple rule found 70 inactive customers out of 100 on the test date. The model found 67.
+> Start with [orders](03_data.md). Spend one evening building a snapshot and the next checking it against SQL. Once the rows agree, [compare two call lists](04_classical_ml.md) and [record the decision](../../PROGRESS.en.md#my-experiment).
 >
-> Show [both dates](../../PROGRESS.en.md#example) and one pair of customers the model scored identically. That gives you a reason to keep the rule and a specific idea for the next experiment.
+> Pick one project next. Try the [bike forecast](10_projects.md) or [train a network on digits](05_deep_learning.md). Then [reproduce the run in a clean environment](07_mlops.md).
 
 </details>
 
@@ -63,20 +53,6 @@
 > In [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm), wait for Python to load. Replace `return None` and press `Ctrl+Enter` in the function cell. The check updates automatically. You can open the hint and the solution separately.
 >
 > The same shortcut works in a local `marimo edit` session. If the cells are still dimmed, click the yellow run button at the bottom right.
-
-</details>
-
-<details>
-<summary><strong>How do I keep a copy of my solutions in molab?</strong></summary>
-<p></p>
-
-> Reloading the **WebAssembly** preview clears your edits. If you've already written code, keep that tab open and open [the notebook](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) in a new tab.
->
-> 1. Click **Sign In**, then **Fork** in the top right.
-> 2. Work in your copy. If you started in the preview, paste each function into its matching cell and press `Ctrl+Enter` to check it.
-> 3. Bookmark your copy. The roadmap link always opens the original notebook.
->
-> No account? Follow **How do I run marimo locally?** below to open `lab/explore_digits_en.py` on your computer. Paste your functions into the matching cells and press `Ctrl+S`.
 
 </details>
 
@@ -112,6 +88,93 @@
 <p></p>
 
 > The instructions assume you're in the folder containing both `README.md` and `lab`. Use `dir` on Windows or `ls` on macOS or Linux to check. If you're already inside `lab`, run `python churn.py`.
+
+</details>
+
+## Saving your work
+
+<details>
+<summary><strong>How do I pick up where I left off in Colab?</strong></summary>
+<p></p>
+
+> Sign in to [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) and choose **File** >> **Save a copy in Drive**. Edit the copy and reopen it from Drive next time. The chapter link always opens the original exercise.
+>
+> After a runtime reset, your saved code is still there. Use **Runtime** >> **Run all** to recreate the variables.
+
+</details>
+
+<details>
+<summary><strong>How do I keep a copy of my solutions in molab?</strong></summary>
+<p></p>
+
+> Reloading the **WebAssembly** preview clears your edits. Keep your work open and use a new tab for [the original notebook](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm).
+>
+> 1. If you have a molab account, click **Sign In**, then **Fork** in the top right.
+> 2. Work in your copy. If you started in the preview, paste each function into its matching cell and press `Ctrl+Enter` to check it.
+> 3. Bookmark your copy. The roadmap link always opens the original notebook.
+>
+> No account? Follow the [local marimo instructions](#running-the-code) to open `lab/explore_digits_en.py` on your computer. Paste your functions into the matching cells and press `Ctrl+S`.
+
+</details>
+
+## Coding exercises
+
+<details>
+<summary><strong>Where do I write the code and run the tests?</strong></summary>
+<p></p>
+
+> Start with Git and Python 3.11 or newer. Clone the project once.
+>
+> ```bash
+> git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+> cd ml-engineer-roadmap
+> ```
+>
+> Open [lab/practice.py](../../lab/practice.py) and replace `raise NotImplementedError` in the function for the [first exercise](03_data.md#the-same-order-arrived-twice). Save the file and run its checks.
+>
+> ```bash
+> python lab/check_practice.py Snapshot
+> ```
+>
+> Run tests from the `ml-engineer-roadmap` directory. For the other exercises replace `Snapshot` with `Shortlist` or `Backtest`. Omit the name to check all three groups.
+
+</details>
+
+<details>
+<summary><strong>Why are the tests green before I’ve written anything?</strong></summary>
+<p></p>
+
+> `python -m unittest discover -s lab` checks the finished examples. Run `python lab/check_practice.py Snapshot` for your code. A `NotImplementedError` names a function you still need to fill in. For an `AssertionError`, find the failing method in [the tests](../../lab/check_practice.py) and compare its inputs and expected output with yours.
+
+</details>
+
+<details>
+<summary><strong>When am I ready for the next chapter?</strong></summary>
+<p></p>
+
+> Change one input and predict the result before you run it. What happens if the top-ranked customer opts out? Add a test and link it in your [log](../../PROGRESS.en.md). If you needed the solution, try writing the function again tomorrow.
+
+</details>
+
+## Reading the results
+
+<details>
+<summary><strong>Why is my SVM score different?</strong></summary>
+<p></p>
+
+> Check the [split](../../lab/digits.en.ipynb) first. You should have 1,437 training images and 360 test images. Use both `random_state=127` and `stratify=y`.
+>
+> The SVM uses `C=5`. Compare the indices of the mistakes too. Two classifiers can get the same score while missing different images.
+
+</details>
+
+<details>
+<summary><strong>Is a losing model worth showing?</strong></summary>
+<p></p>
+
+> Yes, if you can explain the decision. In the [churn example](04_classical_ml.md#who-gets-a-call), the simple rule found 70 inactive customers out of 100 on the test date. The model found 67.
+>
+> Show [both dates](../../PROGRESS.en.md#example) and one pair of customers the model scored identically. That gives you a reason to keep the rule and a specific idea for the next experiment.
 
 </details>
 

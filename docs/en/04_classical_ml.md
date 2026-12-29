@@ -119,6 +119,55 @@ The lead shrank from seven hits to two. We had already seen day 180 when we chos
 
 For a follow-up, try gradient boosting with the same features. Use only training labels that were available on the prediction date. Compare models on the same dates.
 
+## A call list with opt-outs
+
+The highest-ranked customer opted out yesterday. Should the team get 99 numbers for a shift with 100 slots?
+
+<details>
+<summary><strong>Implement <code>shortlist</code> and run the tests</strong></summary>
+<p></p>
+
+Implement `shortlist(rows, risk, blocked, k)` in [lab/practice.py](../../lab/practice.py). Each customer ID in `rows` maps to `(days_since_last_order, order_count)`. Exclude IDs in the set `blocked`. Return a list of `k` eligible IDs in call order.
+
+Look up the risk by `bucket(row)` from [churn.py](../../lab/churn.py). Use 0.5 for unseen groups. Sort by higher risk, then longer time since purchase, then lower ID. Raise `ValueError` if `k` is nonpositive or there aren't enough eligible people.
+
+Run this from the project root. [Test instructions](notebooks.md#coding-exercises)
+
+```bash
+python lab/check_practice.py Shortlist
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Check where you take the first `k` rows. A tuple sort key can order two numbers descending and the third ascending.
+
+</details>
+
+<details>
+<summary><strong>Check the code and interpret the result</strong></summary>
+<p></p>
+
+```python
+def shortlist(rows, risk, blocked, k):
+    def key(customer):
+        row = rows[customer]
+        score = risk.get(bucket(row), 0.5)
+        return -score, -row[0], customer
+
+    eligible = [user for user in rows if user not in blocked]
+    if not 0 < k <= len(eligible):
+        raise ValueError(k)
+    return sorted(eligible, key=key)[:k]
+```
+
+Remove the final ID key and reverse the input order. Which customers trade places? In the [store replay](review.md), dozens of people were affected.
+
+</details>
+
+</details>
+
 ## Choosing a metric
 
 | Decision | A useful check |
@@ -146,7 +195,7 @@ If a score looks too good, check [common sources of leakage](https://scikit-lear
 <summary><strong>Code review</strong> / What breaks a tie at the cutoff?</summary>
 <p></p>
 
-In the [ranking code](../../lab/review.py), sort equal scores by time since the last purchase. Keep customer ID as the final key. Before you run it, write down who you expect to enter the new list.
+Compare `learned` and `age_tiebreak` in the [ranking code](../../lab/review.py). Which matches your `shortlist` with no opt-outs? Before you run it, write down who you expect to enter the new list.
 
 Count how many names change as well as how many hits you get. What happens if a single operator can only make half the calls?
 

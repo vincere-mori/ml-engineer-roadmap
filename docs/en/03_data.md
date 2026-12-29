@@ -98,14 +98,14 @@ Remove `AND received < 180` and run the query again. Customer 12 now has `(12, 1
 
 Restore `received < 180` in `query` if you removed it. Keep the same session with `db` open. If you’re running locally, install pandas with `python -m pip install pandas`.
 
-Fill in `snapshot` without using SQL. Return a list of `(customer, recency, purchases)` tuples sorted by customer ID. It should still work tomorrow when `today` changes.
+Fill in `pandas_snapshot` without using SQL. Return a list of `(customer, recency, purchases)` tuples sorted by customer ID. It should still work tomorrow when `today` changes.
 
 ```python
 import pandas as pd
 
 orders_df = pd.read_sql_query("SELECT * FROM orders", db)
 
-def snapshot(frame, today):
+def pandas_snapshot(frame, today):
     return None
 ```
 
@@ -116,9 +116,9 @@ sample = pd.DataFrame(
     [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
     columns=orders_df.columns,
 )
-print(snapshot(sample, 180) == [(14, 15, 2)])
-print(snapshot(sample, 181) == [(14, 11, 3)])
-print(snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
+print(pandas_snapshot(sample, 180) == [(14, 15, 2)])
+print(pandas_snapshot(sample, 181) == [(14, 11, 3)])
+print(pandas_snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
 ```
 
 <details>
@@ -134,7 +134,7 @@ Filter for what was visible that morning before grouping. Which purchase first a
 <p></p>
 
 ```python
-def snapshot(frame, today):
+def pandas_snapshot(frame, today):
     visible = frame[
         (frame["day"] >= today - 90)
         & (frame["day"] < today)
@@ -178,6 +178,64 @@ python -m unittest discover -s lab
 ```
 
 Keep the output for the next chapter. We'll use the two lines under `day=130` to decide which list to send.
+
+## The same order arrived twice
+
+The register resent an order a day later. This time it named a different customer. Should that correction break yesterday's report?
+
+<details>
+<summary><strong>Implement <code>snapshot</code> and run the tests</strong></summary>
+<p></p>
+
+Implement `snapshot(orders, day)` in [lab/practice.py](../../lab/practice.py). Each row is a `Purchase(event_id, customer, day, received)`. Return `{customer: (days_since_last_order, order_count)}`.
+
+Keep the previous 90 days of purchases, including the left edge and excluding the cutoff day. Only use rows received strictly before the cutoff. Within that set, count an event ID once. Raise `ValueError` if the customer or purchase day disagrees for the same ID. Two IDs on the same day are two orders.
+
+Run this from the project root. [Test instructions](notebooks.md#coding-exercises)
+
+```bash
+python lab/check_practice.py Snapshot
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Filter for what had arrived first. A future correction must not break an earlier report. Measure age from the purchase date.
+
+</details>
+
+<details>
+<summary><strong>Check the code and interpret the result</strong></summary>
+<p></p>
+
+```python
+def snapshot(orders, day):
+    seen = {}
+    rows = {}
+    for order in orders:
+        if order.received >= day or not day - 90 <= order.day < day:
+            continue
+
+        key = order.event_id
+        value = (order.customer, order.day)
+        if key in seen:
+            if seen[key] != value:
+                raise ValueError(key)
+            continue
+        seen[key] = value
+
+        age = day - order.day
+        last, count = rows.get(order.customer, (age, 0))
+        rows[order.customer] = (min(last, age), count + 1)
+    return rows
+```
+
+Reverse the input. Which test catches a policy of always keeping the last copy of an order?
+
+</details>
+
+</details>
 
 <details>
 <summary><strong>Code review</strong> / Can you reproduce Monday's report on Friday?</summary>

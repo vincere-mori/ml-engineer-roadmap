@@ -25,6 +25,14 @@
 
 </details>
 
+## Задачи с тестами
+
+- [ ] [Заказ пришёл второй раз](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md#заказ-пришёл-второй-раз)
+- [ ] [Список с отказами от звонков](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md#список-с-отказами-от-звонков)
+- [ ] [Что даст переобучение перед сменой](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md#что-даст-переобучение-перед-сменой)
+
+К каждой задаче приложи свой тест, на котором первая версия кода ошибалась.
+
 ## Пример записи
 
 **Задача.** Выбрать 100 клиентов, которые с большой вероятностью не вернутся в ближайшие 30 дней.

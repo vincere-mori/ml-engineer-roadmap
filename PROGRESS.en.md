@@ -25,6 +25,14 @@ After chapter 4, pick one branch. You can go straight to the bike rental project
 
 </details>
 
+## Coding exercises
+
+- [ ] [The same order arrived twice](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md#the-same-order-arrived-twice)
+- [ ] [A call list with opt-outs](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md#a-call-list-with-opt-outs)
+- [ ] [Retraining before each shift](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md#retraining-before-each-shift)
+
+For each exercise, keep one test that caught a bug in your first attempt.
+
 ## Example
 
 The store can call 100 customers. I wanted to know if adding purchase count to time since last order would improve the shortlist. I used the [simulated store data](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.en.md#2-churn-prediction) and counted customers who made no purchase in the following 30 days.

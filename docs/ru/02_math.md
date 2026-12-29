@@ -26,7 +26,7 @@
 
 Вектор здесь можно представить как список чисел. Среднее изображение нуля получится, если взять все нули из обучающей выборки и для каждого пикселя отдельно посчитать среднюю яркость.
 
-**[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) ([как сохранить копию](notebooks.md#запуск-кода)) / [Посмотреть рисунки](../../lab/digits.ipynb) / [Локально](notebooks.md#запуск-кода)
+**[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) / [Посмотреть рисунки](../../lab/digits.ipynb) / [Сохранить копию](notebooks.md#как-сохранить-решения)
 
 Расстояние между точками `(1, 2)` и `(4, 6)` равно 5. Теперь представь, что вторая координата была в метрах, а мы перевели её в сантиметры. Её вклад в квадрат расстояния вырос в 10 000 раз. Вот почему перед применением метода ближайших соседей стоит посмотреть на масштаб признаков.
 

@@ -113,14 +113,14 @@ print(db.execute(query).fetchall())
 
 Если убирал условие `received < 180`, верни его в `query`. Продолжай в той же сессии с открытой базой `db`. Локально установи pandas командой `python -m pip install pandas`.
 
-Допиши `snapshot` без SQL. Верни список троек `(customer, recency, purchases)` по возрастанию номера клиента. Код должен работать и завтра, когда `today` изменится.
+Допиши `pandas_snapshot` без SQL. Верни список троек `(customer, recency, purchases)` по возрастанию номера клиента. Код должен работать и завтра, когда `today` изменится.
 
 ```python
 import pandas as pd
 
 orders_df = pd.read_sql_query("SELECT * FROM orders", db)
 
-def snapshot(frame, today):
+def pandas_snapshot(frame, today):
     return None
 ```
 
@@ -131,9 +131,9 @@ sample = pd.DataFrame(
     [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
     columns=orders_df.columns,
 )
-print(snapshot(sample, 180) == [(14, 15, 2)])
-print(snapshot(sample, 181) == [(14, 11, 3)])
-print(snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
+print(pandas_snapshot(sample, 180) == [(14, 15, 2)])
+print(pandas_snapshot(sample, 181) == [(14, 11, 3)])
+print(pandas_snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
 ```
 
 <details>
@@ -149,7 +149,7 @@ print(snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
 <p></p>
 
 ```python
-def snapshot(frame, today):
+def pandas_snapshot(frame, today):
     visible = frame[
         (frame["day"] >= today - 90)
         & (frame["day"] < today)
@@ -195,6 +195,64 @@ python -m unittest discover -s lab
 ```
 
 В [тестах](../../lab/test_churn.py) посмотри, какие покупки исключаются при расчёте признаков.
+
+</details>
+
+## Заказ пришёл второй раз
+
+Касса повторно прислала вчерашний заказ. Номер тот же, покупатель другой. Что должно произойти при пересчёте вчерашнего отчёта? А при сборке сегодняшнего?
+
+<details>
+<summary><strong>Написать <code>snapshot</code> и пройти тесты</strong></summary>
+<p></p>
+
+Допиши `snapshot(orders, day)` в [lab/practice.py](../../lab/practice.py). Входные строки имеют вид `Purchase(event_id, customer, day, received)`. Верни словарь `{клиент: (дней с последней покупки, число заказов)}`.
+
+Оставь покупки за 90 дней до среза, включая левую границу. Сам день среза исключи. Запись должна прийти строго до среза. Среди оставшихся строк один `event_id` считается один раз. Если по нему расходятся покупатель или день покупки, вызови `ValueError`. Два заказа с разными ID в один день считаются отдельно.
+
+[Как запустить тесты](notebooks.md#задания-с-тестами) из корня проекта
+
+```bash
+python lab/check_practice.py Snapshot
+```
+
+<details>
+<summary><strong>Подсказка</strong></summary>
+<p></p>
+
+Сначала реши, что касса успела прислать. Иначе завтрашнее исправление может сломать вчерашний расчёт. Давность считай от дня покупки.
+
+</details>
+
+<details>
+<summary><strong>Сверить код и разобрать результат</strong></summary>
+<p></p>
+
+```python
+def snapshot(orders, day):
+    seen = {}
+    rows = {}
+    for order in orders:
+        if order.received >= day or not day - 90 <= order.day < day:
+            continue
+
+        key = order.event_id
+        value = (order.customer, order.day)
+        if key in seen:
+            if seen[key] != value:
+                raise ValueError(key)
+            continue
+        seen[key] = value
+
+        age = day - order.day
+        last, count = rows.get(order.customer, (age, 0))
+        rows[order.customer] = (min(last, age), count + 1)
+    return rows
+```
+
+Теперь переставь строки в обратном порядке. Какой тест поймает ошибку, если для повторного заказа просто брать последнюю запись?
+
+</details>
 
 </details>
 

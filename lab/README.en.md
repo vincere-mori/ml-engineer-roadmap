@@ -2,11 +2,36 @@
 
 [Roadmap](../README.en.md) / [Русский](README.md) / [Who gets a call tomorrow?](../docs/en/review.md)
 
-If you're following the roadmap, start with [distances in chapter 2](../docs/en/02_math.md#which-digit-is-closer) or [purchase dates in chapter 3](../docs/en/03_data.md#which-orders-count). For a local run, [clone the repository](../docs/en/03_data.md#run-the-store-example) and run the commands from its root.
+Start with [digits in chapter 2](../docs/en/02_math.md#which-digit-is-closer) or jump to [churn prediction](#2-churn-prediction).
+
+**[Open in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) / [Save a copy](../docs/en/notebooks.md#saving-your-work)
+
+## Coding exercises
+
+1. [The same order arrived twice](../docs/en/03_data.md#the-same-order-arrived-twice) in chapter 3
+2. [A call list with opt-outs](../docs/en/04_classical_ml.md#a-call-list-with-opt-outs) in chapter 4
+3. [Retraining before each shift](../docs/en/07_mlops.md#retraining-before-each-shift) in chapter 7
+
+Edit [practice.py](practice.py). Look in each chapter for hints and worked solutions. [How to run the tests](../docs/en/notebooks.md#coding-exercises)
+
+<details>
+<summary><strong>Get the project</strong></summary>
+<p></p>
+
+These three exercises use only the Python 3.11+ standard library.
+
+Clone once, then run the commands from the `ml-engineer-roadmap` directory.
+
+```bash
+git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+```
+
+</details>
 
 ## 1. Digit recognition
 
-**[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) ([how to save a copy](../docs/en/notebooks.md#running-the-code)) / [View on GitHub](digits.en.ipynb) / [FAQ](../docs/en/notebooks.md)
+[Preview the notebook on GitHub](digits.en.ipynb)
 
 Try matching scikit-learn with NumPy. Build a digit template, classify the test images, then find a mistake the SVM made. Each exercise comes with a check, a hint and a worked solution.
 

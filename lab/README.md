@@ -2,18 +2,36 @@
 
 [Маршрут](../README.md) / [English](README.en.md) / [Кого обзвонят завтра](../docs/ru/review.md)
 
-Для знакомства со scikit-learn подойдёт пример с цифрами. Если интереснее поработать с историей покупок и проверить модель на утечки, переходи сразу к [прогнозу оттока](#2-прогноз-оттока).
+Начни с [цифр в главе 2](../docs/ru/02_math.md#на-что-похож-рисунок) или переходи к [прогнозу оттока](#2-прогноз-оттока).
 
-Для локального запуска скачай репозиторий. Остальные команды выполняются из его корня.
+**[Открыть блокнот в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) / [Как сохранить копию](../docs/ru/notebooks.md#как-сохранить-решения)
+
+## Задачи с тестами
+
+1. [Заказ пришёл второй раз](../docs/ru/03_data.md#заказ-пришёл-второй-раз) в главе 3
+2. [Список с отказами от звонков](../docs/ru/04_classical_ml.md#список-с-отказами-от-звонков) в главе 4
+3. [Что даст переобучение перед сменой](../docs/ru/07_mlops.md#что-даст-переобучение-перед-сменой) в главе 7
+
+Пиши код в [practice.py](practice.py). Подсказки и решения есть в главах. [Как запустить тесты](../docs/ru/notebooks.md#задания-с-тестами)
+
+<details>
+<summary><strong>Как скачать проект</strong></summary>
+<p></p>
+
+Эти три задания работают на Python 3.11 или новее без дополнительных пакетов.
+
+Скачай репозиторий один раз. Дальше выполняй команды из папки `ml-engineer-roadmap`.
 
 ```bash
 git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
 cd ml-engineer-roadmap
 ```
 
+</details>
+
 ## 1. Распознавание цифр
 
-**[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) ([как сохранить копию](../docs/ru/notebooks.md#запуск-кода)) / [Посмотреть на GitHub](digits.ipynb) / [FAQ](../docs/ru/notebooks.md)
+[Посмотреть блокнот на GitHub](digits.ipynb)
 
 Попробуй повторить прогнозы scikit-learn на NumPy. В первом задании соберёшь средний рисунок, во втором распознаешь цифры, в третьем найдёшь ошибку SVM. У каждой задачи есть проверка, подсказка и решение.
 
