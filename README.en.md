@@ -50,7 +50,8 @@ Know SQL and pandas? Start with [the late order](docs/en/03_data.md#which-orders
 
 ## Two experiments
 
-[Compare digits](docs/en/02_math.md#which-digit-is-closer) / [Try it in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) / [Churn prediction](lab/README.en.md#2-churn-prediction) / [Experiment log](PROGRESS.en.md#my-experiment)
+- [Digit recognition](docs/en/02_math.md#which-digit-is-closer) / **[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) (edits won't be saved)
+- [Churn prediction](lab/README.en.md#2-churn-prediction) / [Experiment log](PROGRESS.en.md#my-experiment)
 
 <details>
 <summary><strong>Which course should I start with?</strong></summary>

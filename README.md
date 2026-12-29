@@ -50,7 +50,8 @@
 
 ## Практика
 
-[Разобрать пример](docs/ru/02_math.md#на-что-похож-рисунок) / [Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Прогноз оттока](lab/README.md#2-прогноз-оттока) / [Журнал экспериментов](PROGRESS.md#мой-эксперимент)
+- [Распознавание цифр](docs/ru/02_math.md#на-что-похож-рисунок) / **[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) (без сохранения)
+- [Прогноз оттока](lab/README.md#2-прогноз-оттока) / [Журнал экспериментов](PROGRESS.md#мой-эксперимент)
 
 <details>
 <summary><strong>С какого курса начать?</strong></summary>

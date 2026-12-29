@@ -8,7 +8,7 @@ A grayscale image is a list of numbers. For an 8 by 8 image, you have 64 brightn
 
 ## Which digit is closer?
 
-**[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [View the plots](../../lab/digits.en.ipynb) / [Run marimo locally](notebooks.md#running-the-code)
+**[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) (edits won't be saved) / [View the plots](../../lab/digits.en.ipynb) / [Run locally](notebooks.md#running-the-code)
 
 Find **Two ways to recognize a digit**. Each picture is the average of the training images for one digit. Look at the eight. Which strokes did most writers put in the same place? Where is the outline blurry?
 

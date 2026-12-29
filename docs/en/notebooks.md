@@ -58,9 +58,11 @@
 <summary><strong>How do I check my code?</strong></summary>
 <p></p>
 
-> In Colab, choose **Run all** once. Replace `return None` in an exercise and press `Shift+Enter` twice. After each edit, rerun both the function and its check.
+> In [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb), choose **Run all** once. Replace `return None` in an exercise and press `Shift+Enter` twice. After each edit, rerun both the function and its check.
 >
-> In `marimo edit`, wait for the kernel to start. If the cells are still dimmed, click the yellow run button at the bottom right. After that, rerun just the function cell. The check updates automatically. You can open the hint and solution separately.
+> In [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm), wait for Python to load. Replace `return None` and press `Ctrl+Enter` in the function cell. The check updates automatically. Copy your code before you close the tab. This session won't save your edits.
+>
+> The same shortcut works in a local `marimo edit` session. If the cells are still dimmed, click the yellow run button at the bottom right.
 
 </details>
 
