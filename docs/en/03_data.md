@@ -40,7 +40,44 @@ db = sqlite3.connect(":memory:")
 db.execute("CREATE TABLE orders (customer INTEGER, day INTEGER, received INTEGER)")
 orders = [(12, 89, 90), (12, 90, 91), (12, 178, 179), (12, 179, 180)]
 db.executemany("INSERT INTO orders VALUES (?, ?, ?)", orders)
+```
 
+Write a query in a Python string called `query`. Return each customer’s ID, days since their last purchase and purchase count. The list goes out at the start of day 180 and covers the previous 90 days. Account for when the store learned about each purchase.
+
+Run your query.
+
+```python
+print(db.execute(query).fetchall())
+```
+
+Try one more row in the same database. Customer 13 bought on day 179 and the record arrived on day 181. Should this customer appear?
+
+```python
+db.execute("INSERT INTO orders VALUES (13, 179, 181)")
+print(db.execute(query).fetchall())
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Picture running this on the morning of day 180. Which rows could you have seen by then? Decide which end of the 90-day window is inclusive before finding the latest purchase.
+
+</details>
+
+<details>
+<summary><strong>Check the rows without seeing SQL</strong></summary>
+<p></p>
+
+Both runs should return `[(12, 2, 2)]`. The last purchase was two days ago and there were two purchases. The store won’t see customer 13’s order until tomorrow.
+
+</details>
+
+<details>
+<summary><strong>Compare queries and spot the leak</strong></summary>
+<p></p>
+
+```python
 query = '''
 SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
 FROM orders
@@ -50,9 +87,9 @@ GROUP BY customer
 print(db.execute(query).fetchall())
 ```
 
-The result `[(12, 2, 2)]` gives the customer ID, days since the last purchase and number of purchases. Remove `AND received < 180` and run the cell again. If you see `[(12, 1, 3)]`, you've let future information into the model.
+Remove `AND received < 180` and run the query again. Customer 12 now has `(12, 1, 3)`. If you added customer 13, that row appears too. Both changes use information the store didn’t have yet.
 
-Restore the condition and change the last arrival day to 181. The features for day 180 should stay the same. That's a useful regression test.
+</details>
 
 ## What about customers who bought nothing?
 

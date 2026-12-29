@@ -12,20 +12,27 @@ From the repository root, with Python 3.11 or later and no extra packages, run t
 
 ```bash
 python lab/churn.py
-python lab/review.py
 python -m unittest discover -s lab
 ```
 
-Read the sort keys in [ranking](../../lab/review.py). The last two methods assign exactly the same probabilities. Why do their lists differ?
+The last two methods assign the same risk scores. On day 180, the new list kept 46 names. Of the 54 added customers, 40 churned. Of the 54 removed, 35 churned. How many hits should the new list have? Why did any names change?
 
 | Selection rule for 100 calls | Day 130 | Day 180 |
 | --- | ---: | ---: |
 | Longest time since last purchase | 64 | 70 |
 | Risk, then customer ID | 62 | 67 |
-| Risk, then time since purchase, then ID | 71 | 72 |
+| Risk, then time since purchase, then ID | 71 | ? |
 
 <details>
-<summary><strong>Where did the five extra hits come from?</strong></summary>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Start with the 67 hits in the second row. How many of those people left the list? Compare the sort keys in [ranking](../../lab/review.py).
+
+</details>
+
+<details>
+<summary><strong>Check the hit count and the list</strong></summary>
 <p></p>
 
 On day 180, 265 customers tie for the highest score. Sorting that group by ID rewards smaller account numbers.
@@ -40,11 +47,17 @@ Of those 265 customers, 173 churned. The worst possible list contains all 92 ret
 
 ## One operator calls in sick
 
-Monday's team can make 50 calls. Pick a rule using day 130 alone. Now check day 180. Would you change your decision?
+Monday’s team can make only 50 calls. On day 130 the recency rule got 36 hits. The model got 30 with the ID tie-break and 35 with the recency tie-break. Which list would you send? Commit to your choice before checking day 180.
 
 <details>
 <summary><strong>Check your reasoning</strong></summary>
 <p></p>
+
+Run this from the repository root and find `day=180 k=50`.
+
+```bash
+python lab/review.py
+```
 
 On day 130, recency beats the new tie-break 36 to 35. On day 180 it loses 36 to 37. Record the rule you chose before seeing day 180. Switching to the winner on each date gives you a result you could never have achieved live.
 

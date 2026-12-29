@@ -30,11 +30,13 @@ Call the interpreter directly. No activation step is needed.
 .venv-check/bin/python lab/churn.py
 ```
 
-Check day 180 in both runs. You should have 1,769 customers, 70% for `recency` and 67% for `learned`. This script uses only the standard library.
+For day 180, record the customer count and both precision scores in each run. If all three match, can you guarantee the operators would call the same people?
 
 <details>
-<summary><strong>Same percentages, same customers?</strong></summary>
+<summary><strong>Check both runs</strong></summary>
 <p></p>
+
+Both runs should show 1,769 customers, 70% for `recency` and 67% for `learned`. This example uses only the standard library.
 
 Two different lists can score 70%. In [precision_at_k](../../lab/churn.py), print `top` after sorting and compare the IDs across runs. When scores tie, the smaller ID comes first. Record that rule alongside the model.
 

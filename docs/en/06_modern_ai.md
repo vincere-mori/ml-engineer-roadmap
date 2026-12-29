@@ -13,6 +13,14 @@ A customer asks how many times they can use a locker code. Search returns the ri
 Which step worked? Would finding more synonyms for the word *code* fix the problem?
 
 <details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Find the shortest quote that would justify the word “once.” What unit does the number in the article use?
+
+</details>
+
+<details>
 <summary><strong>Compare your diagnosis with the saved run</strong></summary>
 <p></p>
 

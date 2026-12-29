@@ -26,13 +26,44 @@ For the next chapter, that's enough math. The next two examples explain what hap
 
 ## One step of gradient descent
 
-Predict `w * x` and measure the squared error `(w * x - y) ** 2`. Set `x = 2`, `y = 6` and `w = 1`. The error is 16. The derivative with respect to the weight is `2 * x * (w * x - y)`, which gives -16.
+A model predicts `w * x`. Its squared error is `(w * x - y) ** 2` and the derivative with respect to the weight is `2 * x * (w * x - y)`. Start with `x = 2`, `y = 6` and `w = 1`.
 
-Subtract the derivative times a step size of 0.1. The new weight is 2.6 and the error falls to 0.64. Start over with a step size of 1. You land at 17 and the error jumps to 784. A smaller step matters even when the direction is right.
+Take one step of gradient descent using `w = w - step * derivative`. Work out the new weight and error for `step = 0.1` and `step = 1`. Start both runs at the same weight.
+
+<details>
+<summary><strong>Check both steps</strong></summary>
+<p></p>
+
+The initial error is 16 and the derivative is -16.
+
+| Step size | New weight | Error |
+| ---: | ---: | ---: |
+| 0.1 | 2.6 | 0.64 |
+| 1 | 17 | 784 |
+
+At `w = 3` the prediction would be exactly right. The larger step overshoots that point and lands farther away than we started.
+
+</details>
 
 ## Did the discount work?
 
-The store randomly assigns 1,000 customers to get a discount and 1,000 to keep the usual price. Over 30 days, 310 customers return in the first group and 280 in the second. The difference is three percentage points. Here's an approximate 95% confidence interval for that difference.
+The store randomly assigns 1,000 customers to get a discount and 1,000 to keep the usual price. Over 30 days, 310 customers return in the first group and 280 in the second.
+
+How many percentage points separate the return rates? Estimate a 95% confidence interval for the difference. Would you extend the offer on this evidence?
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Call the rates `p` and `q`. For independent groups, add `p * (1 - p) / 1000` and `q * (1 - q) / 1000`. The square root of the sum is the standard error. Go 1.96 standard errors either side of the observed difference.
+
+</details>
+
+<details>
+<summary><strong>Check the interval and the decision</strong></summary>
+<p></p>
+
+The two rates are 31% and 28%, a difference of 3 percentage points in favor of the discount.
 
 ```python
 from math import sqrt
@@ -43,6 +74,8 @@ print(p - q - 1.96 * se, p - q + 1.96 * se)
 ```
 
 The interval runs from about -1 to +7 percentage points. Zero is still plausible. To judge whether the discount paid for itself, compare profit per assigned customer, including everyone who bought nothing.
+
+</details>
 
 <details>
 <summary><strong>Math to revisit as you go</strong></summary>

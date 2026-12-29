@@ -14,11 +14,23 @@ In the [churn lab](../../lab/README.en.md#2-churn-prediction), `recency` puts pe
 
 On day 130, **64** of the 100 customers picked by the rule went inactive. The model found **62**. Pick one method before opening the results for day 180.
 
+Write down which list you’d send and how many hits you’d give up by picking the other one. Can you tell how many customers a call would bring back?
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Both lists have the same length. What earns a hit here? Did this comparison assign calls to anyone?
+
+</details>
+
 <details>
 <summary><strong>See how your choice held up</strong></summary>
 <p></p>
 
 I'd keep the rule. It found two more inactive customers on day 130. On day 180 it found 70, compared with 67 for the model.
+
+These counts tell us who went inactive. They don’t measure the effect of a call.
 
 Read [bucket](../../lab/churn.py). Customers with the same number of purchases can get the same score whether their last order was 15 or 80 days ago. Customer ID breaks the tie. I'd inspect who moved across position 100 before trying another algorithm.
 

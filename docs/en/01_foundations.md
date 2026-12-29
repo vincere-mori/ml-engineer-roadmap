@@ -4,15 +4,77 @@
 
 > **Exercise** / [Count each order once](#duplicate-orders)
 
-The first job is to work out how much a store sold yesterday. Someone imported the same file twice. If you add up every row, the store has had a suspiciously good day.
-
-You'll need a loop, a dictionary and a function. If `order["amount"]` looks unfamiliar, try the free book [Think Python](https://allendowney.github.io/ThinkPython/).
+If `order["amount"]` looks unfamiliar, try the free book [Think Python](https://allendowney.github.io/ThinkPython/).
 
 ## Duplicate orders
 
-Open [Colab](https://colab.research.google.com/), create a blank notebook and paste the whole example into one cell. Press Shift+Enter. On your own machine, you can save it as `orders.py` and run `python orders.py`.
+The export shows three payments of 500. Accounting says some rows came in twice. How much did the store sell?
 
-Two orders from the same customer can look identical. The store gives each purchase an `event_id`, so we can tell a repeat purchase from a repeat import.
+```python
+orders = [
+    {"event_id": 7, "amount": 500},
+    {"event_id": 7, "amount": 500},
+    {"event_id": 8, "amount": 500},
+]
+```
+
+Write `unique_orders(orders)`. Return a list in the order you first saw each purchase. Skip exact duplicates even if other rows come between them. If two rows share an `event_id` but disagree on any field, raise `ValueError`.
+
+Use [Colab](https://colab.research.google.com/) or save the code as `orders.py`. Put the code below after your function and the sample data.
+
+```python
+total = 0
+for order in unique_orders(orders):
+    total += order["amount"]
+print(total)
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Compare the first row with the second and then with the third. Which field distinguishes purchases? What would you need to keep to spot two different amounts for the same purchase?
+
+</details>
+
+<a name="unittest"></a>
+
+<details>
+<summary><strong>Run three tests on your function</strong></summary>
+<p></p>
+
+Run this below your function. It checks a nonconsecutive duplicate, conflicting amounts and an empty list.
+
+```python
+import unittest
+
+class OrderTests(unittest.TestCase):
+    def test_duplicate(self):
+        a = {"event_id": 7, "user_id": 12, "amount": 500}
+        b = {**a, "event_id": 8}
+        self.assertEqual(unique_orders([a, b, a.copy()]), [a, b])
+
+    def test_conflict(self):
+        a = {"event_id": 7, "user_id": 12, "amount": 500}
+        other = {**a, "amount": 600}
+        self.assertRaises(ValueError, unique_orders, [a, other])
+
+    def test_empty(self):
+        self.assertEqual(unique_orders([]), [])
+
+suite = unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests)
+unittest.TextTestRunner().run(suite)
+```
+
+Look for `OK`. Then try the same ID and amount with a different customer. Which [unittest](https://docs.python.org/3/library/unittest.html) case could you adapt?
+
+</details>
+
+<details>
+<summary><strong>Check the total and compare implementations</strong></summary>
+<p></p>
+
+The total is **1,000**. Order 7 appears twice. Order 8 counts separately even though the amount matches.
 
 ```python
 def unique_orders(orders):
@@ -23,50 +85,9 @@ def unique_orders(orders):
             raise ValueError(f"Conflicting event {key}")
         seen[key] = order
     return list(seen.values())
-
-orders = [
-    {"event_id": 7, "user_id": 12, "amount": 500},
-    {"event_id": 7, "user_id": 12, "amount": 500},
-    {"event_id": 8, "user_id": 12, "amount": 500},
-]
-
-print(sum(row["amount"] for row in unique_orders(orders)))
 ```
 
-You should get 1,000. There are three rows worth 500 each, but only two distinct orders.
-
-1. Change the final ID from 8 to 7 and run it again.
-2. Leave the ID at 7 and change just the last amount to 600. Which price should the store use?
-
-<details>
-<summary><strong>Check the two results</strong></summary>
-<p></p>
-
-1. You get **500**. All three rows describe order 7.
-2. The code raises `ValueError`. Order 7 now has two amounts, 500 and 600. The file doesn't tell us which one to trust.
-
-</details>
-
-<a name="unittest"></a>
-
-<details>
-<summary><strong>Turn the duplicate check into a test</strong></summary>
-<p></p>
-
-Add this cell below the function. The test passes even if you left the conflicting row in the previous cell because it supplies its own orders.
-
-```python
-import unittest
-
-class OrderTests(unittest.TestCase):
-    def test_duplicate(self):
-        order = {"event_id": 7, "amount": 500}
-        self.assertEqual(unique_orders([order, order]), [order])
-
-unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests))
-```
-
-Look for `OK`. For the conflicting case, make a copy called `other` with a different amount and try `self.assertRaises(ValueError, unique_orders, [order, other])` in a second test method. See [unittest](https://docs.python.org/3/library/unittest.html).
+Keeping the whole row lets us catch a conflicting amount. A set of IDs alone would miss it. Replacing an existing dictionary entry keeps its original position.
 
 </details>
 

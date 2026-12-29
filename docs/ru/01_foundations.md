@@ -4,15 +4,77 @@
 
 > **Задание** / [Посчитать выручку без повторов](#пример-с-повторными-заказами)
 
-Для первой задачи хватит цикла и словаря. Если запись `order["amount"]` пока непривычна, загляни в разделы 3 и 4 [учебника по Python](https://education.yandex.ru/handbook/python).
+Если запись `order["amount"]` пока непривычна, загляни в разделы 3 и 4 [учебника по Python](https://education.yandex.ru/handbook/python).
 
 ## Пример с повторными заказами
 
-Открой [Google Colab](https://colab.research.google.com/) и создай пустой блокнот. Скопируй код ниже в одну ячейку и нажми Shift+Enter. Если работаешь локально, подойдёт обычный файл `orders.py` и команда `python orders.py`.
+В отчёте за вчера три строки по 500 рублей. Бухгалтер заметил, что часть заказов загрузили дважды. Сколько на самом деле выручил магазин?
 
-Магазин дважды загрузил один и тот же файл. Как понять, где дубль, а где клиент и правда купил две вещи по одной цене?
+```python
+orders = [
+    {"event_id": 7, "amount": 500},
+    {"event_id": 7, "amount": 500},
+    {"event_id": 8, "amount": 500},
+]
+```
 
-У каждой покупки есть номер `event_id`. Если совпадает вся строка, оставим одну копию. А если номер один, но суммы разные, остановим расчёт.
+Напиши `unique_orders(orders)`. Верни список покупок в порядке первого появления. Точную копию пропусти, даже если между повторами есть другие заказы. Если под одним `event_id` пришли разные данные, вызови `ValueError`.
+
+Попробуй в [Colab](https://colab.research.google.com/) или в файле `orders.py`. После функции и списка добавь подсчёт выручки.
+
+```python
+total = 0
+for order in unique_orders(orders):
+    total += order["amount"]
+print(total)
+```
+
+<details>
+<summary><strong>Подсказка</strong></summary>
+<p></p>
+
+Сравни первую строку со второй, а потом с третьей. По какому полю видно, что покупка другая? Что придётся запомнить, чтобы заметить конфликт сумм?
+
+</details>
+
+<a name="unittest"></a>
+
+<details>
+<summary><strong>Проверить свой код на трёх примерах</strong></summary>
+<p></p>
+
+Вставь тесты после своей функции. Они проверят повтор через строку, конфликт суммы и пустой список.
+
+```python
+import unittest
+
+class OrderTests(unittest.TestCase):
+    def test_duplicate(self):
+        a = {"event_id": 7, "user_id": 12, "amount": 500}
+        b = {**a, "event_id": 8}
+        self.assertEqual(unique_orders([a, b, a.copy()]), [a, b])
+
+    def test_conflict(self):
+        a = {"event_id": 7, "user_id": 12, "amount": 500}
+        other = {**a, "amount": 600}
+        self.assertRaises(ValueError, unique_orders, [a, other])
+
+    def test_empty(self):
+        self.assertEqual(unique_orders([]), [])
+
+suite = unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests)
+unittest.TextTestRunner().run(suite)
+```
+
+Если видишь `OK`, попробуй ещё случай, где совпали номер и сумма, но сменился покупатель. Какой из трёх тестов ближе всего к нему?
+
+</details>
+
+<details>
+<summary><strong>Сверить выручку и посмотреть решение</strong></summary>
+<p></p>
+
+Выручка **1000 рублей**. Повторился заказ 7. Заказ 8 считаем отдельно, хотя сумма та же.
 
 ```python
 def unique_orders(orders):
@@ -23,50 +85,9 @@ def unique_orders(orders):
             raise ValueError(f"Conflicting event {key}")
         seen[key] = order
     return list(seen.values())
-
-orders = [
-    {"event_id": 7, "user_id": 12, "amount": 500},
-    {"event_id": 7, "user_id": 12, "amount": 500},
-    {"event_id": 8, "user_id": 12, "amount": 500},
-]
-
-print(sum(row["amount"] for row in unique_orders(orders)))
 ```
 
-Получилось **1000**. Заказ 7 попал в файл дважды. У заказа 8 та же сумма, но это отдельная покупка.
-
-1. Замени у последнего заказа номер 8 на 7. Сколько теперь покажет код?
-2. Оставь номер 7 и поменяй последнюю сумму на 600. Запусти ещё раз.
-
-<details>
-<summary><strong>Сверить результат</strong></summary>
-<p></p>
-
-1. Получится **500**. Все три строки про один заказ.
-2. Код остановится с `ValueError`. У заказа 7 две суммы, 500 и 600. Какая из них верная, из файла не понять.
-
-</details>
-
-<a name="unittest"></a>
-
-<details>
-<summary><strong>Как проверить дубли тестом</strong></summary>
-<p></p>
-
-Добавь ячейку под функцией. Передадим один заказ дважды и проверим, что на выходе он остался в одном экземпляре.
-
-```python
-import unittest
-
-class OrderTests(unittest.TestCase):
-    def test_duplicate(self):
-        order = {"event_id": 7, "amount": 500}
-        self.assertEqual(unique_orders([order, order]), [order])
-
-unittest.TextTestRunner().run(unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests))
-```
-
-В выводе появится `OK`. Для заказа с тем же номером и другой суммой используй `self.assertRaises(ValueError, unique_orders, [order, other])`, где `other` содержит изменённую запись.
+Словарь хранит первую запись целиком. Если оставить только номера, конфликт сумм пройдёт незамеченным. При повторной записи того же ключа его место в словаре сохраняется.
 
 </details>
 

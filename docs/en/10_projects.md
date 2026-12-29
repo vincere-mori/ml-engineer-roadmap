@@ -26,24 +26,39 @@ with archive.open("day.csv") as file:
 rides = rides.set_index("dteday").sort_index()
 ```
 
-The `cnt` column holds the number of rides. In a second cell, shift that series by seven days and compare the forecast with the observed count. Using `asfreq("D")` keeps the dates aligned even if a row goes missing.
+The `cnt` column holds daily rides. To predict tomorrow, would you use today’s count or the count from the same weekday last week? Make a guess before you run the comparison.
 
-```python
-daily = rides["cnt"].asfreq("D")
-forecast = daily.shift(7)
+For each rule, calculate the mean absolute error (MAE) over November and December 2012. Find the three biggest misses for the weekly rule. Keep October available for the first days of November.
 
-errors = (daily - forecast).abs().loc["2012-11-01":]
-print(errors.mean().round(1))
-print(errors.nlargest(3))
-```
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
 
-The mean absolute error (MAE) for November and December is 1,486.7 rides per day. Now replace `shift(7)` with `shift(1)`. This time, tomorrow's forecast is today's count. Which rule wins?
+Use `asfreq("D")` so a missing Wednesday won’t throw off a seven-row shift. Apply `shift` to the whole series before selecting the evaluation dates.
+
+</details>
 
 <details>
 <summary><strong>Check the two forecasts</strong></summary>
 <p></p>
 
-Over the same 61 days, yesterday's count gives an MAE of 783.5 rides. The gap is big enough to investigate. Switch back to the weekly rule and look at the three largest errors.
+Each forecast covers 61 days. Yesterday’s count gives an MAE of **783.5 rides**. Last week’s gives **1,486.7**. If you have fewer days, check when you selected November and December.
+
+</details>
+
+<details>
+<summary><strong>See the pandas calculation</strong></summary>
+<p></p>
+
+```python
+daily = rides["cnt"].asfreq("D")
+for lag in (1, 7):
+    forecast = daily.shift(lag)
+    errors = (daily - forecast).abs().loc["2012-11-01":"2012-12-31"]
+    print(lag, errors.count(), round(errors.mean(), 1))
+    if lag == 7:
+        print(errors.nlargest(3))
+```
 
 </details>
 
@@ -56,7 +71,15 @@ Over the same 61 days, yesterday's count gives an MAE of 783.5 rides. The gap is
 | November 5 | 5,259 |
 | November 12 | 6,269 |
 
+Can you recover the November 5 error from these four rows? Which day’s news would you check first?
+
+<details>
+<summary><strong>Investigate that Monday</strong></summary>
+<p></p>
+
 The weekly rule predicted just 22 trips for November 5. A week earlier, [Capital Bikeshare had suspended service during Hurricane Sandy](https://www.arlnow.com/2012/10/31/bikeshare-fares-well-but-cyclists-cautioned-of-hazards/). Repeating that unusually quiet Monday cost the forecast 5,237 rides in a single day.
+
+</details>
 
 Try the median of several previous Mondays. The November error gave you that idea, so test it on other periods before drawing a conclusion.
 

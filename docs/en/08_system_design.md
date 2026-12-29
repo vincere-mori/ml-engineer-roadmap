@@ -19,6 +19,14 @@ The list goes out at 9 a.m. It's 8:40. Usually 4% of customers have no recorded 
 Would you send the list? Write down the first two numbers you'd check and how you'd prevent a second call to the same customer after a rerun.
 
 <details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Suppose customers really did stop buying. How would the order database look different from a day when only the export failed?
+
+</details>
+
+<details>
 <summary><strong>One way to handle the incident</strong></summary>
 <p></p>
 

@@ -12,7 +12,7 @@ A **batch** is a group of examples the model processes together. Each digit has 
 
 1. Open the [digit notebook in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb). Run the imports and the cell under **Split the data once**. A CPU is enough.
 2. Check that the sizes are `(1437, 360)`. The training examples and labels are now in `x_train` and `y_train`.
-3. Insert a code cell just below the split, paste this loop and run it. If you're working locally, install [PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) in the notebook environment first.
+3. Insert a code cell just below the split, then run the setup below. If you're working locally, install [PyTorch](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) in the notebook environment first.
 
 ```python
 import torch
@@ -25,7 +25,31 @@ y = torch.tensor(y_train[:32], dtype=torch.long)
 model = nn.Sequential(nn.Linear(64, 64), nn.ReLU(), nn.Linear(64, 10))
 optimizer = torch.optim.AdamW(model.parameters(), lr=0.01)
 loss_fn = nn.CrossEntropyLoss()
+```
 
+Write a loop that trains on the same 32 images for 100 steps. Print the step and loss every 20 steps. If the loss gets close to zero, what can you say about performance on new handwriting?
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+The optimizer has two jobs. Clear the previous gradients, then update the weights once the new gradients are ready. Between those calls, make a prediction, compute the loss and run backpropagation.
+
+</details>
+
+<details>
+<summary><strong>Check the training run</strong></summary>
+<p></p>
+
+The loss went from about 2.299 at step 0 to 0.0017 at step 80 in our run. The network saw the same 32 images every time. To see whether it recognizes new handwriting, we'll need images it hasn't seen. Your exact numbers may vary.
+
+</details>
+
+<details>
+<summary><strong>See the training loop</strong></summary>
+<p></p>
+
+```python
 for step in range(100):
     optimizer.zero_grad()
     logits = model(x)
@@ -36,7 +60,7 @@ for step in range(100):
         print(step, loss.item())
 ```
 
-The loss went from about 2.299 at step 0 to 0.0017 at step 80 in our run. The network saw the same 32 images every time. To see whether it recognizes new handwriting, we'll need images it hasn't seen.
+</details>
 
 <details>
 <summary><strong>My loss stays flat. Where do I look?</strong></summary>

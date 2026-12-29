@@ -18,6 +18,14 @@ Open five listings you'd actually apply for. Highlight the tasks that turn up mo
 Pick an experiment you ran yourself. In the first sentence, name the decision. In the second, say what you compared and how it turned out. Label simulated data as such.
 
 <details>
+<summary><strong>Check your two sentences</strong></summary>
+<p></p>
+
+Show the two sentences to someone who hasn’t seen the project. Can they identify the data, the measurement and your decision? If you wrote “retained customers,” where did you measure the effect of the calls?
+
+</details>
+
+<details>
 <summary><strong>Example for the churn lab</strong></summary>
 <p></p>
 
