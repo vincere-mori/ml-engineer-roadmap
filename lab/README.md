@@ -13,7 +13,7 @@ cd ml-engineer-roadmap
 
 ## 1. Распознавание цифр
 
-**[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) (без сохранения) / [Посмотреть на GitHub](digits.ipynb) / [FAQ](../docs/ru/notebooks.md)
+**[Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) ([как сохранить копию](../docs/ru/notebooks.md#запуск-кода)) / [Посмотреть на GitHub](digits.ipynb) / [FAQ](../docs/ru/notebooks.md)
 
 Попробуй повторить прогнозы scikit-learn на NumPy. В первом задании соберёшь средний рисунок, во втором распознаешь цифры, в третьем найдёшь ошибку SVM. У каждой задачи есть проверка, подсказка и решение.
 

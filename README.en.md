@@ -50,7 +50,7 @@ Know SQL and pandas? Start with [the late order](docs/en/03_data.md#which-orders
 
 ## Two experiments
 
-- [Digit recognition](docs/en/02_math.md#which-digit-is-closer) / **[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) (edits won't be saved)
+- [Digit recognition](docs/en/02_math.md#which-digit-is-closer) / **[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) ([how to save a copy](docs/en/notebooks.md#running-the-code))
 - [Churn prediction](lab/README.en.md#2-churn-prediction) / [Experiment log](PROGRESS.en.md#my-experiment)
 
 <details>

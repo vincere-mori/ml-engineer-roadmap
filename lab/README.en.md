@@ -6,7 +6,7 @@ If you're following the roadmap, start with [distances in chapter 2](../docs/en/
 
 ## 1. Digit recognition
 
-**[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) (edits won't be saved) / [View on GitHub](digits.en.ipynb) / [FAQ](../docs/en/notebooks.md)
+**[Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) ([how to save a copy](../docs/en/notebooks.md#running-the-code)) / [View on GitHub](digits.en.ipynb) / [FAQ](../docs/en/notebooks.md)
 
 Try matching scikit-learn with NumPy. Build a digit template, classify the test images, then find a mistake the SVM made. Each exercise comes with a check, a hint and a worked solution.
 

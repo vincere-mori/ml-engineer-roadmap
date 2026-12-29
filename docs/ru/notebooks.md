@@ -62,9 +62,23 @@
 
 > В [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) сначала выбери «Выполнить все». В задании замени `return None` своим кодом и нажми `Shift+Enter` дважды. Если исправил функцию, запусти заново и её, и проверку под ней.
 >
-> В [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) дождись загрузки Python. Замени `return None` и нажми `Ctrl+Enter` в ячейке с функцией. Проверка обновится сама. Перед закрытием вкладки скопируй свой код, иначе потеряешь правки.
+> В [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) дождись загрузки Python. Замени `return None` и нажми `Ctrl+Enter` в ячейке с функцией. Проверка обновится сама. Подсказку и решение можно открыть по отдельности.
 >
 > Локально в `marimo edit` работает то же сочетание клавиш. Если ячейки остались серыми, нажми жёлтую кнопку запуска справа внизу.
+
+</details>
+
+<details>
+<summary><strong>Как сохранить в molab копию со своими решениями?</strong></summary>
+<p></p>
+
+> В режиме **WebAssembly** правки пропадут при перезагрузке. Если уже написал код, оставь вкладку открытой. Открой [блокнот](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) ещё раз в соседней вкладке.
+>
+> 1. Войди в аккаунт через **Sign In** и нажми **Fork** справа вверху.
+> 2. Работай в своей копии. Если часть кода уже готова, перенеси функции из первой вкладки и запусти каждую через `Ctrl+Enter`.
+> 3. Добавь в закладки адрес копии. Ссылка из роудмапа снова откроет исходный блокнот.
+>
+> Без аккаунта можно сохранить решения на компьютере. Открой `lab/explore_digits.py` по инструкции «Как запустить marimo локально?» ниже. Перенеси код в соответствующие ячейки и нажми `Ctrl+S`.
 
 </details>
 

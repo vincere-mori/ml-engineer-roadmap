@@ -60,9 +60,23 @@
 
 > In [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb), choose **Run all** once. Replace `return None` in an exercise and press `Shift+Enter` twice. After each edit, rerun both the function and its check.
 >
-> In [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm), wait for Python to load. Replace `return None` and press `Ctrl+Enter` in the function cell. The check updates automatically. Copy your code before you close the tab. This session won't save your edits.
+> In [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm), wait for Python to load. Replace `return None` and press `Ctrl+Enter` in the function cell. The check updates automatically. You can open the hint and the solution separately.
 >
 > The same shortcut works in a local `marimo edit` session. If the cells are still dimmed, click the yellow run button at the bottom right.
+
+</details>
+
+<details>
+<summary><strong>How do I keep a copy of my solutions in molab?</strong></summary>
+<p></p>
+
+> Reloading the **WebAssembly** preview clears your edits. If you've already written code, keep that tab open and open [the notebook](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) in a new tab.
+>
+> 1. Click **Sign In**, then **Fork** in the top right.
+> 2. Work in your copy. If you started in the preview, paste each function into its matching cell and press `Ctrl+Enter` to check it.
+> 3. Bookmark your copy. The roadmap link always opens the original notebook.
+>
+> No account? Follow **How do I run marimo locally?** below to open `lab/explore_digits_en.py` on your computer. Paste your functions into the matching cells and press `Ctrl+S`.
 
 </details>
 
