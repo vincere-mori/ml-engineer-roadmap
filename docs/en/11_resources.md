@@ -27,6 +27,8 @@ For more deep learning practice, try [fast.ai](https://course.fast.ai/). Some co
 
 ## Free books
 
+New to Python? Read [Think Python](https://allendowney.github.io/ThinkPython/) for free. Once you can write a function that loops over a list of dictionaries, try [the first exercise](01_foundations.md).
+
 Pick a book for the problem in front of you. If duplicate purchases keep turning up in your data, start with chapter 7 of *Python for Data Analysis*. If you keep checking the test score while tuning, go to chapter 5 of *An Introduction to Statistical Learning*. The links below go to free reading material from the authors or publishers.
 
 | Task | Book | Try this |

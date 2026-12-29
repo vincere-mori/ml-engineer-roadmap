@@ -46,6 +46,15 @@ The call list can wait for a batch. A live request needs a latency budget, an av
 
 Try one of the [eight design cases](../../interview/interview.md#ml-system-design-cases). For worked examples, see [Production ML Systems](https://developers.google.com/machine-learning/crash-course/production-ml-systems) and [Eugene Yan's applied ML collection](https://github.com/eugeneyan/applied-ml).
 
+<details>
+<summary><strong>Code review. Will the list be ready for the morning shift?</strong></summary>
+
+The team needs a list at 09:00. At 08:48 a six-million-row file arrives. Reading and scoring together process 10,000 rows per second. Delivery takes another minute.
+
+You finish at 08:59 if nothing fails. A crash eight minutes in leaves no time for a full restart. Mark where to checkpoint, how to verify that checkpoint's version and when to stop retrying. Agree on a fallback with the call center.
+
+</details>
+
 ---
 
 > [!TIP]

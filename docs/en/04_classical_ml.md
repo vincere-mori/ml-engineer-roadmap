@@ -49,6 +49,17 @@ If a score looks too good, check [common sources of leakage](https://scikit-lear
 
 </details>
 
+<details>
+<summary><strong>Code review. What breaks a tie at the cutoff?</strong></summary>
+
+In the [ranking code](../../lab/review.py), sort equal scores by time since the last purchase. Keep customer ID as the final key. Before you run it, write down who you expect to enter the new list.
+
+Count how many names change as well as how many hits you get. What happens if a single operator can only make half the calls?
+
+[Compare the lists and the 20-store replay](review.md)
+
+</details>
+
 ---
 
 > [!TIP]

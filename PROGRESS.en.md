@@ -35,3 +35,14 @@ I'd keep the rule for now. The model ties customers who last ordered 15 and 80 d
 After a [practice interview](interview/interview.md), record one question you'd answer differently next time.
 
 [Back to the portfolio project](docs/en/10_projects.md)
+
+## Before release
+
+[Review the changed call lists](docs/en/review.md)
+
+| Question | Your decision |
+| --- | --- |
+| Which data guided the change? What did you hold back? | |
+| Who got a worse result? Give one example | |
+| How can a teammate reproduce it from a clean checkout? | |
+| What would stop the rollout? How would you revert? | |

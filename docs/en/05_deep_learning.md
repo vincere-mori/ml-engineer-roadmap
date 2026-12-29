@@ -61,6 +61,15 @@ Time one batch. If most of the time goes into opening files, a faster GPU will s
 
 Try [fast.ai](https://course.fast.ai/Lessons/lesson1.html) for a first image project or [Dive into Deep Learning](https://d2l.ai/) for more training loops.
 
+<details>
+<summary><strong>Code review. Training changes after a restart</strong></summary>
+
+Start two runs from identical weights on the same 32 images. Run 20 steps straight through. In the second run save after step 10, rebuild the network and optimizer, restore the checkpoint and finish.
+
+Compare logits on the same batch in `eval()` using `torch.testing.assert_close`. Try restoring only the weights and then restoring AdamW's state as well. AdamW tracks moments and a step count. If you shuffle batches, you'll also need to reproduce the sampler state.
+
+</details>
+
 ---
 
 > [!TIP]

@@ -81,6 +81,15 @@ Use [successive time windows](https://scikit-learn.org/stable/auto_examples/appl
 
 </details>
 
+<details>
+<summary><strong>Code review. Is the forecast ready for the rental team?</strong></summary>
+
+Choose three non-overlapping 28-day windows. Each evening, predict the next day using only what you knew that evening. Freeze the model selection rule before the last window.
+
+For each window, compare model MAE and the weekly baseline on the same dates. Remove tomorrow's actual weather. If the gain disappears, look for archived weather forecasts with issue times. Document the worst week and what the rental team should do when a file is late.
+
+</details>
+
 ---
 
 > [!TIP]

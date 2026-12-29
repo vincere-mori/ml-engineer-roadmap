@@ -41,6 +41,15 @@ For language models, start with the tokenizer in the [Hugging Face course](https
 
 The [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) continues with API design, tools, permissions and evaluation.
 
+<details>
+<summary><strong>Code review. Which part of RAG should you fix?</strong></summary>
+
+Label ten questions with the passage and fact you expect. Include two questions that the handbook can't answer.
+
+Run the same prompt twice. Use retrieved passages first, then supply the reference passages. Look for cases that changed when you replaced the context. Inspect refusals and replies that cite the right source but get the meaning wrong. [See the locker code example](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/review.md).
+
+</details>
+
 ---
 
 > [!TIP]

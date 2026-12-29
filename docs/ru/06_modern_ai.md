@@ -52,6 +52,15 @@
 
 [Hugging Face на русском](https://huggingface.co/learn/llm-course/ru/chapter1/1) / [Stanford CS336](https://stanford-cs336.github.io/) / [Код к книге про LLM](https://github.com/rasbt/LLMs-from-scratch)
 
+<details>
+<summary><strong>На ревью. Как понять, что чинить в RAG?</strong></summary>
+
+Разметь десять вопросов. Для каждого сохрани нужный фрагмент и факт, который должен попасть в ответ. Добавь пару вопросов без ответа в базе.
+
+Сделай два прогона с одной инструкцией. В первом используй выдачу поиска, во втором подставь эталонный текст. Разница покажет, где замена контекста помогла. Отдельно проверь отказы и ответы, в которых верный источник, но неверный смысл. [Вот реальный пример с кодом постамата](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/ru/review.md).
+
+</details>
+
 ---
 
 > [!TIP]

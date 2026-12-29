@@ -60,6 +60,15 @@ Restore the previous model with its transformations, then repeat one prediction.
 
 [MLflow registry](https://mlflow.org/docs/latest/ml/model-registry/) / [Made With ML](https://madewithml.com/) / [MLOps Zoomcamp](https://github.com/DataTalksClub/mlops-zoomcamp) / [Monitoring distributed systems](https://sre.google/sre-book/monitoring-distributed-systems/)
 
+<details>
+<summary><strong>Code review. What if the job crashes after delivery?</strong></summary>
+
+Write the list to a temporary file. Check the date, unique customer count and order before replacing the published file atomically on the same filesystem.
+
+Now let the call center accept a list and lose its acknowledgment. A retry with the same shift ID should return the original receipt. Build a fake receiver that drops the first response. Two requests, one accepted list. An atomic file rename alone can't guarantee that.
+
+</details>
+
 ---
 
 > [!TIP]

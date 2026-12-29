@@ -62,6 +62,15 @@ for step in range(100):
 
 [PyTorch с нуля](https://docs.pytorch.org/tutorials/beginner/basics/intro.html) / [Профилировщик](https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html) / [Dive into Deep Learning](https://d2l.ai/) / [Deep Learning School](https://dls.samcs.ru/)
 
+<details>
+<summary><strong>На ревью. После перезапуска сеть учится иначе</strong></summary>
+
+Сделай два запуска с одной инициализацией на тех же 32 рисунках. В первом выполни 20 шагов подряд. Во втором сохранись после десятого, создай сеть и оптимизатор заново, загрузи состояние и продолжи.
+
+Сравни логиты на одном батче в `eval()` через `torch.testing.assert_close`. Сначала восстанови только веса, потом ещё и состояние AdamW. У AdamW есть накопленные моменты и номер шага. При случайном порядке батчей придётся сохранить и состояние генератора.
+
+</details>
+
 ---
 
 > [!TIP]

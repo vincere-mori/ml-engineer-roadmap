@@ -81,6 +81,17 @@ python -m unittest discover -s lab
 
 Keep the output for the next chapter. We'll use the two lines under `day=130` to decide which list to send.
 
+<details>
+<summary><strong>Code review. Can you reproduce Monday's report on Friday?</strong></summary>
+
+Save a snapshot for the start of day 130. Add an order placed on day 129 but received on day 131. Rebuild snapshots for days 130 and 132.
+
+Run the same test against SQL and [features](../../lab/churn.py). The first snapshot must stay unchanged. The second includes a three-day-old purchase. If it's one day old, you've measured age from ingestion.
+
+For training on day 90, the last possible purchase in the label window is on day 119. Allow two days for reporting. All labels are available at the start of day 122.
+
+</details>
+
 ---
 
 > [!TIP]

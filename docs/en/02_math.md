@@ -52,6 +52,15 @@ Use [3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVF
 
 </details>
 
+<details>
+<summary><strong>Code review. Can you treat the two percentages as independent?</strong></summary>
+
+In the [call list review](review.md), 46 people appear on both model lists. Their outcomes cancel. Only the customers who moved can change the difference.
+
+Assign +1 to a churner added to the list, -1 to a churner removed and 0 to everyone else. The sum should be 5. Repeat the comparison across stores to see how much it varies. What dependence would you lose by shuffling individual purchases instead of keeping customers together?
+
+</details>
+
 ---
 
 > [!TIP]

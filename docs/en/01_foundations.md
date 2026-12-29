@@ -8,7 +8,7 @@ Chapter 1 of 11 / [Contents](../../README.en.md#sections) / [FAQ](notebooks.md) 
 
 The first job is to work out how much a store sold yesterday. Someone imported the same file twice. If you add up every row, the store has had a suspiciously good day.
 
-You'll need a loop, a dictionary and a function. If `order["amount"]` looks unfamiliar, try the sections on functions and data structures in the [Python tutorial](https://docs.python.org/3/tutorial/). Come back when you can read one order and print its amount.
+You'll need a loop, a dictionary and a function. If `order["amount"]` looks unfamiliar, try the free book [Think Python](https://allendowney.github.io/ThinkPython/).
 
 ## Duplicate orders
 
@@ -73,6 +73,17 @@ Look for `OK`. For the conflicting case, make a copy called `other` with a diffe
 Read the orders a line at a time. That cuts the memory used by the input list, but `seen` still grows with every distinct order. Try timing a list lookup and a dictionary lookup on 1,000 rows, then on 100,000. If the same orders arrive every day, consider enforcing unique IDs in the database.
 
 For your next experiment, keep the code in [Git](https://git-scm.com/book/en/v2) and give the project its own [Python environment](https://docs.python.org/3/library/venv.html). Run `git diff` before training. It's an easy way to spot an accidental change to the test split.
+
+</details>
+
+<details>
+<summary><strong>Code review. An order arrives twice. When is it safe to skip it?</strong></summary>
+
+Put one copy of order 7 at the end of a file and another at the start of the next one. A fresh `seen` dictionary for each file will double-count that order.
+
+Import both batches into SQLite with `event_id` as the primary key. Skip exact repeats and flag conflicting amounts. Stop after committing the first batch, then replay both files.
+
+You should have two rows and 1,000 in sales. Change the second copy of order 7 to 600. Report a conflict and keep the original 500. Why would `INSERT OR IGNORE` alone miss the problem?
 
 </details>
 

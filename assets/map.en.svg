@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title desc">
+  <title id="title">ML Engineer / Chapter map</title>
+  <desc id="desc">01 Python and tests. 02 Math for ML. 03 Training data. 04 Model selection. 11 Further reading. 05 Neural networks. 06 Search and LLMs. 10 Bike rentals. 07 Deployment. 08 System design. 09 Job interviews.</desc>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.2" fill="#62f5c3" opacity=".12"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 4 0 8Z" fill="#62f5c3"/>
+    </marker>
+    <marker id="back" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 9 5 0 10Z" fill="#ffcb89"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="1100" rx="20" fill="#071d25"/>
+  <rect width="1200" height="1100" rx="20" fill="url(#dots)"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <g transform="translate(64 34) skewX(-20)" fill="#62f5c3"><rect width="8" height="24"/><rect x="14" width="8" height="24" opacity=".72"/><rect x="28" width="8" height="24" opacity=".44"/></g>
+    <text x="114" y="56" font-size="30" text-anchor="start" fill="#f7faff" font-weight="bold">ML Engineer</text>
+    <path d="M557 46h54" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="626" y="53" font-size="20" text-anchor="start" fill="#bbd4d8">Workflow</text>
+    <path d="M862 46h54" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
+    <text x="931" y="53" font-size="20" text-anchor="start" fill="#bbd4d8">Revisit</text>
+    <path d="M224 226v20q0 18 18 18h716q18 0 18-18v-20" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M600 226v74" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="600" cy="264" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
+    <path d="M388 365h40" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M808 365h-40" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M600 434v70" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M600 469H242q-18 0-18 18v17" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M600 469h358q18 0 18 18v17" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <circle cx="600" cy="469" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
+    <path d="M976 638v19q0 18-18 18H242q-18 0-18-18v-19" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M600 638v37" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="600" cy="675" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
+    <path d="M224 638v70" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M392 777h36" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M768 777h36" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M1144 573h12q19 0 19-19V178q0-17-17-17h-10" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
+    <path d="M56 777h-8q-22 0-22-22V389q0-20 20-20h36" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3" marker-end="url(#back)"/>
+    <text x="169" y="453" font-size="20" text-anchor="middle" fill="#ffcb89" font-weight="bold">Score dropped</text>
+    <path d="M26 446h39" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3"/>
+    <text x="998" y="455" font-size="20" text-anchor="middle" fill="#ffcb89" font-weight="bold">Data leakage</text>
+    <path d="M1100 448h75" fill="none" stroke="#ffcb89" stroke-dasharray="8 8" stroke-linejoin="round" stroke-width="3"/>
+    <g transform="translate(56 96)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">01</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Python and tests</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Dictionaries, duplicate IDs</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Exceptions and unit tests</text>
+    </g>
+    <g transform="translate(432 96)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">02</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Math for ML</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Vectors and gradients</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Hypothesis tests</text>
+    </g>
+    <g transform="translate(808 96)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">03</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Training data</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">SQL, pandas, features</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Point-in-time joins</text>
+    </g>
+    <text x="224" y="337" font-size="20" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">Precision@100</text>
+    <text x="224" y="376" font-size="22" text-anchor="middle" fill="#f7faff">Who gets a call?</text>
+    <text x="224" y="406" font-size="22" text-anchor="middle" fill="#bbd4d8">Fixed call capacity</text>
+    <g transform="translate(432 304)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#153e46" stroke="#62f5c3" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#62f5c3" stroke="#62f5c3" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#071d25" font-weight="bold" font-family="Consolas,Menlo,monospace">04</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Model selection</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Baseline and metric</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Out-of-time validation</text>
+    </g>
+    <g transform="translate(808 304)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">11</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Further reading</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">ISL, chapters 4 and 5</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Classification and validation</text>
+    </g>
+    <g transform="translate(56 508)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">05</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Neural networks</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">PyTorch, single-batch fit</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Model checkpoints</text>
+    </g>
+    <g transform="translate(432 508)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">06</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Search and LLMs</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Embeddings and RAG</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Retrieval vs. answer errors</text>
+    </g>
+    <g transform="translate(808 508)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">10</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Bike rentals</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Next-day demand forecast</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Time-based evaluation</text>
+    </g>
+    <g transform="translate(56 712)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">07</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Deployment</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Data versions, monitoring</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Reruns and rollback</text>
+    </g>
+    <g transform="translate(432 712)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">08</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">System design</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Batch scoring and failures</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Fallbacks for missing scores</text>
+    </g>
+    <g transform="translate(808 712)">
+    <rect x="0" y="0" width="336" height="130" rx="14" fill="#0e2c35" stroke="#31606a" stroke-width="2"/>
+    <rect x="18" y="17" width="43" height="34" rx="8" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <text x="39" y="42" font-size="22" text-anchor="middle" fill="#62f5c3" font-weight="bold" font-family="Consolas,Menlo,monospace">09</text>
+    <text x="74" y="43" font-size="25" text-anchor="start" fill="#f7faff" font-weight="bold">Job interviews</text>
+    <text x="19" y="82" font-size="22" text-anchor="start" fill="#bbd4d8">Project review and résumé</text>
+    <text x="19" y="111" font-size="22" text-anchor="start" fill="#bbd4d8">Design questions</text>
+    </g>
+    <rect x="56" y="889" width="1088" height="169" rx="15" fill="#071d25" stroke="#31606a" stroke-width="2"/>
+    <path d="M85 912v23" stroke="#ffcb89" stroke-width="5"/>
+    <text x="100" y="932" font-size="24" text-anchor="start" fill="#ffcb89" font-weight="bold">Release review / 100 calls per shift</text>
+    <text x="224" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">265</text>
+    <text x="224" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">tied scores</text>
+    <path d="M367 991h90" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="600" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">67 / 100</text>
+    <text x="600" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">ID tie-break</text>
+    <path d="M743 991h90" fill="none" stroke="#62f5c3" stroke-linejoin="round" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="976" y="990" font-size="35" text-anchor="middle" fill="#f7faff" font-weight="bold" font-family="Consolas,Menlo,monospace">72 / 100</text>
+    <text x="976" y="1026" font-size="22" text-anchor="middle" fill="#bbd4d8">recency tie-break</text>
+    <path d="M976 843v46" stroke="#62f5c3" stroke-width="3"/>
+    <circle cx="976" cy="889" r="5.5" fill="#071d25" stroke="#62f5c3" stroke-width="3"/>
+  </g>
+</svg>

@@ -65,6 +65,15 @@ To compare an offer, check listings for your role, city and work arrangement on 
 
 </details>
 
+<details>
+<summary><strong>Code review. How many customers did you retain?</strong></summary>
+
+Use the [experiment](review.md) to explain what 72 out of 100 measures, who wasn't contacted and what you still don't know.
+
+If your résumé says “retained 72 customers”, rewrite it. We know who stopped buying in the simulation. We haven't measured the effect of a call. Design a follow-up that would let you make a retention claim.
+
+</details>
+
 ---
 
 > [!TIP]

@@ -13,8 +13,9 @@ class Purchase:
     received: int
 
 
-def make_orders():
-    rng = Random(SEED)
+def make_orders(rng=None):
+    if rng is None:
+        rng = Random(SEED)
     orders = []
     for customer in range(2000):
         frequency = rng.choice([0.01, 0.03, 0.09, 0.18])
