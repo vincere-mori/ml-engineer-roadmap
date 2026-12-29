@@ -42,6 +42,7 @@ The loss went from about 2.299 at step 0 to 0.0017 at step 80 in our run. The ne
 
 <details>
 <summary><strong>My loss stays flat. Where do I look?</strong></summary>
+<p></p>
 
 Print `logits.shape`. Expect 32 rows and ten columns. Check that the labels still line up with the images. Pass the raw scores to `CrossEntropyLoss`. It already handles the transformation you need.
 
@@ -63,6 +64,7 @@ Try [fast.ai](https://course.fast.ai/Lessons/lesson1.html) for a first image pro
 
 <details>
 <summary><strong>Code review. Training changes after a restart</strong></summary>
+<p></p>
 
 Start two runs from identical weights on the same 32 images. Run 20 steps straight through. In the second run save after step 10, rebuild the network and optimizer, restore the checkpoint and finish.
 

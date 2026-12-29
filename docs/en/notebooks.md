@@ -6,6 +6,7 @@
 
 <details>
 <summary><strong>How much math do I need first?</strong></summary>
+<p></p>
 
 > For [the digit classifier](02_math.md#which-digit-is-closer), start with an average and the distance between two points. Can you tell which of two reference images is closer to a new picture?
 >
@@ -15,6 +16,7 @@
 
 <details>
 <summary><strong>I know Python and SQL. Where do I start?</strong></summary>
+<p></p>
 
 > Try the [late purchase exercise](03_data.md#which-orders-count). If you can explain why the store couldn't use Sunday's purchase on Monday, go straight to [model comparison](04_classical_ml.md).
 
@@ -22,6 +24,7 @@
 
 <details>
 <summary><strong>Which chapters cover tabular data?</strong></summary>
+<p></p>
 
 > Start with [features](03_data.md) and [model selection](04_classical_ml.md). Build the [bike rental forecast](10_projects.md), then try [reproducing a run](07_mlops.md). You can leave neural networks and language models for later.
 
@@ -31,6 +34,7 @@
 
 <details>
 <summary><strong>Why is my SVM score different?</strong></summary>
+<p></p>
 
 > Check the [split](../../lab/digits.en.ipynb) first. You should have 1,437 training images and 360 test images. Use both `random_state=127` and `stratify=y`.
 >
@@ -40,6 +44,7 @@
 
 <details>
 <summary><strong>Is a losing model worth showing?</strong></summary>
+<p></p>
 
 > Yes, if you can explain the decision. In the [churn example](04_classical_ml.md#who-gets-a-call), the simple rule found 70 inactive customers out of 100 on the test date. The model found 67.
 >
@@ -51,6 +56,7 @@
 
 <details>
 <summary><strong>How do I switch models in Colab?</strong></summary>
+<p></p>
 
 > [View the plots on GitHub](../../lab/digits.en.ipynb) or [open Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb). Choose **Runtime** and **Run all**.
 >
@@ -60,6 +66,7 @@
 
 <details>
 <summary><strong>How do I run marimo locally?</strong></summary>
+<p></p>
 
 > You'll need Git and Python 3.11 or later. If you already cloned the repository, run just the last two commands from its root.
 >
@@ -76,6 +83,7 @@
 
 <details>
 <summary><strong>Why can't Python find lab/churn.py?</strong></summary>
+<p></p>
 
 > The instructions assume you're in the folder containing both `README.md` and `lab`. Use `dir` on Windows or `ls` on macOS or Linux to check. If you're already inside `lab`, run `python churn.py`.
 

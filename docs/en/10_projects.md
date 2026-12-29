@@ -43,6 +43,7 @@ The mean absolute error (MAE) for November and December is 1,486.7 rides per day
 
 <details>
 <summary><strong>Check the two forecasts</strong></summary>
+<p></p>
 
 Over the same 61 days, yesterday's count gives an MAE of 783.5 rides. The gap is big enough to investigate. Switch back to the weekly rule and look at the three largest errors.
 
@@ -71,6 +72,7 @@ Use [successive time windows](https://scikit-learn.org/stable/auto_examples/appl
 
 <details>
 <summary><strong>Four other projects to try</strong></summary>
+<p></p>
 
 | Project | First comparison | Cases to inspect |
 | --- | --- | --- |
@@ -83,6 +85,7 @@ Use [successive time windows](https://scikit-learn.org/stable/auto_examples/appl
 
 <details>
 <summary><strong>Code review. Is the forecast ready for the rental team?</strong></summary>
+<p></p>
 
 Choose three non-overlapping 28-day windows. Each evening, predict the next day using only what you knew that evening. Freeze the model selection rule before the last window.
 

@@ -22,6 +22,7 @@ Would you send the list? Write down the first two numbers you'd check and how yo
 
 <details>
 <summary><strong>One way to handle the incident</strong></summary>
+<p></p>
 
 Pause delivery and tell the shift lead. Save the prediction date, model version and input counts. Compare the newest order timestamp and the row count per day in the source and the feature table.
 
@@ -39,6 +40,7 @@ For an interview, start with the action and constraints, define the target and a
 
 <details>
 <summary><strong>What changes if the team needs a live score?</strong></summary>
+<p></p>
 
 The call list can wait for a batch. A live request needs a latency budget, an available set of features and a fallback for timeouts. Identify which values can be computed in advance. Then think through what the customer sees when a real-time feature is missing.
 
@@ -48,6 +50,7 @@ Try one of the [eight design cases](../../interview/interview.md#ml-system-desig
 
 <details>
 <summary><strong>Code review. Will the list be ready for the morning shift?</strong></summary>
+<p></p>
 
 The team needs a list at 09:00. At 08:48 a six-million-row file arrives. Reading and scoring together process 10,000 rows per second. Delivery takes another minute.
 

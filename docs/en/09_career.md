@@ -21,6 +21,7 @@ Pick an experiment you ran yourself. In the first sentence, name the decision. I
 
 <details>
 <summary><strong>Example for the churn lab</strong></summary>
+<p></p>
 
 I compared two ways to prioritize 100 customers for a call using simulated order histories. On the test date, a rule based on time since purchase identified 70 customers who made no further purchases in 30 days, compared with 67 for the model.
 
@@ -42,6 +43,7 @@ Pick a topic in the [question bank](../../interview/questions.md). Answer aloud 
 
 <details>
 <summary><strong>Historical salary ranges in Russia</strong></summary>
+<p></p>
 
 These ranges are historical figures for 2025-2026, in thousands of RUB.
 
@@ -67,6 +69,7 @@ To compare an offer, check listings for your role, city and work arrangement on 
 
 <details>
 <summary><strong>Code review. How many customers did you retain?</strong></summary>
+<p></p>
 
 Use the [experiment](review.md) to explain what 72 out of 100 measures, who wasn't contacted and what you still don't know.
 

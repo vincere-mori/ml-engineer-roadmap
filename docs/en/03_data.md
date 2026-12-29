@@ -25,6 +25,7 @@ All four rows belong to one customer. Count the purchases the store can use. How
 
 <details>
 <summary><strong>Check your answer</strong></summary>
+<p></p>
 
 Keep days 90 and 178. Day 89 is too old and the record for day 179 arrived too late. The two features for this customer are a purchase count of 2 and a recency of 2 days.
 
@@ -61,6 +62,7 @@ They don't appear in the query result. If they need a score too, start from the 
 
 <details>
 <summary><strong>Repeat the exercise with pandas or a bigger dataset</strong></summary>
+<p></p>
 
 Use [merge and groupby](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) and compare the result with SQL. Try `validate="many_to_one"` when joining orders to a customer lookup. Add a duplicate customer to the lookup and see what fails.
 
@@ -83,6 +85,7 @@ Keep the output for the next chapter. We'll use the two lines under `day=130` to
 
 <details>
 <summary><strong>Code review. Can you reproduce Monday's report on Friday?</strong></summary>
+<p></p>
 
 Save a snapshot for the start of day 130. Add an order placed on day 129 but received on day 131. Rebuild snapshots for days 130 and 132.
 

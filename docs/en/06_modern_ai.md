@@ -16,6 +16,7 @@ Which step worked? Would finding more synonyms for the word *code* fix the probl
 
 <details>
 <summary><strong>Compare your diagnosis with the saved run</strong></summary>
+<p></p>
 
 Search found the article on the right topic. The article gives a time limit and says nothing about a usage limit. A better response would acknowledge that gap and refer the question to support.
 
@@ -43,6 +44,7 @@ The [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/bl
 
 <details>
 <summary><strong>Code review. Which part of RAG should you fix?</strong></summary>
+<p></p>
 
 Label ten questions with the passage and fact you expect. Include two questions that the handbook can't answer.
 

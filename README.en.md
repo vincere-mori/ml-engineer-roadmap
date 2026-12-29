@@ -17,7 +17,7 @@ If you know basic Python, try building a model for a store. The team can call a 
 >
 > Run the example in a browser. What happens if two copies of the same order disagree on the amount?
 
-Preparing for a mid-level interview? Start with the [call list review](docs/en/review.md). Each hands-on chapter ends with a **Code review** exercise to try in your own project.
+Already trained a few models? In the [call list review](docs/en/review.md), changing one sort key puts 54 different people on the list. For mid-level interview practice, try the **Code review** exercise at the end of each hands-on chapter.
 
 ## Map
 
@@ -47,6 +47,7 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 <details>
 <summary><strong>Which course should I start with?</strong></summary>
+<p></p>
 
 | If you want to | Start here |
 | --- | --- |
@@ -59,6 +60,7 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 <details>
 <summary><strong>What could I build on my own?</strong></summary>
+<p></p>
 
 | Area | Project idea |
 | --- | --- |
@@ -75,6 +77,7 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 <details>
 <summary><strong>How can I fit this around work?</strong></summary>
+<p></p>
 
 | Months | Aim for |
 | --- | --- |
@@ -91,6 +94,7 @@ Already comfortable with tables? Try [rebuilding what the store knew on Monday](
 
 <details>
 <summary><strong>What might an interviewer ask about my project?</strong></summary>
+<p></p>
 
 - [ ] What did you know at prediction time? Show a row that would leak the answer.
 - [ ] Why did you split the data that way?

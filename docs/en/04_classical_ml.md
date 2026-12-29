@@ -18,6 +18,7 @@ On day 130, **64** of the 100 customers picked by the rule went inactive. The mo
 
 <details>
 <summary><strong>See how your choice held up</strong></summary>
+<p></p>
 
 I'd keep the rule. It found two more inactive customers on day 130. On day 180 it found 70, compared with 67 for the model.
 
@@ -40,6 +41,7 @@ A good ranking tells you who is likely to leave. To learn whether a call changes
 
 <details>
 <summary><strong>Which models should I learn first?</strong></summary>
+<p></p>
 
 For prices, start with a median and then try linear regression. For spam, try logistic regression. [mlcourse.ai](https://mlcourse.ai/book/topic04/topic4_linear_models_part1_mse_likelihood_bias_variance.html) walks through both the math and the code.
 
@@ -51,6 +53,7 @@ If a score looks too good, check [common sources of leakage](https://scikit-lear
 
 <details>
 <summary><strong>Code review. What breaks a tie at the cutoff?</strong></summary>
+<p></p>
 
 In the [ranking code](../../lab/review.py), sort equal scores by time since the last purchase. Keep customer ID as the final key. Before you run it, write down who you expect to enter the new list.
 

@@ -26,6 +26,7 @@ Read the sort keys in [ranking](../../lab/review.py). The last two methods assig
 
 <details>
 <summary><strong>Where did the five extra hits come from?</strong></summary>
+<p></p>
 
 On day 180, 265 customers tie for the highest score. Sorting that group by ID rewards smaller account numbers.
 
@@ -41,6 +42,7 @@ Monday's team can make 50 calls. Pick a rule using day 130 alone. Now check day 
 
 <details>
 <summary><strong>Check your reasoning</strong></summary>
+<p></p>
 
 On day 130, recency beats the new tie-break 36 to 35. On day 180 it loses 36 to 37. Record the rule you chose before seeing day 180. Switching to the winner on each date gives you a result you could never have achieved live.
 

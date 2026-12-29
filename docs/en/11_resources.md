@@ -53,6 +53,7 @@ Pick a book for the problem in front of you. If duplicate purchases keep turning
 
 <details>
 <summary><strong>More books and examples from working systems</strong></summary>
+<p></p>
 
 Read [Deep Learning](https://www.deeplearningbook.org/) and [Probabilistic Machine Learning](https://probml.github.io/pml-book/) online. [Build a Large Language Model (From Scratch)](https://github.com/rasbt/LLMs-from-scratch) provides free companion code.
 
@@ -67,6 +68,7 @@ Look for *Hands-On Machine Learning* by Aurélien Géron, *Designing Machine Lea
 
 <details>
 <summary><strong>Russian-language courses and communities</strong></summary>
+<p></p>
 
 [HSE's ML course](https://github.com/esokolov/ml-course-hse) includes lecture notes, seminars and assignments. [Deep Learning School](https://dls.samcs.ru/) covers neural networks. For practice in Python and algorithms, see [Stepik](https://stepik.org/) and the [Yandex algorithms handbook](https://education.yandex.ru/handbook/algorithms).
 

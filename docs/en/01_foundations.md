@@ -42,13 +42,16 @@ You should get 1,000. There are three rows worth 500 each, but only two distinct
 
 <details>
 <summary><strong>Check the two results</strong></summary>
+<p></p>
 
-With three identical rows, sales come to 500. Once the amounts disagree, the function raises `ValueError`. Picking the last row would silently assume that files always arrive in order. Ask how the source records corrections before making that choice.
+1. You get **500**. All three rows describe order 7.
+2. The code raises `ValueError`. Order 7 now has two amounts, 500 and 600. The file doesn't tell us which one to trust.
 
 </details>
 
 <details>
 <summary><strong>Turn the duplicate check into a test</strong></summary>
+<p></p>
 
 Add this cell below the function. The test passes even if you left the conflicting row in the previous cell because it supplies its own orders.
 
@@ -69,6 +72,7 @@ Look for `OK`. For the conflicting case, make a copy called `other` with a diffe
 
 <details>
 <summary><strong>What changes when the file gets too big?</strong></summary>
+<p></p>
 
 Read the orders a line at a time. That cuts the memory used by the input list, but `seen` still grows with every distinct order. Try timing a list lookup and a dictionary lookup on 1,000 rows, then on 100,000. If the same orders arrive every day, consider enforcing unique IDs in the database.
 
@@ -78,6 +82,7 @@ For your next experiment, keep the code in [Git](https://git-scm.com/book/en/v2)
 
 <details>
 <summary><strong>Code review. An order arrives twice. When is it safe to skip it?</strong></summary>
+<p></p>
 
 Put one copy of order 7 at the end of a file and another at the start of the next one. A fresh `seen` dictionary for each file will double-count that order.
 

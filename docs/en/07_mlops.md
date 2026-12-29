@@ -36,6 +36,7 @@ Check day 180 in both runs. You should have 1,769 customers, 70% for `recency` a
 
 <details>
 <summary><strong>Same percentages, same customers?</strong></summary>
+<p></p>
 
 Two different lists can score 70%. In [precision_at_k](../../lab/churn.py), print `top` after sorting and compare the IDs across runs. When scores tie, the smaller ID comes first. Record that rule alongside the model.
 
@@ -62,6 +63,7 @@ Restore the previous model with its transformations, then repeat one prediction.
 
 <details>
 <summary><strong>Code review. What if the job crashes after delivery?</strong></summary>
+<p></p>
 
 Write the list to a temporary file. Check the date, unique customer count and order before replacing the published file atomically on the same filesystem.
 

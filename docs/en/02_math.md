@@ -16,6 +16,7 @@ The classifier measures the distance from a new image to each of the ten average
 
 <details>
 <summary><strong>Work through the distances</strong></summary>
+<p></p>
 
 The squared distances are `(2 - 1)**2 + (4 - 2)**2 = 5` and `(2 - 5)**2 + (4 - 6)**2 = 13`. The first reference is closer. With a full image, you'd add 64 terms. Taking the square root won't change the winner.
 
@@ -47,6 +48,7 @@ The interval runs from about -1 to +7 percentage points. Zero is still plausible
 
 <details>
 <summary><strong>Math to revisit as you go</strong></summary>
+<p></p>
 
 Use [3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) for a visual explanation of matrices and [Khan Academy](https://www.khanacademy.org/math/linear-algebra) for practice. Look up partial derivatives and the chain rule when you reach [neural networks](05_deep_learning.md). For probability, try the examples in the [free books](11_resources.md#free-books).
 
@@ -54,6 +56,7 @@ Use [3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVF
 
 <details>
 <summary><strong>Code review. Can you treat the two percentages as independent?</strong></summary>
+<p></p>
 
 In the [call list review](review.md), 46 people appear on both model lists. Their outcomes cancel. Only the customers who moved can change the difference.
 
