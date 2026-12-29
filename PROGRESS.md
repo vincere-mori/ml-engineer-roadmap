@@ -1,8 +1,29 @@
 # Журнал экспериментов
 
-**Русский** / [English](PROGRESS.en.md) / [К главам](README.md#разделы)
+**Русский** / [English](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md) / [К главам](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.md#разделы)
 
-Заведи копию в своём проекте. Одна запись отвечает на вопрос, почему ты оставил изменение или отказался от него.
+Скопируй этот файл в свой проект. Отмечай, что уже получается без подсказки. Для каждого эксперимента оставь короткую запись о том, какое решение принял и почему.
+
+<details>
+<summary><strong>Что уже получается</strong></summary>
+<p></p>
+
+- [ ] [01. Python и тесты](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md). Отличить повтор заказа от исправления суммы.
+- [ ] [02. Математика](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md). Найти ближайший образец цифры и объяснить выбор.
+- [ ] [03. Данные для ML](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md). Сверить SQL и pandas на заказе, который пришёл с опозданием.
+- [ ] [04. Выбор модели](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md). Выбрать список для обзвона и назвать метрику.
+
+После главы 4 выбери одну ветку. Для своего проекта можно сразу перейти к велопрокату в главе 10. После любой ветки вернись к главе 7.
+
+- [ ] [05. Нейросети](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/05_deep_learning.md). Проверить, может ли сеть запомнить один батч.
+- [ ] [06. NLP и RAG](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/06_modern_ai.md). Отделить ошибку поиска от ошибки в ответе.
+- [ ] [10. Велопрокат](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md). Сравнить два прогноза поездок и объяснить худший день.
+
+- [ ] [07. MLOps](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md). Повторить расчёт и сравнить состав двух списков.
+- [ ] [08. ML System Design](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/08_system_design.md). Решить, можно ли передавать список операторам.
+- [ ] [09. Интервью](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md). Описать свой вклад и результат в двух строках.
+
+</details>
 
 ## Пример записи
 
@@ -17,7 +38,7 @@
 
 **Решение.** Пока оставляю правило по давности. В модели одна группа объединяет клиентов с 15 и 80 днями без покупки. Проверю, сколько человек получили одинаковый балл на границе списка.
 
-[Данные и условия](lab/README.md#2-прогноз-оттока) / [Код](lab/churn.py)
+[Данные и условия](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.md#2-прогноз-оттока) / [Код](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py)
 
 ## Мой эксперимент
 
@@ -38,11 +59,11 @@
 - [ ] Проверил, как ведёт себя система при пропуске входных данных.
 - [ ] Знаю, как вернуть предыдущую версию и проверить результат.
 
-[Разбор проекта](docs/ru/10_projects.md) / [Подготовка к собеседованию](docs/ru/09_career.md)
+[Разбор проекта](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md) / [Подготовка к собеседованию](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md)
 
 ## Перед выпуском
 
-[Проверить, как изменились списки клиентов](docs/ru/review.md)
+[Проверить, как изменились списки клиентов](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/review.md)
 
 | Вопрос | Твоё решение |
 | --- | --- |

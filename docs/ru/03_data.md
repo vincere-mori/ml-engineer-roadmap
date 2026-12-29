@@ -4,7 +4,7 @@
 
 > **Задание** / [Отобрать покупки на дату прогноза](#как-собрать-признаки-на-конкретную-дату)
 
-Собери по каждому клиенту дату последней покупки и число заказов за месяц. Сделай это дважды, в SQL и в pandas. Если числа разойдутся, возьми одного клиента и посчитай его заказы вручную.
+Утром магазин готовит список для обзвона. По каждому клиенту нужны два числа за последние 90 дней. Сколько раз он покупал и сколько дней прошло с последнего заказа? Сначала посчитай вручную, потом проверь себя в SQL и pandas.
 
 Для практики есть [SQLBolt](https://sqlbolt.com/). После `SELECT` и `GROUP BY` попробуй соединить две таблицы. В pandas те же операции можно проделать через [`merge` и `groupby`](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html). Чуть позже понадобятся оконные функции `LAG` и `ROW_NUMBER`.
 
@@ -98,11 +98,72 @@ SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
 FROM orders
 WHERE day >= 90 AND day < 180 AND received < 180
 GROUP BY customer
+ORDER BY customer
 '''
 print(db.execute(query).fetchall())
 ```
 
 Убери `AND received < 180` и повтори запрос. Теперь у клиента 12 получится `(12, 1, 3)`. Если успел добавить строку для клиента 13, в результате появится и он. В обоих случаях расчёт «знает» о заказах, которые ещё не пришли.
+
+</details>
+
+<details>
+<summary><strong>Проверить SQL через pandas</strong></summary>
+<p></p>
+
+Если убирал условие `received < 180`, верни его в `query`. Продолжай в той же сессии с открытой базой `db`. Локально установи pandas командой `python -m pip install pandas`.
+
+Допиши `snapshot` без SQL. Верни список троек `(customer, recency, purchases)` по возрастанию номера клиента. Код должен работать и завтра, когда `today` изменится.
+
+```python
+import pandas as pd
+
+orders_df = pd.read_sql_query("SELECT * FROM orders", db)
+
+def snapshot(frame, today):
+    return None
+```
+
+У клиента 12 оба числа равны двум. Если перепутать столбцы, этого даже не заметишь. Проверь функцию ещё на двух клиентах. Должно получиться три `True`.
+
+```python
+sample = pd.DataFrame(
+    [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
+    columns=orders_df.columns,
+)
+print(snapshot(sample, 180) == [(14, 15, 2)])
+print(snapshot(sample, 181) == [(14, 11, 3)])
+print(snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
+```
+
+<details>
+<summary><strong>Подсказка</strong></summary>
+<p></p>
+
+Сначала реши, какие строки можно видеть этим утром. Только потом группируй их. Какая покупка впервые появится утром 181-го дня?
+
+</details>
+
+<details>
+<summary><strong>Сверить код и даты</strong></summary>
+<p></p>
+
+```python
+def snapshot(frame, today):
+    visible = frame[
+        (frame["day"] >= today - 90)
+        & (frame["day"] < today)
+        & (frame["received"] < today)
+    ]
+    rows = []
+    for customer, group in visible.groupby("customer", sort=True):
+        rows.append((customer, today - group["day"].max(), len(group)))
+    return rows
+```
+
+На день 180 последняя известная покупка клиента 14 была в день 165. На следующее утро станет видна покупка за день 170. Поэтому давность уменьшилась, хотя с вечера новых заказов не было.
+
+</details>
 
 </details>
 

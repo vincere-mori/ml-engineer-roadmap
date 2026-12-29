@@ -38,6 +38,87 @@ Read [bucket](../../lab/churn.py). Customers with the same number of purchases c
 
 Run `python lab/churn.py` to reproduce the scores. [Setup and tests](03_data.md#run-the-store-example) are in chapter 3. The model fits on day 90, we choose a method on day 130 and use day 180 for the final comparison. If you start tuning against day 180, you'll need another date to evaluate the change.
 
+<details>
+<summary><strong>Train logistic regression</strong></summary>
+<p></p>
+
+In the [store example](03_data.md#run-the-store-example), a 15-day gap and an 80-day gap can fall into the same group. What if the model got the exact number of days instead?
+
+Create `experiment.py` next to the `lab` directory in `ml-engineer-roadmap`. Run `python -m pip install scikit-learn`.
+
+Each ID in `train` maps to a pair of values, days since the last purchase and purchase count. The set `left` contains the IDs of customers who made no purchase in the next 30 days. Complete `fit_model` so it returns a fitted pipeline that scales the features and trains logistic regression.
+
+```python
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+from lab.churn import churned, features, make_orders, precision_at_k
+
+orders = make_orders()
+train = features(orders, 90)
+left = churned(orders, 90, train)
+
+def fit_model(train, left):
+    return None
+```
+
+Append this check and run `python experiment.py`. You’ll see the day followed by precision@100 for the rule and then for logistic regression. Why use `predict_proba` to rank customers?
+
+```python
+model = fit_model(train, left)
+
+def compare(day):
+    rows = features(orders, day)
+    left = churned(orders, day, rows)
+    recency = {user: row[0] for user, row in rows.items()}
+    probabilities = model.predict_proba(list(rows.values()))[:, 1]
+    scores = dict(zip(rows, probabilities))
+    print(day, precision_at_k(recency, left), precision_at_k(scores, left))
+
+if model is None:
+    print("Finish fit_model and return the fitted model")
+else:
+    compare(130)
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Pair each row with a label for the same customer. Iterate over IDs in the same order as the dictionary values. Fit the scaler on day 90 only.
+
+</details>
+
+<details>
+<summary><strong>Check the code and scores</strong></summary>
+<p></p>
+
+```python
+def fit_model(train, left):
+    x = list(train.values())
+    y = [user in left for user in train]
+    model = make_pipeline(StandardScaler(), LogisticRegression())
+    return model.fit(x, y)
+```
+
+Replace the stub with this function. Add `compare(180)` below `compare(130)` at the same indentation and rerun without tuning.
+
+| Day | Recency | Logistic regression |
+| --- | ---: | ---: |
+| 130, validation | 64/100 | 71/100 |
+| 180, replay | 70/100 | 72/100 |
+
+`predict` gives just two classes. `predict_proba` gives risk scores you can rank. The [scoring code](../../lab/churn.py) breaks ties by customer ID, smaller first.
+
+The lead shrank from seven hits to two. We had already seen day 180 when we chose to try a different model. I’d test on fresh dates before changing the call list.
+
+</details>
+
+</details>
+
+For a follow-up, try gradient boosting with the same features. Use only training labels that were available on the prediction date. Compare models on the same dates.
+
 ## Choosing a metric
 
 | Decision | A useful check |
@@ -75,7 +156,7 @@ Count how many names change as well as how many hits you get. What happens if a 
 
 ---
 
-**Pick a project**
+Pick one branch. To keep working on the store, go straight to [shipping the model](07_mlops.md).
 
 [Neural nets](05_deep_learning.md) / [NLP and RAG](06_modern_ai.md) / [Bike rentals](10_projects.md)
 

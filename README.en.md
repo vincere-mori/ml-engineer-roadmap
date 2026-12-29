@@ -8,7 +8,7 @@
 
 A store can make 100 calls per shift. Can a model beat a list sorted by time since the last order? You can start in a browser with basic Python.
 
-**[Chapter 1. Count each order once](docs/en/01_foundations.md)**
+**[Chapter 1. Count each order once](docs/en/01_foundations.md)** / [Track progress](PROGRESS.en.md)
 
 ## Map
 
@@ -50,7 +50,7 @@ Know SQL and pandas? Start with [the late order](docs/en/03_data.md#which-orders
 
 ## Two experiments
 
-[Compare digits](docs/en/02_math.md#which-digit-is-closer) / [Notebook](lab/digits.en.ipynb) / [Churn prediction](lab/README.en.md#2-churn-prediction) / [Experiment log](PROGRESS.en.md)
+[Compare digits](docs/en/02_math.md#which-digit-is-closer) / [Try it in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) / [Churn prediction](lab/README.en.md#2-churn-prediction) / [Experiment log](PROGRESS.en.md#my-experiment)
 
 <details>
 <summary><strong>Which course should I start with?</strong></summary>

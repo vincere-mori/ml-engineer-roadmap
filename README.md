@@ -8,7 +8,7 @@
 
 За смену магазин успеет обзвонить сто покупателей. Кого выбрать по истории заказов? Для первого опыта хватит браузера и базового Python.
 
-**[Глава 1. Выручка без дублей](docs/ru/01_foundations.md)**
+**[Глава 1. Выручка без дублей](docs/ru/01_foundations.md)** / [Мой прогресс](PROGRESS.md)
 
 ## Карта
 
@@ -50,7 +50,7 @@
 
 ## Практика
 
-[Как сравнить цифры](docs/ru/02_math.md#на-что-похож-рисунок) / [Блокнот](lab/digits.ipynb) / [Прогноз оттока](lab/README.md#2-прогноз-оттока) / [Журнал экспериментов](PROGRESS.md)
+[Разобрать пример](docs/ru/02_math.md#на-что-похож-рисунок) / [Решать в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [Прогноз оттока](lab/README.md#2-прогноз-оттока) / [Журнал экспериментов](PROGRESS.md#мой-эксперимент)
 
 <details>
 <summary><strong>С какого курса начать?</strong></summary>

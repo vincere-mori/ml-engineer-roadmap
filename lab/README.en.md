@@ -73,7 +73,7 @@ Recency won on both dates in this run. Bucketing loses the distinction between 1
 
 1. Remove the `received` filter locally. Run the [tests](test_churn.py), diagnose the failure and restore the filter.
 2. Compare recency boundaries on validation. Generate another future period for a fresh final check, including a complete label window.
-3. Add 7-day and 30-day order counts. Compare with logistic regression on the same dates.
+3. Add 7-day and 30-day order counts. Compare with [logistic regression from chapter 4](../docs/en/04_classical_ml.md#who-gets-a-call) on the same dates.
 4. Explain why high risk does not imply a call will help. Design a [control group](../docs/en/02_math.md#did-the-discount-work).
 
 [Features](../docs/en/03_data.md) / [Choosing a metric](../docs/en/04_classical_ml.md) / [Release](../docs/en/07_mlops.md)

@@ -83,6 +83,7 @@ SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
 FROM orders
 WHERE day >= 90 AND day < 180 AND received < 180
 GROUP BY customer
+ORDER BY customer
 '''
 print(db.execute(query).fetchall())
 ```
@@ -91,15 +92,75 @@ Remove `AND received < 180` and run the query again. Customer 12 now has `(12, 1
 
 </details>
 
+<details>
+<summary><strong>Check the SQL result with pandas</strong></summary>
+<p></p>
+
+Restore `received < 180` in `query` if you removed it. Keep the same session with `db` open. If you’re running locally, install pandas with `python -m pip install pandas`.
+
+Fill in `snapshot` without using SQL. Return a list of `(customer, recency, purchases)` tuples sorted by customer ID. It should still work tomorrow when `today` changes.
+
+```python
+import pandas as pd
+
+orders_df = pd.read_sql_query("SELECT * FROM orders", db)
+
+def snapshot(frame, today):
+    return None
+```
+
+Both numbers for customer 12 are two. Swapping the columns would go unnoticed. Try two more customers. You should get three `True` values.
+
+```python
+sample = pd.DataFrame(
+    [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
+    columns=orders_df.columns,
+)
+print(snapshot(sample, 180) == [(14, 15, 2)])
+print(snapshot(sample, 181) == [(14, 11, 3)])
+print(snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))
+```
+
+<details>
+<summary><strong>Hint</strong></summary>
+<p></p>
+
+Filter for what was visible that morning before grouping. Which purchase first appears on the morning of day 181?
+
+</details>
+
+<details>
+<summary><strong>Check the code and dates</strong></summary>
+<p></p>
+
+```python
+def snapshot(frame, today):
+    visible = frame[
+        (frame["day"] >= today - 90)
+        & (frame["day"] < today)
+        & (frame["received"] < today)
+    ]
+    rows = []
+    for customer, group in visible.groupby("customer", sort=True):
+        rows.append((customer, today - group["day"].max(), len(group)))
+    return rows
+```
+
+On day 180, the last known purchase for customer 14 was on day 165. The next morning the purchase from day 170 becomes visible. Recency falls even though nobody placed a new order overnight.
+
+</details>
+
+</details>
+
 ## What about customers who bought nothing?
 
 They don't appear in the query result. If they need a score too, start from the customer table and use a `LEFT JOIN`. Before filling missing counts with zero, check whether yesterday's file actually arrived.
 
 <details>
-<summary><strong>Repeat the exercise with pandas or a bigger dataset</strong></summary>
+<summary><strong>Working with larger tables</strong></summary>
 <p></p>
 
-Use [merge and groupby](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) and compare the result with SQL. Try `validate="many_to_one"` when joining orders to a customer lookup. Add a duplicate customer to the lookup and see what fails.
+When you [join orders to a customer lookup](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html), try `validate="many_to_one"`. Add a duplicate customer to the lookup and see what fails.
 
 Once you need each customer's previous purchase, try [window functions](https://www.postgresql.org/docs/current/tutorial-window.html). To reconstruct features at many prediction times, see [point-in-time joins](https://docs.feast.dev/getting-started/concepts/point-in-time-joins). [SQL-EX](https://sql-ex.ru/) has more practice queries.
 
