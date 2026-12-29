@@ -88,4 +88,6 @@ Keep an [experiment log](PROGRESS.en.md). If you already have a project, use the
 
 [Report a broken link](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose) or read the [contribution guide](CONTRIBUTING.en.md).
 
+[![GitHub stars](https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social)](https://github.com/vincere-mori/ml-engineer-roadmap/stargazers) If this roadmap helped you, give it a star on GitHub.
+
 [CC BY-SA 4.0](LICENSE)

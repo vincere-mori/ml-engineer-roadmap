@@ -109,4 +109,6 @@
 
 Если нашёл ошибку или хочешь поделиться хорошим учебником, [открой issue](https://github.com/vincere-mori/ml-engineer-roadmap/issues/new/choose). Для правок есть [инструкция](CONTRIBUTING.md).
 
+[![Звёзды на GitHub](https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social)](https://github.com/vincere-mori/ml-engineer-roadmap/stargazers) Если роудмап пригодился, поставь звезду на GitHub.
+
 [Лицензия CC BY-SA 4.0](LICENSE)
