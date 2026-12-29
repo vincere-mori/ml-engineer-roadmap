@@ -11,6 +11,9 @@ app = marimo.App(width="medium")
 
 @app.cell(hide_code=True)
 def _():
+    from collections import Counter, namedtuple
+    from random import Random
+
     import marimo as mo
     import matplotlib.pyplot as plt
     import numpy as np
@@ -20,7 +23,7 @@ def _():
     from sklearn.neighbors import NearestCentroid
     from sklearn.model_selection import train_test_split
     from sklearn.svm import SVC
-    return (SVC, accuracy_score, confusion_matrix, f1_score, load_digits, mo, np, NearestCentroid, pd, plt, train_test_split)
+    return (Counter, Random, namedtuple, SVC, accuracy_score, confusion_matrix, f1_score, load_digits, mo, np, NearestCentroid, pd, plt, train_test_split)
 
 
 @app.cell(hide_code=True)
@@ -30,7 +33,9 @@ def _(mo):
 
     Can you match scikit-learn with NumPy? Build a template for one digit, classify 360 images, then find a mistake the SVM made that the simpler model avoided.
 
-    In `marimo edit`, replace `return None` in each of the three exercises. Run the function cell to update the check below it. You can open a hint without revealing the solution.
+    In exercises 4-6, build a call list for a store and test whether it pays to retrain before each shift.
+
+    In molab or `marimo edit`, replace `return None` with your code and press `Ctrl+Enter`. The check below the function updates automatically. Hints and solutions open separately.
     """)
     return
 
@@ -380,6 +385,342 @@ def _(mo):
     To try a different value of `C`, set aside some training examples for validation. If the test errors influence your choices, save a fresh set of images for the final comparison.
 
     **[Return to the exercise in chapter 2](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/02_math.md)**
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## The store’s call list
+
+    Solve 4 and 5 in either order. Exercise 6 uses both functions.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _():
+    def run_check(test):
+        try:
+            message = test()
+        except (TypeError, ValueError, IndexError, KeyError, AttributeError, NameError, ZeroDivisionError, NotImplementedError) as error:
+            return f"Check your inputs and return type. {type(error).__name__}: {error}"
+        return message if message is not None else "Replace `return None` and run the function cell."
+    return (run_check,)
+
+
+@app.cell(hide_code=True)
+def _(Counter, Random, namedtuple):
+    Purchase = namedtuple("Purchase", "event_id customer day received")
+
+
+    def make_orders(rng=None):
+        if rng is None:
+            rng = Random(127)
+        orders = []
+        for customer in range(2000):
+            frequency = rng.choice([0.01, 0.03, 0.09, 0.18])
+            for day in range(210):
+                if rng.random() < frequency:
+                    lag = rng.choice([0, 0, 0, 1, 2])
+                    orders.append(Purchase(len(orders), customer, day, day + lag))
+        return orders
+
+
+    def churned(orders, today, customers):
+        buyers = {o.customer for o in orders if today <= o.day < today + 30}
+        return set(customers) - buyers
+
+
+    def bucket(row):
+        recency, count = row
+        return recency > 14, min(count, 6)
+
+
+    def fit(rows, churn):
+        totals = Counter(bucket(row) for row in rows.values())
+        losses = Counter(bucket(rows[user]) for user in churn)
+        return {group: (losses[group] + 1) / (total + 2) for group, total in totals.items()}
+    return (Purchase, bucket, churned, fit, make_orders)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### Exercise 4. The same order arrived twice
+
+    The register resent an order with a different customer ID today. Should that change yesterday’s report?
+
+    Each row in `orders` is a `Purchase(event_id, customer, day, received)`. The last two fields give the purchase day and the day its record arrived. Return `{customer: (days_since_last_order, order_count)}`.
+
+    Include purchases in the 90 days before `day`, starting on `day - 90`. Both the purchase and the record must predate `day`.
+
+    Count each visible `event_id` once. Raise `ValueError` if the same ID has a different customer or purchase day. Two distinct IDs on the same day count as two orders.
+
+    [Chapter 3](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md#the-same-order-arrived-twice)
+    """)
+    return
+
+
+@app.cell
+def _():
+    def snapshot(orders, day):
+        return None
+    return (snapshot,)
+
+
+@app.cell(hide_code=True)
+def _(Purchase, mo, run_check, snapshot):
+    def check_snapshot():
+        rows = [
+            Purchase(1, 7, 39, 41), Purchase(2, 7, 40, 42),
+            Purchase(3, 7, 127, 129), Purchase(4, 9, 129, 130),
+            Purchase(5, 9, 130, 130),
+        ]
+        result = snapshot(rows, 130)
+        if result is None:
+            return None
+        if result != {7: (3, 2)}:
+            return f"Only orders 2 and 3 are visible on the morning of day 130. Got {result}."
+        if snapshot(rows, 131) != {7: (4, 1), 9: (1, 2)}:
+            return "By day 131 the day 40 order has expired and both orders for customer 9 are visible."
+        copies = [Purchase(2, 3, 7, 7), Purchase(1, 3, 7, 8), Purchase(1, 3, 7, 7)]
+        if snapshot(copies, 10) != {3: (3, 2)}:
+            return "Customer 3 placed two different orders on the same day. Only ID 1 was replayed."
+        first = Purchase(8, 5, 9, 9)
+        for edit in (Purchase(8, 6, 9, 10), Purchase(8, 5, 10, 10)):
+            try:
+                yesterday = snapshot([edit, first], 10)
+            except ValueError:
+                return "The correction arrived on day 10. It was invisible at the start of that day."
+            if yesterday != {5: (1, 1)}:
+                return "Only the original row for ID 8 is visible on day 10."
+            try:
+                snapshot([first, edit], 11)
+            except ValueError:
+                continue
+            return "Same ID, different customer or purchase day. Expected ValueError."
+        if snapshot([Purchase(1, 4, 8, 9)], 99) != {}:
+            return "No purchases in the last 90 days. Return an empty dict."
+        return "Correct. The replay counted once and the conflict appeared only after the correction arrived."
+
+    feedback_snapshot = run_check(check_snapshot)
+    mo.md(feedback_snapshot)
+    return (feedback_snapshot,)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.accordion({
+        "Hint": mo.md(r"""
+        Filter for what had arrived first. A future correction must not break an earlier report. Measure age from the purchase date.
+        """),
+        "Show solution": mo.md(r"""
+        ```python
+        def snapshot(orders, day):
+            seen = {}
+            rows = {}
+            for order in orders:
+                if order.received >= day or not day - 90 <= order.day < day:
+                    continue
+
+                key = order.event_id
+                value = (order.customer, order.day)
+                if key in seen:
+                    if seen[key] != value:
+                        raise ValueError(key)
+                    continue
+                seen[key] = value
+
+                age = day - order.day
+                last, count = rows.get(order.customer, (age, 0))
+                rows[order.customer] = (min(last, age), count + 1)
+            return rows
+        ```
+
+        Reverse the input. Which test catches a policy of always keeping the last copy of an order?
+        """),
+    })
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### Exercise 5. Who gets the first call?
+
+    The top customer opted out. The team still has time for 100 calls. Who gets that last slot?
+
+    `rows` maps customer IDs to `(days_since_last_order, order_count)`. Exclude everyone in `blocked` and return a list of `k` eligible IDs in call order.
+
+    Use the supplied `bucket(row)` to look up a group in `risk`. Use 0.5 for an unseen group. Sort by higher risk, then more days since purchase, then lower ID. Raise `ValueError` if `k <= 0` or too few customers are eligible.
+
+    [Chapter 4](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md#a-call-list-with-opt-outs)
+    """)
+    return
+
+
+@app.cell
+def _():
+    def shortlist(rows, risk, blocked, k):
+        return None
+    return (shortlist,)
+
+
+@app.cell(hide_code=True)
+def _(mo, run_check, shortlist):
+    def check_shortlist():
+        rows = {9: (26, 2), 5: (20, 2), 3: (20, 2), 2: (77, 1), 7: (8, 8)}
+        risk = {(True, 2): 0.7, (True, 1): 0.3, (False, 6): 0.9}
+        result = shortlist(rows, risk, {7, 9}, 3)
+        if result is None:
+            return None
+        if result != [3, 5, 2]:
+            return f"Customers 7 and 9 opted out. Expected [3, 5, 2] in that order. Got {result}."
+        for data in (rows, dict(reversed(list(rows.items())))):
+            if shortlist(data, risk, set(), 3) != [7, 9, 3]:
+                return "Check the sort key. Customer 7 has higher risk, 9 has a longer gap, and 3 wins a tie with 5."
+        if shortlist(rows, {(True, 1): 0.3}, set(), 2) != [9, 3]:
+            return "Only one group has a score. Use 0.5 for the others."
+        for k in (-1, 0, 4):
+            try:
+                shortlist(rows, risk, {7, 9}, k)
+            except ValueError:
+                continue
+            return f"Three customers remain after opt-outs. Expected ValueError for k={k}."
+        return "Correct. The list respects opt-outs and stays the same when the input order changes."
+
+    feedback_shortlist = run_check(check_shortlist)
+    mo.md(feedback_shortlist)
+    return (feedback_shortlist,)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.accordion({
+        "Hint": mo.md(r"""
+        Check where you take the first `k` rows. A tuple sort key can order two numbers descending and the third ascending.
+        """),
+        "Show solution": mo.md(r"""
+        ```python
+        def shortlist(rows, risk, blocked, k):
+            def key(customer):
+                row = rows[customer]
+                score = risk.get(bucket(row), 0.5)
+                return -score, -row[0], customer
+
+            eligible = [user for user in rows if user not in blocked]
+            if not 0 < k <= len(eligible):
+                raise ValueError(k)
+            return sorted(eligible, key=key)[:k]
+        ```
+
+        Drop the ID from the sort key and reverse the input. Which two customers trade places?
+        """),
+    })
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### Exercise 6. Should we retrain before each shift?
+
+    The store can call 100 customers a day. Compare the model with a simple recency rule on days 130 and 180. Orders arrive up to two days late.
+
+    Reuse your `snapshot` and `shortlist`. The supplied `churned(orders, cutoff, customers)` returns IDs with no purchase in the 30 days starting on `cutoff`. Pass the snapshot dict as `customers`.
+
+    1. Find the latest training cutoff with 90 days of history, 30 days of outcomes and two days for late arrivals. Raise `ValueError` if `day < 122` or `as_of < day + 32`.
+    2. Train with `fit(training_rows, churned_ids)` at that cutoff. Use only orders received before `day` for training labels. On the morning of `day`, select `k` customers with `shortlist` and no exclusions. For the baseline, take `k` by decreasing time since purchase, breaking ties by lower ID.
+    3. Use orders received before `as_of` to count customers who churned in the 30 days starting on `day`. Return three counts `(baseline_hits, model_hits, customers_only_on_model_list)`.
+
+    To try it yourself, run `backtest(make_orders(), 130, 100, 212)`.
+
+    [Chapter 7](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md#retraining-before-each-shift)
+    """)
+    return
+
+
+@app.cell
+def _():
+    def backtest(orders, day, k, as_of):
+        return None
+    return (backtest,)
+
+
+@app.cell(hide_code=True)
+def _(Purchase, backtest, make_orders, mo, run_check, shortlist, snapshot):
+    def check_backtest():
+        small = [Purchase(1, 1, 80, 80), Purchase(2, 2, 85, 85)]
+        if snapshot(small, 130) is None or shortlist({1: (50, 1)}, {}, set(), 1) is None:
+            return "Finish snapshot and shortlist in exercises 4 and 5 first."
+        result = backtest(small, 130, 1, 162)
+        if result is None:
+            return None
+        if result != (1, 1, 0):
+            return "Both lists should select customer 1. The third count is for people only on the model list."
+        small.append(Purchase(3, 1, 159, 161))
+        if backtest(small, 130, 1, 162) != (0, 0, 0):
+            return "Customer 1 returned on day 159. That changes the score, but the day 130 list was already fixed."
+        orders = make_orders()
+        for day, as_of in [(121, 212), (180, 211)]:
+            try:
+                backtest(orders, day, 100, as_of)
+            except ValueError:
+                continue
+            return f"Not enough history or outcomes for day={day}, as_of={as_of}. Expected ValueError."
+        for day, k, as_of, expected in [
+            (122, 50, 154, (33, 34, 4)), (130, 100, 162, (64, 69, 39)),
+            (180, 100, 212, (70, 56, 59)), (151, 50, 212, (30, 32, 2)),
+        ]:
+            data = orders[::-1] if day == 151 else orders
+            actual = backtest(data, day, k, as_of)
+            if actual != expected:
+                return f"Day {day}, k={k}, as_of={as_of}. Expected {expected}, got {actual}. Check the training cutoff and tie-breaks."
+        return "Correct. The model found 5 more churners on day 130 and 14 fewer on day 180. Which list would you use next?"
+
+    feedback_backtest = run_check(check_backtest)
+    mo.md(feedback_backtest)
+    return (feedback_backtest,)
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.accordion({
+        "Hint": mo.md(r"""
+        On day 130 the latest training cutoff is day 98. Rebuild features as of that morning. Orders arriving later can inform the labels but must stay out of those features.
+        """),
+        "Show solution": mo.md(r"""
+        ```python
+        def backtest(orders, day, k, as_of):
+            if day < 122 or as_of < day + 32:
+                raise ValueError(day)
+
+            train_day = day - 32
+            known = [o for o in orders if o.received < day]
+            train = snapshot(known, train_day)
+            risk = fit(train, churned(known, train_day, train))
+
+            rows = snapshot(known, day)
+            model = set(shortlist(rows, risk, set(), k))
+            baseline = set(sorted(rows, key=lambda u: (-rows[u][0], u))[:k])
+
+            observed = [o for o in orders if o.received < as_of]
+            lost = churned(observed, day, rows)
+            return len(baseline & lost), len(model & lost), len(model - baseline)
+        ```
+
+        On day 180 the model trailed the baseline by 14 hits. Try fixing the training cutoff while keeping the tie-break rule. How does the result change?
+        """),
+    })
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **[Compare the call lists in the store review](https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md)**
     """)
     return
 

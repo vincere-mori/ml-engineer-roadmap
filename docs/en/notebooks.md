@@ -119,8 +119,12 @@
 
 ## Coding exercises
 
+[Exercises 4-6 in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=snapshot-task) / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm)
+
+The last three functions are `snapshot`, `shortlist`, `backtest`. Complete 4 and 5 before `backtest`. In Colab, start with **Run all**.
+
 <details>
-<summary><strong>Where do I write the code and run the tests?</strong></summary>
+<summary><strong>How do I run the same exercises locally?</strong></summary>
 <p></p>
 
 > Start with Git and Python 3.11 or newer. Clone the project once.

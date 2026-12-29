@@ -202,15 +202,17 @@ python -m unittest discover -s lab
 
 Касса повторно прислала вчерашний заказ. Номер тот же, покупатель другой. Что должно произойти при пересчёте вчерашнего отчёта? А при сборке сегодняшнего?
 
+**[Решить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=snapshot-task)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) / задание 4 `snapshot`
+
 <details>
 <summary><strong>Написать <code>snapshot</code> и пройти тесты</strong></summary>
 <p></p>
 
-Допиши `snapshot(orders, day)` в [lab/practice.py](../../lab/practice.py). Входные строки имеют вид `Purchase(event_id, customer, day, received)`. Верни словарь `{клиент: (дней с последней покупки, число заказов)}`.
+Допиши `snapshot(orders, day)`. Входные строки имеют вид `Purchase(event_id, customer, day, received)`. Верни словарь `{клиент: (дней с последней покупки, число заказов)}`.
 
 Оставь покупки за 90 дней до среза, включая левую границу. Сам день среза исключи. Запись должна прийти строго до среза. Среди оставшихся строк один `event_id` считается один раз. Если по нему расходятся покупатель или день покупки, вызови `ValueError`. Два заказа с разными ID в один день считаются отдельно.
 
-[Как запустить тесты](notebooks.md#задания-с-тестами) из корня проекта
+Для [локального запуска](notebooks.md#задания-с-тестами) пиши код в [lab/practice.py](../../lab/practice.py). Проверка из корня проекта
 
 ```bash
 python lab/check_practice.py Snapshot

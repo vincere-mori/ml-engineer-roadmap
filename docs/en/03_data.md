@@ -183,15 +183,17 @@ Keep the output for the next chapter. We'll use the two lines under `day=130` to
 
 The register resent an order a day later. This time it named a different customer. Should that correction break yesterday's report?
 
+**[Solve in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=snapshot-task)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) / exercise 4 `snapshot`
+
 <details>
 <summary><strong>Implement <code>snapshot</code> and run the tests</strong></summary>
 <p></p>
 
-Implement `snapshot(orders, day)` in [lab/practice.py](../../lab/practice.py). Each row is a `Purchase(event_id, customer, day, received)`. Return `{customer: (days_since_last_order, order_count)}`.
+Implement `snapshot(orders, day)`. Each row is a `Purchase(event_id, customer, day, received)`. Return `{customer: (days_since_last_order, order_count)}`.
 
 Keep the previous 90 days of purchases, including the left edge and excluding the cutoff day. Only use rows received strictly before the cutoff. Within that set, count an event ID once. Raise `ValueError` if the customer or purchase day disagrees for the same ID. Two IDs on the same day are two orders.
 
-Run this from the project root. [Test instructions](notebooks.md#coding-exercises)
+To [work locally](notebooks.md#coding-exercises), edit [lab/practice.py](../../lab/practice.py) and run this from the project root.
 
 ```bash
 python lab/check_practice.py Snapshot

@@ -119,8 +119,12 @@
 
 ## Задания с тестами
 
+[Задания 4-6 в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=snapshot-task) / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm)
+
+В Colab выбери «Выполнить все». В конце блокнота найдёшь `snapshot`, `shortlist`, `backtest`. Для `backtest` сначала реши задания 4 и 5.
+
 <details>
-<summary><strong>В каком файле писать код и как его проверить?</strong></summary>
+<summary><strong>Как запустить те же задания локально?</strong></summary>
 <p></p>
 
 > Для первого запуска выполни две команды. Понадобятся Git и Python 3.11 или новее.

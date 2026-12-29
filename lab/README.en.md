@@ -12,7 +12,9 @@ Start with [digits in chapter 2](../docs/en/02_math.md#which-digit-is-closer) or
 2. [A call list with opt-outs](../docs/en/04_classical_ml.md#a-call-list-with-opt-outs) in chapter 4
 3. [Retraining before each shift](../docs/en/07_mlops.md#retraining-before-each-shift) in chapter 7
 
-Edit [practice.py](practice.py). Look in each chapter for hints and worked solutions. [How to run the tests](../docs/en/notebooks.md#coding-exercises)
+These are exercises 4-6 in [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=snapshot-task) and molab. Complete 4 and 5 before `backtest`.
+
+To work locally, edit [practice.py](practice.py). [Run the tests](../docs/en/notebooks.md#coding-exercises)
 
 <details>
 <summary><strong>Get the project</strong></summary>

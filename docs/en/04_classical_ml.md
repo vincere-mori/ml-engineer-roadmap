@@ -123,15 +123,17 @@ For a follow-up, try gradient boosting with the same features. Use only training
 
 The highest-ranked customer opted out yesterday. Should the team get 99 numbers for a shift with 100 slots?
 
+**[Solve in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=shortlist-task)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm) / exercise 5 `shortlist`
+
 <details>
 <summary><strong>Implement <code>shortlist</code> and run the tests</strong></summary>
 <p></p>
 
-Implement `shortlist(rows, risk, blocked, k)` in [lab/practice.py](../../lab/practice.py). Each customer ID in `rows` maps to `(days_since_last_order, order_count)`. Exclude IDs in the set `blocked`. Return a list of `k` eligible IDs in call order.
+Implement `shortlist(rows, risk, blocked, k)`. Each customer ID in `rows` maps to `(days_since_last_order, order_count)`. Exclude IDs in the set `blocked`. Return a list of `k` eligible IDs in call order.
 
 Look up the risk by `bucket(row)` from [churn.py](../../lab/churn.py). Use 0.5 for unseen groups. Sort by higher risk, then longer time since purchase, then lower ID. Raise `ValueError` if `k` is nonpositive or there aren't enough eligible people.
 
-Run this from the project root. [Test instructions](notebooks.md#coding-exercises)
+To [work locally](notebooks.md#coding-exercises), edit [lab/practice.py](../../lab/practice.py) and run this from the project root.
 
 ```bash
 python lab/check_practice.py Shortlist

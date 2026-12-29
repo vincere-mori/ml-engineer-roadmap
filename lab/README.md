@@ -12,7 +12,9 @@
 2. [Список с отказами от звонков](../docs/ru/04_classical_ml.md#список-с-отказами-от-звонков) в главе 4
 3. [Что даст переобучение перед сменой](../docs/ru/07_mlops.md#что-даст-переобучение-перед-сменой) в главе 7
 
-Пиши код в [practice.py](practice.py). Подсказки и решения есть в главах. [Как запустить тесты](../docs/ru/notebooks.md#задания-с-тестами)
+В [Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=snapshot-task) и molab это задания 4-6. Для `backtest` сначала реши задания 4 и 5.
+
+Локально пиши в [practice.py](practice.py). [Как запустить тесты](../docs/ru/notebooks.md#задания-с-тестами)
 
 <details>
 <summary><strong>Как скачать проект</strong></summary>

@@ -146,15 +146,17 @@ def fit_model(train, left):
 
 Первый человек в рейтинге вчера отказался от звонков. Должно ли у смены из ста звонков остаться 99 номеров?
 
+**[Решить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=shortlist-task)** / [molab](https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm) / задание 5 `shortlist`
+
 <details>
 <summary><strong>Написать <code>shortlist</code> и пройти тесты</strong></summary>
 <p></p>
 
-В [lab/practice.py](../../lab/practice.py) допиши `shortlist(rows, risk, blocked, k)`. В `rows` лежат пары `(давность, число заказов)` по ID клиента. Исключи ID из множества `blocked` и верни список из `k` оставшихся ID в порядке обзвона.
+Допиши `shortlist(rows, risk, blocked, k)`. В `rows` лежат пары `(давность, число заказов)` по ID клиента. Исключи ID из множества `blocked` и верни список из `k` оставшихся ID в порядке обзвона.
 
 Риск группы ищи по ключу `bucket(row)` из [churn.py](../../lab/churn.py). Для новой группы возьми 0,5. Выше ставь больший риск, затем большую давность, затем меньший ID. Если `k` неположительно или людей не хватает, вызови `ValueError`.
 
-[Как запустить тесты](notebooks.md#задания-с-тестами) из корня проекта
+Для [локального запуска](notebooks.md#задания-с-тестами) пиши код в [lab/practice.py](../../lab/practice.py). Проверка из корня проекта
 
 ```bash
 python lab/check_practice.py Shortlist
