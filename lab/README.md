@@ -13,9 +13,9 @@ cd ml-engineer-roadmap
 
 ## 1. Распознавание цифр
 
-**[Посмотреть результаты](digits.ipynb)** / [Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [FAQ и запуск marimo](../docs/ru/notebooks.md)
+**[Открыть блокнот](digits.ipynb)** / [Запустить в Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb) / [FAQ и запуск marimo](../docs/ru/notebooks.md)
 
-В Colab можно сразу выполнить все ячейки. Ниже есть вариант для тех, кому удобнее запускать обычный скрипт из терминала.
+Попробуй повторить прогнозы scikit-learn на NumPy. В первом задании соберёшь средний рисунок, во втором распознаешь цифры, в третьем найдёшь ошибку SVM. У каждой задачи есть проверка, подсказка и решение.
 
 [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) содержит 1797 изображений рукописных цифр размером 8 на 8 пикселей. Для каждой цифры базовый алгоритм строит среднюю картинку по обучающей выборке. Он выбирает цифру, на чей средний образец больше всего похож новый рисунок по евклидову расстоянию.
 

@@ -6,9 +6,9 @@ If you're following the roadmap, start with [distances in chapter 2](../docs/en/
 
 ## 1. Digit recognition
 
-**[View results](digits.en.ipynb)** / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) / [FAQ and local marimo setup](../docs/en/notebooks.md)
+**[Open notebook](digits.en.ipynb)** / [Run in Colab](https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb) / [FAQ and local marimo setup](../docs/en/notebooks.md)
 
-Start with the gallery of average digits. Which ones have the sharpest outlines? Then switch models above the confusion matrix. The final table shows the image that only the simpler model recognized correctly.
+Try matching scikit-learn with NumPy. Build a digit template, classify the test images, then find a mistake the SVM made. Each exercise comes with a check, a hint and a worked solution.
 
 [Digits](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html) contains 1,797 handwritten digits, each an 8 by 8 image. The baseline averages training images within each class. It predicts the digit with the nearest average image by Euclidean distance.
 
