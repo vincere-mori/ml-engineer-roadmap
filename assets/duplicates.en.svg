@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-labelledby="title desc">
+<title id="title">Two orders or three?</title>
+<desc id="desc">Order 7 appears twice. Order 8 has the same amount and a different ID. Revenue is 1,000.</desc>
+<style>
+.copy{transform:translate(304px,137px) rotate(6deg)}
+.first{transform:translate(121px,179px) rotate(-4deg)}
+.last{transform:translate(558px,165px) rotate(1deg)}
+.stamp{transform:scale(1)}
+.ink{opacity:1}
+.sum{opacity:1}
+.line{stroke-dasharray:160 160}
+.line{stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){
+.copy{animation:k-copy 6.4s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-copy{
+0%{transform:translate(434px,167px) rotate(-2deg)}
+20%{transform:translate(434px,167px) rotate(-2deg)}
+36%{transform:translate(304px,137px) rotate(6deg)}
+89%{transform:translate(304px,137px) rotate(6deg)}
+100%{transform:translate(434px,167px) rotate(-2deg)}
+}
+.first{animation:k-first 6.4s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-first{
+0%{transform:translate(151px,167px) rotate(0deg)}
+21%{transform:translate(151px,167px) rotate(0deg)}
+36%{transform:translate(121px,179px) rotate(-4deg)}
+89%{transform:translate(121px,179px) rotate(-4deg)}
+100%{transform:translate(151px,167px) rotate(0deg)}
+}
+.last{animation:k-last 6.4s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-last{
+0%{transform:translate(717px,167px) rotate(2deg)}
+38%{transform:translate(717px,167px) rotate(2deg)}
+54%{transform:translate(558px,165px) rotate(1deg)}
+88%{transform:translate(558px,165px) rotate(1deg)}
+100%{transform:translate(717px,167px) rotate(2deg)}
+}
+.stamp{animation:k-stamp 6.4s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-stamp{
+0%{transform:scale(1.35)}
+35%{transform:scale(1.35)}
+38%{transform:scale(.94)}
+40%{transform:scale(1)}
+100%{transform:scale(1)}
+}
+.ink{animation:k-ink 6.4s linear infinite}
+@keyframes k-ink{
+0%{opacity:0}
+35%{opacity:0}
+37%{opacity:1}
+88%{opacity:1}
+90%{opacity:0}
+100%{opacity:0}
+}
+.sum{animation:k-sum 6.4s linear infinite}
+@keyframes k-sum{
+0%{opacity:0}
+53%{opacity:0}
+59%{opacity:1}
+83%{opacity:1}
+88%{opacity:0}
+100%{opacity:0}
+}
+.line{animation:k-line 6.4s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-line{
+0%{stroke-dashoffset:160}
+59%{stroke-dashoffset:160}
+67%{stroke-dashoffset:0}
+81%{stroke-dashoffset:0}
+88%{stroke-dashoffset:160}
+100%{stroke-dashoffset:160}
+}
+}
+</style>
+<rect x="0" y="0" width="960" height="330" fill="#f7f1e3"/>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<g class="first">
+<path d="M-99 -94H99V90l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6Z" fill="#fffaf0" stroke="#685642" stroke-width="2"/>
+<text x="0" y="-49" font-size="29" font-weight="600" fill="#342c21" text-anchor="middle">Order 7</text>
+<path d="M-81 -30H81" stroke="#685642" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<text x="0" y="24" font-size="54" font-weight="700" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">500</text>
+<path d="M-79 42v25M-75 42v25M-71 42v25M-67 42v25M-63 42v25M-59 42v25M-55 42v25M-51 42v25M-47 42v25M-43 42v25M-39 42v25M-35 42v25M-31 42v25M-27 42v25M-23 42v25M-19 42v25M-15 42v25M-11 42v25M-7 42v25M-3 42v25M1 42v25M5 42v25M9 42v25M13 42v25M17 42v25M21 42v25M25 42v25M29 42v25M33 42v25M37 42v25M41 42v25M45 42v25M49 42v25M53 42v25M57 42v25M61 42v25M65 42v25M69 42v25M73 42v25M77 42v25M81 42v25" stroke="#685642" stroke-width="1.2" fill="none" />
+<path d="M5 42v25M73 42v25M-19 42v25M49 42v25M-43 42v25M25 42v25M-67 42v25M1 42v25M69 42v25M-23 42v25M45 42v25M-47 42v25M21 42v25M-71 42v25M-3 42v25M65 42v25" stroke="#342c21" stroke-width="3.6" fill="none" />
+
+</g>
+<g class="copy">
+<path d="M-99 -94H99V90l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6Z" fill="#fffaf0" stroke="#685642" stroke-width="2"/>
+<text x="0" y="-49" font-size="29" font-weight="600" fill="#342c21" text-anchor="middle">Order 7</text>
+<path d="M-81 -30H81" stroke="#685642" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<text x="0" y="24" font-size="54" font-weight="700" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">500</text>
+<path d="M-79 42v25M-75 42v25M-71 42v25M-67 42v25M-63 42v25M-59 42v25M-55 42v25M-51 42v25M-47 42v25M-43 42v25M-39 42v25M-35 42v25M-31 42v25M-27 42v25M-23 42v25M-19 42v25M-15 42v25M-11 42v25M-7 42v25M-3 42v25M1 42v25M5 42v25M9 42v25M13 42v25M17 42v25M21 42v25M25 42v25M29 42v25M33 42v25M37 42v25M41 42v25M45 42v25M49 42v25M53 42v25M57 42v25M61 42v25M65 42v25M69 42v25M73 42v25M77 42v25M81 42v25" stroke="#685642" stroke-width="1.2" fill="none" />
+<path d="M5 42v25M73 42v25M-19 42v25M49 42v25M-43 42v25M25 42v25M-67 42v25M1 42v25M69 42v25M-23 42v25M45 42v25M-47 42v25M21 42v25M-71 42v25M-3 42v25M65 42v25" stroke="#342c21" stroke-width="3.6" fill="none" />
+<g class="ink">
+<g class="stamp">
+<g transform="rotate(-13)"><rect x="-84" y="-32" width="168" height="64" rx="3" fill="#fffaf0" stroke="#aa391b" stroke-width="4"/><text x="0" y="11" font-size="32" font-weight="700" fill="#aa391b" text-anchor="middle">Duplicate</text></g>
+</g>
+</g>
+</g>
+<g class="last">
+<path d="M-99 -94H99V90l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6l-9 6-9-6Z" fill="#fffaf0" stroke="#685642" stroke-width="2"/>
+<text x="0" y="-49" font-size="29" font-weight="600" fill="#342c21" text-anchor="middle">Order 8</text>
+<path d="M-81 -30H81" stroke="#685642" stroke-width="1.5" fill="none" stroke-dasharray="3 5"/>
+<text x="0" y="24" font-size="54" font-weight="700" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">500</text>
+<path d="M-79 42v25M-75 42v25M-71 42v25M-67 42v25M-63 42v25M-59 42v25M-55 42v25M-51 42v25M-47 42v25M-43 42v25M-39 42v25M-35 42v25M-31 42v25M-27 42v25M-23 42v25M-19 42v25M-15 42v25M-11 42v25M-7 42v25M-3 42v25M1 42v25M5 42v25M9 42v25M13 42v25M17 42v25M21 42v25M25 42v25M29 42v25M33 42v25M37 42v25M41 42v25M45 42v25M49 42v25M53 42v25M57 42v25M61 42v25M65 42v25M69 42v25M73 42v25M77 42v25M81 42v25" stroke="#685642" stroke-width="1.2" fill="none" />
+<path d="M17 42v25M-75 42v25M-7 42v25M61 42v25M-31 42v25M37 42v25M-55 42v25M13 42v25M-79 42v25M-11 42v25M57 42v25M-35 42v25M33 42v25M-59 42v25M9 42v25M77 42v25" stroke="#342c21" stroke-width="3.6" fill="none" />
+
+</g>
+<g class="sum">
+<text x="431" y="176" font-size="50" fill="#685642" text-anchor="middle">+</text><text x="708" y="176" font-size="50" fill="#685642" text-anchor="middle">=</text><text x="835" y="177" font-size="64" font-weight="700" fill="#116457" text-anchor="middle" font-family="Georgia,Times New Roman,serif">1,000</text><text x="834" y="111" font-size="29" fill="#685642" text-anchor="middle">Revenue</text>
+</g>
+<g class="line">
+<path d="M765 198Q828 191 907 196" stroke="#116457" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

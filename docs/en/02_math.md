@@ -36,6 +36,8 @@ Take one step of gradient descent using `w = w - step * derivative`. Work out th
 <summary><strong>Check both steps</strong></summary>
 <p></p>
 
+![Starting at 1, a step of 0.1 gives weight 2.6 and loss 0.64. A step of 1 gives weight 17 and loss 784. The minimum is at 3.](../../assets/descent.en.svg)
+
 The initial error is 16 and the derivative is -16.
 
 | Step size | New weight | Error |

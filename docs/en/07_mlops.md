@@ -76,6 +76,8 @@ On day 130 the latest training cutoff is day 98. Rebuild features as of that mor
 <summary><strong>Check the code and interpret the result</strong></summary>
 <p></p>
 
+![Allow 30 days of observation and two days for delivery. Use day 98 for the day 130 shift and day 148 for day 180.](../../assets/windows.en.svg)
+
 ```python
 def backtest(orders, day, k, as_of):
     if day < 122 or as_of < day + 32:

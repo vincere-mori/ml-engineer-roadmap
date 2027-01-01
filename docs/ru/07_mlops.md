@@ -89,6 +89,8 @@ python lab/check_practice.py Backtest
 <summary><strong>Сверить код и разобрать результат</strong></summary>
 <p></p>
 
+![Вычитаем 30 дней наблюдений и два дня задержки. К утру дня 130 доступен срез за день 98, к дню 180 за день 148.](../../assets/windows.svg)
+
 ```python
 def backtest(orders, day, k, as_of):
     if day < 122 or as_of < day + 32:

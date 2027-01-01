@@ -74,6 +74,8 @@ Look for `OK`. Then try the same ID and amount with a different customer. Which 
 <summary><strong>Check the total and compare implementations</strong></summary>
 <p></p>
 
+![Order 7 appears twice. Order 8 has the same amount and a different ID. Revenue is 1,000.](../../assets/duplicates.en.svg)
+
 The total is **1,000**. Order 7 appears twice. Order 8 counts separately even though the amount matches.
 
 ```python

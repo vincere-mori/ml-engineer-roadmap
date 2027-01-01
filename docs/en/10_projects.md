@@ -77,6 +77,8 @@ Can you recover the November 5 error from these four rows? Which day’s news wo
 <summary><strong>Investigate that Monday</strong></summary>
 <p></p>
 
+![The November 5 forecast repeats the 22 trips on October 29. There were 5,259 trips, an error of 5,237.](../../assets/bikes.en.svg)
+
 The weekly rule predicted just 22 trips for November 5. A week earlier, [Capital Bikeshare had suspended service during Hurricane Sandy](https://www.arlnow.com/2012/10/31/bikeshare-fares-well-but-cyclists-cautioned-of-hazards/). Repeating that unusually quiet Monday cost the forecast 5,237 rides in a single day.
 
 </details>
