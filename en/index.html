@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ML Engineer / Course map</title>
+<meta name="description" content="ML Engineer. Three paths from model selection to MLOps.">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/">
+<link rel="stylesheet" href="../map.css?v=1">
+<script defer src="../map.js?v=1"></script>
+</head>
+<body>
+<nav>
+<a aria-current="page" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md">ML Engineer</a>
+<a href="https://vincere-mori.github.io/ai-engineer-roadmap/en/">AI Engineer</a>
+<a id="lang" hreflang="ru" href="../">RU</a>
+<button id="zoom" aria-pressed="false">Zoom in</button>
+</nav>
+<main>
+<aside>
+<h1>After chapter 4</h1>
+<p id="lead">Pick one topic.</p>
+<div class="choices"><button><b>05</b>Neural nets</button><button><b>06</b>NLP and RAG</button><button><b>10</b>Bike rentals</button></div>
+<p id="hint"></p>
+<section id="rail">
+<input type="range" min="0" value="0" step="1" aria-label="Animation progress">
+<div class="controls"><button id="play">Pause</button><button id="restart">Restart</button></div>
+</section>
+</aside>
+<div id="view" class="sheet" aria-label="Map with chapter and exercise links"></div>
+</main>
+<noscript><style>main,#zoom{display:none}</style><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/README.en.md">Chapters and exercises on GitHub</a></noscript>
+<script type="application/json" id="course">
+{
+  "notes": {"top":"Select a number to open a chapter. Try the exercise above it.","join":"All paths lead to chapter 7. Can a teammate reproduce your results?","finish":"Sketch your system and try explaining it in a job interview.","done":"Chapter 11 has books and courses for each topic."},
+  "topics": ["Can the network memorize all 32 handwritten digits?","You asked how to check your credit score. Why did the bot tell you how to improve it?","Which is a better forecast for tomorrow, today’s rental count or the count from the same day last week?"],
+  "desktop": [
+    {"key":"01-extra","title":"A duplicate test","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md#unittest","box":[0,0,290,93],"labels":[["Duplicate test",24]]},
+    {"key":"02-extra","title":"A/B test a discount","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/02_math.md#did-the-discount-work","box":[290,0,290,93],"labels":[["A/B test",24]]},
+    {"key":"03-extra","title":"SQL filter","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md#try-the-filter-in-sql","box":[580,0,290,93],"labels":[["SQL filter",24]]},
+    {"key":"04-extra","title":"Why 54 names changed","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md","box":[870,0,290,93],"labels":[["Call list review",24]]},
+    {"key":"01","title":"01. Python and tests","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md","box":[0,93,290,187],"x":149,"y":137,"r":32,"labels":[["Python and tests",26],["Duplicate orders",23]]},
+    {"key":"02","title":"02. Math for ML","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/02_math.md","box":[290,93,290,187],"x":430,"y":137,"r":32,"labels":[["Math for ML",26],["Distances, gradients",23]]},
+    {"key":"03","title":"03. Training data","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md","box":[580,93,290,187],"x":711,"y":137,"r":32,"labels":[["Training data",26],["SQL and leakage",23]]},
+    {"key":"04","title":"04. Model selection","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md","box":[870,93,290,187],"x":988,"y":137,"r":32,"labels":[["Model selection",26],["Precision at 100",23]]},
+    {"key":"05","title":"05. Neural nets","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/05_deep_learning.md","box":[0,400,386.667,207],"x":184,"y":448,"r":30,"labels":[["Neural nets",29],["PyTorch, 32 digits",23]]},
+    {"key":"06","title":"06. NLP and RAG","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/06_modern_ai.md","box":[386.667,400,386.667,207],"x":580,"y":448,"r":30,"labels":[["NLP and RAG",29],["Search and generation",23]]},
+    {"key":"10","title":"10. Bike rentals","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/10_projects.md","box":[773.333,400,386.667,207],"x":976,"y":448,"r":30,"labels":[["Bike rentals",29],["Next-day demand",23]]},
+    {"key":"07","title":"07. MLOps","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md","box":[0,607,386.667,165],"x":183,"y":667,"r":32,"labels":[["MLOps",26]]},
+    {"key":"08","title":"08. System design","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/08_system_design.md","box":[386.667,607,386.667,165],"x":580,"y":667,"r":32,"labels":[["ML system design",26]]},
+    {"key":"09","title":"09. Interviews","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/09_career.md","box":[773.333,607,386.667,165],"x":966,"y":667,"r":32,"labels":[["Interviews",26]]},
+    {"key":"07-extra","title":"Roll back a release","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md#try-a-release-and-a-rollback","box":[0,772,386.667,84],"labels":[["Rollback",23]]},
+    {"key":"08-extra","title":"Sketch the system","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/08_system_design.md#sketch-the-system-on-one-page","box":[386.667,772,386.667,84],"labels":[["System sketch",23]]},
+    {"key":"09-extra","title":"Interview questions","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/questions.md","box":[773.333,772,386.667,84],"labels":[["Interview prep",23]]},
+    {"key":"11","title":"11. Books and courses","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/11_resources.md","box":[0,856,1160,103],"x":391,"y":907,"r":22,"labels":[["Books and courses by topic",24]]}
+  ],
+  "mobile": [
+    {"key":"01-extra","title":"A duplicate test","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md#unittest","box":[0,0,120,77],"labels":[["Duplicates",19]]},
+    {"key":"02-extra","title":"A/B test a discount","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/02_math.md#did-the-discount-work","box":[120,0,120,77],"labels":[["A/B test",19]]},
+    {"key":"03-extra","title":"SQL filter","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md#try-the-filter-in-sql","box":[240,0,120,77],"labels":[["SQL",19]]},
+    {"key":"04-extra","title":"Why 54 names changed","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md","box":[360,0,120,77],"labels":[["Call list",19]]},
+    {"key":"01","title":"01. Python and tests","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/01_foundations.md","box":[0,77,120,116],"x":60,"y":108,"r":22,"labels":[["Python",20]]},
+    {"key":"02","title":"02. Math for ML","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/02_math.md","box":[120,77,120,116],"x":180,"y":108,"r":22,"labels":[["Math",20]]},
+    {"key":"03","title":"03. Training data","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md","box":[240,77,120,116],"x":300,"y":108,"r":22,"labels":[["Data",20]]},
+    {"key":"04","title":"04. Model selection","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md","box":[360,77,120,116],"x":420,"y":108,"r":22,"labels":[["Models",20]]},
+    {"key":"05","title":"05. Neural nets","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/05_deep_learning.md","box":[0,277,160,154],"x":80,"y":307,"r":22,"labels":[["Neural nets",20]]},
+    {"key":"06","title":"06. NLP and RAG","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/06_modern_ai.md","box":[160,277,160,154],"x":240,"y":307,"r":22,"labels":[["NLP and RAG",20]]},
+    {"key":"10","title":"10. Bike rentals","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/10_projects.md","box":[320,277,160,154],"x":400,"y":307,"r":22,"labels":[["Bike rentals",20]]},
+    {"key":"07","title":"07. MLOps","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md","box":[0,431,160,135],"x":80,"y":490,"r":22,"labels":[["MLOps",20]]},
+    {"key":"08","title":"08. System design","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/08_system_design.md","box":[160,431,160,135],"x":240,"y":490,"r":22,"labels":[["ML design",20]]},
+    {"key":"09","title":"09. Interviews","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/09_career.md","box":[320,431,160,135],"x":400,"y":490,"r":22,"labels":[["Interviews",20]]},
+    {"key":"07-extra","title":"Roll back a release","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md#try-a-release-and-a-rollback","box":[0,566,160,86],"labels":[["Rollback",20]]},
+    {"key":"08-extra","title":"Sketch the system","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/08_system_design.md#sketch-the-system-on-one-page","box":[160,566,160,86],"labels":[["Sketch",20]]},
+    {"key":"09-extra","title":"Interview questions","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/questions.md","box":[320,566,160,86],"labels":[["Questions",20]]},
+    {"key":"11","title":"11. Books and courses","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/11_resources.md","box":[0,652,480,92],"x":131,"y":698,"r":20,"labels":[["Books and courses",22]]}
+  ]
+}
+</script>
+</body>
+</html>
