@@ -32,6 +32,14 @@ Click a chapter to open it. Pick one branch after chapter 4.
 </p>
 
 <details>
+<summary><strong>Three paths from model selection to MLOps</strong></summary>
+<p></p>
+
+![Pick one path to MLOps via neural nets, NLP or bike rentals.](assets/paths.en.svg)
+
+</details>
+
+<details>
 <summary><strong>Chapters and exercises as a list</strong></summary>
 <p></p>
 

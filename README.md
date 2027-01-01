@@ -32,6 +32,14 @@
 </p>
 
 <details>
+<summary><strong>Три пути от выбора модели к MLOps</strong></summary>
+<p></p>
+
+![Через нейросети, NLP или прокат велосипедов к MLOps. Выбери одну тропу.](assets/paths.svg)
+
+</details>
+
+<details>
 <summary><strong>Все главы и задания списком</strong></summary>
 <p></p>
 

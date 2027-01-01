@@ -25,6 +25,8 @@ All four rows belong to one customer. Count the purchases the store can use. How
 <summary><strong>Check your answer</strong></summary>
 <p></p>
 
+![Only the orders from days 90 and 178 qualify for the day 180 forecast.](../../assets/cutoff.en.svg)
+
 Keep days 90 and 178. Day 89 is too old and the record for day 179 arrived too late. The two features for this customer are a purchase count of 2 and a recency of 2 days.
 
 </details>
