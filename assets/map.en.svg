@@ -1,93 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="959" viewBox="0 0 1160 959" role="img" aria-labelledby="title desc">
-  <title id="title">ML Engineer / chapter map</title>
-  <desc id="desc">After chapter 4 choose 5, 6 or 10, then continue at 7. Chapter 11 is a reference throughout.</desc>
-  <rect width="1160" height="959" rx="8" fill="#f4eedf"/>
-  <g font-family="Arial,Helvetica,sans-serif">
-    <g transform="translate(0 65)">
-    <rect x="0" y="215" width="1160" height="327" rx="0" fill="#eae0cd"/>
-    <path d="M0 215h1160M0 542h1160" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M967 72H1080Q1125 72 1125 109V211Q1125 262 1070 262H580" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M184 383V348Q184 318 214 318H946Q976 318 976 348V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M580 318V383" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M580 291V318" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <rect x="420" y="233" width="320" height="58" rx="0" fill="#eae0cd"/>
-    <text x="580" y="271" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">Pick a topic</text>
-    <path d="M184 383H71Q39 383 39 415V552Q39 602 89 602H190" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M976 383h119Q1125 383 1125 413V465Q1125 521 1069 521H81Q39 521 39 563" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M580 383H421Q382 383 382 422V484Q382 521 345 521" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M1117 178.0l8 8l8 -8" fill="none" stroke="#544539" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M31 454.0l8 8l8 -8" fill="none" stroke="#544539" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M924 513l-8 8l8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M961 254l-8 8l8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="184" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
-    <text x="184" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">05</text>
-    <text x="184" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">Neural nets</text>
-    <text x="184" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">PyTorch, 32 digits</text>
-    <circle cx="580" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
-    <text x="580" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
-    <text x="580" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">NLP and RAG</text>
-    <text x="580" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Search and generation</text>
-    <circle cx="976" cy="383" r="30" fill="#eae0cd" stroke="#9e2f19" stroke-width="2.85"/>
-    <text x="976" y="392" font-size="26" font-weight="bold" fill="#9e2f19" text-anchor="middle">10</text>
-    <text x="976" y="453" font-size="29" font-weight="bold" fill="#26211e" text-anchor="middle">Bike rentals</text>
-    <text x="976" y="490" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Next-day demand</text>
-    <path d="M149 72H988" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M149 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="149" cy="2" r="6" fill="#9e2f19"/>
-    <text x="149" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">Duplicate test</text>
-    <circle cx="149" cy="72" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="149" y="82" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
-    <text x="149" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Python and tests</text>
-    <text x="149" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Duplicate orders</text>
-    <path d="M285.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M430 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="430" cy="2" r="6" fill="#9e2f19"/>
-    <text x="430" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">A/B test</text>
-    <circle cx="430" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="430" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
-    <text x="430" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Math for ML</text>
-    <text x="430" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Distances, gradients</text>
-    <path d="M566.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M711 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="711" cy="2" r="6" fill="#9e2f19"/>
-    <text x="711" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">SQL filter</text>
-    <circle cx="711" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="711" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
-    <text x="711" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Training data</text>
-    <text x="711" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">SQL and leakage</text>
-    <path d="M845.5 64l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M988 40v-38" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="988" cy="2" r="6" fill="#9e2f19"/>
-    <text x="988" y="-16" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="middle">Call list review</text>
-    <circle cx="988" cy="72" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="988" y="82" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
-    <text x="988" y="153" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Model selection</text>
-    <text x="988" y="188" font-size="23" font-weight="normal" fill="#56483d" text-anchor="middle">Precision at 100</text>
-    <path d="M183 602H966" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M204 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="301" cy="737" r="7" fill="#9e2f19"/>
-    <text x="282" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Rollback</text>
-    <circle cx="183" cy="602" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="183" y="612" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
-    <text x="183" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">MLOps</text>
-    <path d="M377.5 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M601 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="698" cy="737" r="7" fill="#9e2f19"/>
-    <text x="679" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">System sketch</text>
-    <circle cx="580" cy="602" r="32" fill="#f4eedf" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="580" y="612" font-size="28" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
-    <text x="580" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">ML system design</text>
-    <path d="M769.0 594l8 8l-8 8" fill="none" stroke="#544539" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M987 626q12 13 28 13h84q22 0 22 22v52q0 24 -24 24h-13" fill="none" stroke="#9e2f19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="1084" cy="737" r="7" fill="#9e2f19"/>
-    <text x="1065" y="745" font-size="23" font-weight="bold" fill="#9e2f19" text-anchor="end">Interview prep</text>
-    <circle cx="966" cy="602" r="32" fill="#9e2f19" stroke="#9e2f19" stroke-width="3.04"/>
-    <text x="966" y="612" font-size="28" font-weight="bold" fill="#f4eedf" text-anchor="middle">09</text>
-    <text x="966" y="683" font-size="26" font-weight="bold" fill="#26211e" text-anchor="middle">Interviews</text>
-    <path d="M42 791H1118" fill="none" stroke="#cdc1af" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="391" cy="842" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="391" y="849" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
-    <text x="431" y="850" font-size="24" font-weight="bold" fill="#9e2f19" text-anchor="start">Books and courses by topic</text>
-    </g>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 959" role="img" aria-label="ML Engineer. Chapters and exercises" width="1160" height="959"><style>
+svg{font-family:Arial,Helvetica,sans-serif;--ink:#302921;--paper:#f6f0e4;--middle:#eee5d3;--guide:#bfb29d;--accent:#962f18;--dim:#665746;--tool:#962f18;--muted:#786c5f;}
+.route { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.route .guide { stroke: var(--guide); }
+.route .ink { stroke: var(--accent); }
+.route .tools { stroke: var(--tool); }
+.mapLink { outline: none; fill: var(--ink); --color: var(--accent); }
+.mapLink.tools { --color: var(--tool); }
+.mapLink.other { --color: var(--muted); fill: var(--dim); }
+.mapLink text { pointer-events: none; text-anchor: middle; }
+.mapLink .num { fill: var(--color); font-weight: bold; }
+.mapLink .label { font-weight: 600; }
+.mapLink.extra .label { font-weight: normal; fill: var(--color); }
+.mapLink .note { fill: var(--dim); }
+.mapLink .outline { fill: var(--paper); stroke: var(--color); }
+.mapLink.mid .outline { fill: var(--middle); }
+.mapLink .solid { fill: var(--color); pointer-events: none; }
+.mapLink .solid text { font-weight: bold; fill: rgb(255, 255, 255); }
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes trace0{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}16.59107%{stroke-dashoffset:0.900544}83.40893%{stroke-dashoffset:0.099456;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw0{animation:trace0 796ms linear 425ms backwards}
+@keyframes trace1{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}16.59107%{stroke-dashoffset:0.900544}83.40893%{stroke-dashoffset:0.099456;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw1{animation:trace1 796ms linear 1597ms backwards}
+@keyframes trace2{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}16.85014%{stroke-dashoffset:0.898676}83.14986%{stroke-dashoffset:0.101324;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw2{animation:trace2 783ms linear 2768ms backwards}
+@keyframes trace3{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}3.26614%{stroke-dashoffset:0.983118}96.73386%{stroke-dashoffset:0.016882;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw3{animation:trace3 4041ms linear 3928ms backwards}
+@keyframes trace4{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}9.41893%{stroke-dashoffset:0.948008}90.58107%{stroke-dashoffset:0.051992;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw4{animation:trace4 1401ms linear 8925ms backwards}
+@keyframes trace5{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}11.47478%{stroke-dashoffset:0.935189}88.52522%{stroke-dashoffset:0.064811;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw5{animation:trace5 1150ms linear 10702ms backwards}
+@keyframes trace6{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}11.82044%{stroke-dashoffset:0.932975}88.17956%{stroke-dashoffset:0.067025;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw6{animation:trace6 1117ms linear 12229ms backwards}
+@keyframes wipeRight{from{width:0}}@keyframes wipeDown{from{height:0}}
+#mask01{animation:wipeRight 195ms cubic-bezier(.33333,0,.66667,1) 0ms backwards}
+#mask02{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 1221ms backwards}
+#mask03{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 2392ms backwards}
+#mask04{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 3552ms backwards}
+#mask05{animation:wipeDown 196ms cubic-bezier(.33333,0,.66667,1) 7969ms backwards}
+#mask07{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 10326ms backwards}
+#mask08{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 11853ms backwards}
+#mask09{animation:wipeRight 196ms cubic-bezier(.33333,0,.66667,1) 13346ms backwards}
+}
+</style>
+  <rect width="1160" height="959" fill="var(--paper)"/>
+  <rect y="280" width="1160" height="327" fill="var(--middle)"/>
+  <defs><path id="edge0" d="M181 137H398" pathLength="1"/><path id="edge1" d="M462 137H679" pathLength="1"/><path id="edge2" d="M743 137H956" pathLength="1"/><path id="edge3" d="M1020 137H1080Q1125 137 1125 182V292Q1125 334 1083 334H226Q184 334 184 376V418" pathLength="1"/><path id="edge4" d="M154 448H71Q39 448 39 480V617Q39 667 89 667H151" pathLength="1"/><path id="edge5" d="M215 667H548" pathLength="1"/><path id="edge6" d="M612 667H934" pathLength="1"/></defs>
+  <g class="route"><use class="guide" href="#edge0" stroke-width="2.9"/><use class="ink " id="draw0" href="#edge0" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge1" stroke-width="2.9"/><use class="ink " id="draw1" href="#edge1" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge2" stroke-width="2.9"/><use class="ink " id="draw2" href="#edge2" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge3" stroke-width="2.9"/><use class="ink " id="draw3" href="#edge3" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge4" stroke-width="2.9"/><use class="ink " id="draw4" href="#edge4" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge5" stroke-width="2.9"/><use class="ink " id="draw5" href="#edge5" stroke-width="5" stroke-dasharray="1 1.1"/><use class="guide" href="#edge6" stroke-width="2.9"/><use class="ink " id="draw6" href="#edge6" stroke-width="5" stroke-dasharray="1 1.1"/></g>
+  <g class="mapLink extra"><text class="label" x="149" y="62" font-size="24">Duplicate test</text></g>
+<g class="mapLink extra"><text class="label" x="430" y="62" font-size="24">A/B test</text></g>
+<g class="mapLink extra"><text class="label" x="711" y="62" font-size="24">SQL filter</text></g>
+<g class="mapLink extra"><text class="label" x="988" y="62" font-size="24">Call list review</text></g>
+<g class="mapLink"><circle class="outline" cx="149" cy="137" r="32" stroke-width="3"/><g class="num"><text x="149" y="146.8" font-size="28">01</text></g><clipPath id="wipe01"><rect id="mask01" x="117" y="105" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe01)"><circle cx="149" cy="137" r="32"/><text x="149" y="146.8" font-size="28">01</text></g><text class="label" x="149" y="218" font-size="26">Python and tests</text><text class="note" x="149" y="253" font-size="23">Duplicate orders</text></g>
+<g class="mapLink"><circle class="outline" cx="430" cy="137" r="32" stroke-width="3"/><g class="num"><text x="430" y="146.8" font-size="28">02</text></g><clipPath id="wipe02"><rect id="mask02" x="398" y="105" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe02)"><circle cx="430" cy="137" r="32"/><text x="430" y="146.8" font-size="28">02</text></g><text class="label" x="430" y="218" font-size="26">Math for ML</text><text class="note" x="430" y="253" font-size="23">Distances, gradients</text></g>
+<g class="mapLink"><circle class="outline" cx="711" cy="137" r="32" stroke-width="3"/><g class="num"><text x="711" y="146.8" font-size="28">03</text></g><clipPath id="wipe03"><rect id="mask03" x="679" y="105" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe03)"><circle cx="711" cy="137" r="32"/><text x="711" y="146.8" font-size="28">03</text></g><text class="label" x="711" y="218" font-size="26">Training data</text><text class="note" x="711" y="253" font-size="23">SQL and leakage</text></g>
+<g class="mapLink"><circle class="outline" cx="988" cy="137" r="32" stroke-width="3"/><g class="num"><text x="988" y="146.8" font-size="28">04</text></g><clipPath id="wipe04"><rect id="mask04" x="956" y="105" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe04)"><circle cx="988" cy="137" r="32"/><text x="988" y="146.8" font-size="28">04</text></g><text class="label" x="988" y="218" font-size="26">Model selection</text><text class="note" x="988" y="253" font-size="23">Precision at 100</text></g>
+<g class="mapLink mid"><circle class="outline" cx="184" cy="448" r="30" stroke-width="3"/><g class="num"><text x="184" y="457.1" font-size="26">05</text></g><clipPath id="wipe05"><rect id="mask05" x="154" y="418" width="60" height="60"/></clipPath>
+        <g class="solid" clip-path="url(#wipe05)"><circle cx="184" cy="448" r="30"/><text x="184" y="457.1" font-size="26">05</text></g><text class="label" x="184" y="518" font-size="29">Neural nets</text><text class="note" x="184" y="555" font-size="23">PyTorch, 32 digits</text></g>
+<g class="mapLink mid other"><circle class="outline" cx="580" cy="448" r="30" stroke-width="3"/><g class="num"><text x="580" y="457.1" font-size="26">06</text></g><text class="label" x="580" y="518" font-size="29">NLP and RAG</text><text class="note" x="580" y="555" font-size="23">Search and generation</text></g>
+<g class="mapLink mid other"><circle class="outline" cx="976" cy="448" r="30" stroke-width="3"/><g class="num"><text x="976" y="457.1" font-size="26">10</text></g><text class="label" x="976" y="518" font-size="29">Bike rentals</text><text class="note" x="976" y="555" font-size="23">Next-day demand</text></g>
+<g class="mapLink"><circle class="outline" cx="183" cy="667" r="32" stroke-width="3"/><g class="num"><text x="183" y="676.8" font-size="28">07</text></g><clipPath id="wipe07"><rect id="mask07" x="151" y="635" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe07)"><circle cx="183" cy="667" r="32"/><text x="183" y="676.8" font-size="28">07</text></g><text class="label" x="183" y="748" font-size="26">MLOps</text></g>
+<g class="mapLink"><circle class="outline" cx="580" cy="667" r="32" stroke-width="3"/><g class="num"><text x="580" y="676.8" font-size="28">08</text></g><clipPath id="wipe08"><rect id="mask08" x="548" y="635" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe08)"><circle cx="580" cy="667" r="32"/><text x="580" y="676.8" font-size="28">08</text></g><text class="label" x="580" y="748" font-size="26">ML system design</text></g>
+<g class="mapLink"><circle class="outline" cx="966" cy="667" r="32" stroke-width="3"/><g class="num"><text x="966" y="676.8" font-size="28">09</text></g><clipPath id="wipe09"><rect id="mask09" x="934" y="635" width="64" height="64"/></clipPath>
+        <g class="solid" clip-path="url(#wipe09)"><circle cx="966" cy="667" r="32"/><text x="966" y="676.8" font-size="28">09</text></g><text class="label" x="966" y="748" font-size="26">Interviews</text></g>
+<g class="mapLink extra"><text class="label" x="183" y="805" font-size="23">Rollback</text></g>
+<g class="mapLink extra"><text class="label" x="580" y="805" font-size="23">System sketch</text></g>
+<g class="mapLink extra"><text class="label" x="966" y="805" font-size="23">Interview prep</text></g>
+<g class="mapLink extra"><circle class="outline" cx="391" cy="907" r="22" stroke-width="3"/><g class="num"><text x="391" y="913.65" font-size="19">11</text></g><text class="label" x="613" y="915" font-size="24">Books and courses by topic</text></g>
+  </svg>

@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[Русский](README.md) / **English** / [Books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md)
+[Русский](README.md) / **English** / [Books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md) &nbsp; <a href="https://github.com/vincere-mori/ml-engineer-roadmap#top" title="Click Star at the top of the repository"><img src="assets/star.en.svg" height="34" align="middle" alt="Star on GitHub"></a>
 
 </div>
 
@@ -19,17 +19,14 @@ A store can make 100 calls per shift. Who gets a call? Rebuild purchase historie
 
 ## Map
 
-Click a chapter to open it. Pick one branch after chapter 4.
+After chapter 4, pick one topic. This route goes through neural nets. [Choose a route on the map](https://vincere-mori.github.io/ml-engineer-roadmap/en/)
 
-<p align="center">
-<a href="docs/en/01_foundations.md#unittest" title="A duplicate test"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/01-extra.svg"><img src="assets/map/en/01-extra.svg" width="25%" align="top" alt="A duplicate test"></picture></a><a href="docs/en/02_math.md#did-the-discount-work" title="A/B test a discount"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/02-extra.svg"><img src="assets/map/en/02-extra.svg" width="25%" align="top" alt="A/B test a discount"></picture></a><a href="docs/en/03_data.md#try-the-filter-in-sql" title="SQL filter"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/03-extra.svg"><img src="assets/map/en/03-extra.svg" width="25%" align="top" alt="SQL filter"></picture></a><a href="docs/en/review.md" title="Why 54 names changed"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/04-extra.svg"><img src="assets/map/en/04-extra.svg" width="25%" align="top" alt="Why 54 names changed"></picture></a><br>
-<a href="docs/en/01_foundations.md" title="01. Python and tests"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/01.svg"><img src="assets/map/en/01.svg" width="25%" align="top" alt="01. Python and tests"></picture></a><a href="docs/en/02_math.md" title="02. Math for ML"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/02.svg"><img src="assets/map/en/02.svg" width="25%" align="top" alt="02. Math for ML"></picture></a><a href="docs/en/03_data.md" title="03. Training data"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/03.svg"><img src="assets/map/en/03.svg" width="25%" align="top" alt="03. Training data"></picture></a><a href="docs/en/04_classical_ml.md" title="04. Model selection"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/04.svg"><img src="assets/map/en/04.svg" width="25%" align="top" alt="04. Model selection"></picture></a><br>
-<picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/fork.svg"><img src="assets/map/en/fork.svg" width="100%" align="top" alt="Pick a topic"></picture><br>
-<a href="docs/en/05_deep_learning.md" title="05. Neural nets"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/05.svg"><img src="assets/map/en/05.svg" width="33.33%" align="top" alt="05. Neural nets"></picture></a><a href="docs/en/06_modern_ai.md" title="06. NLP and RAG"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/06.svg"><img src="assets/map/en/06.svg" width="33.33%" align="top" alt="06. NLP and RAG"></picture></a><a href="docs/en/10_projects.md" title="10. Bike rentals"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/10.svg"><img src="assets/map/en/10.svg" width="33.33%" align="top" alt="10. Bike rentals"></picture></a><br>
-<a href="docs/en/07_mlops.md" title="07. MLOps"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/07.svg"><img src="assets/map/en/07.svg" width="33.33%" align="top" alt="07. MLOps"></picture></a><a href="docs/en/08_system_design.md" title="08. System design"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/08.svg"><img src="assets/map/en/08.svg" width="33.33%" align="top" alt="08. System design"></picture></a><a href="docs/en/09_career.md" title="09. Interviews"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/09.svg"><img src="assets/map/en/09.svg" width="33.33%" align="top" alt="09. Interviews"></picture></a><br>
-<a href="docs/en/07_mlops.md#try-a-release-and-a-rollback" title="Roll back a release"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/07-extra.svg"><img src="assets/map/en/07-extra.svg" width="33.33%" align="top" alt="Roll back a release"></picture></a><a href="docs/en/08_system_design.md#sketch-the-system-on-one-page" title="Sketch the system"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/08-extra.svg"><img src="assets/map/en/08-extra.svg" width="33.33%" align="top" alt="Sketch the system"></picture></a><a href="interview/questions.md" title="Interview questions"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/09-extra.svg"><img src="assets/map/en/09-extra.svg" width="33.33%" align="top" alt="Interview questions"></picture></a><br>
-<a href="docs/en/11_resources.md" title="11. Books and courses"><picture><source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map/en/mobile/11.svg"><img src="assets/map/en/11.svg" width="100%" align="top" alt="11. Books and courses"></picture></a>
-</p>
+<a href="https://vincere-mori.github.io/ml-engineer-roadmap/en/" title="Choose a route on the map">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/map-mobile.en.svg">
+    <img src="assets/map.en.svg" width="100%" alt="ML Engineer. Pick one of chapters 5, 6 or 10, then go to chapter 7.">
+  </picture>
+</a>
 
 <details>
 <summary><strong>Three paths from model selection to MLOps</strong></summary>
@@ -62,7 +59,5 @@ Digit notebook / **[Colab](https://colab.research.google.com/github/vincere-mori
 </details>
 
 ---
-
-[![Stars](https://img.shields.io/github/stars/vincere-mori/ml-engineer-roadmap?style=social)](https://github.com/vincere-mori/ml-engineer-roadmap/stargazers) If this helped, leave a star
 
 [AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md) / [Contribute](CONTRIBUTING.en.md) / [CC BY-SA 4.0](LICENSE)

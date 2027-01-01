@@ -1,80 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="744" viewBox="0 0 480 744" role="img" aria-labelledby="title desc">
-  <title id="title">ML Engineer / карта глав</title>
-  <desc id="desc">После главы 4 выбери 5, 6 или 10. Продолжи с главы 7. Глава 11 пригодится на любом этапе.</desc>
-  <rect width="480" height="744" rx="8" fill="#f4eedf"/>
-  <g font-family="Arial,Helvetica,sans-serif">
-    <rect x="0" y="193" width="480" height="238" rx="0" fill="#eae0cd"/>
-    <path d="M0 193h480M0 431h480" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M419 108H449q18 0 18 18v85q0 17 -17 17H365" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="240" y="235" font-size="21" font-weight="bold" fill="#9e2f19" text-anchor="middle">Выбери одну тему</text>
-    <path d="M461 177.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M240 250v18 M80 307v-21q0 -18 18 -18H382q18 0 18 18v21" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M240 268v39" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M400 307H449q18 0 18 18V389q0 20 -20 20H33q-20 0 -20 20" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M80 307H31q-18 0 -18 18V468q0 22 22 22H80" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M240 307H178q-14 0 -14 14v72q0 16 -16 16" fill="none" stroke="#544539" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M7 435.0l6 6l6 -6" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="80" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="80" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">05</text>
-    <text x="80" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Нейросети</text>
-    <circle cx="240" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="240" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">06</text>
-    <text x="240" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">NLP и RAG</text>
-    <circle cx="400" cy="307" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="400" y="314" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">10</text>
-    <text x="400" y="367" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Велопрокат</text>
-    <path d="M60 108H420" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M60 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="60" cy="55" r="5" fill="#9e2f19"/>
-    <text x="60" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">Дубли</text>
-    <circle cx="60" cy="108" r="22" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="60" y="115" font-size="19" font-weight="bold" fill="#f4eedf" text-anchor="middle">01</text>
-    <text x="60" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Python</text>
-    <path d="M116 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M180 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="180" cy="55" r="5" fill="#9e2f19"/>
-    <text x="180" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">A/B-тест</text>
-    <circle cx="180" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="180" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">02</text>
-    <text x="180" y="169" font-size="18" font-weight="bold" fill="#26211e" text-anchor="middle">Математика</text>
-    <path d="M236 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M300 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="300" cy="55" r="5" fill="#9e2f19"/>
-    <text x="300" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">SQL</text>
-    <circle cx="300" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="300" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">03</text>
-    <text x="300" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Данные</text>
-    <path d="M356 102l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M420 87V55" fill="none" stroke="#9e2f19" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="420" cy="55" r="5" fill="#9e2f19"/>
-    <text x="420" y="35" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">Звонки</text>
-    <circle cx="420" cy="108" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="420" y="115" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">04</text>
-    <text x="420" y="169" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Модели</text>
-    <path d="M80 490H400" fill="none" stroke="#544539" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M93 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H80" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="80" cy="582" r="5" fill="#9e2f19"/>
-    <text x="80" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Откат</text>
-    <circle cx="80" cy="490" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="80" y="497" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">07</text>
-    <text x="80" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">MLOps</text>
-    <path d="M156 484l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M253 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H240" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="240" cy="582" r="5" fill="#9e2f19"/>
-    <text x="240" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Схема</text>
-    <circle cx="240" cy="490" r="22" fill="#f4eedf" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="240" y="497" font-size="19" font-weight="bold" fill="#9e2f19" text-anchor="middle">08</text>
-    <text x="240" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">ML-система</text>
-    <path d="M316 484l6 6l-6 6" fill="none" stroke="#544539" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M413 507q7 8 23 8h20q16 0 16 16v35q0 16 -16 16H400" fill="none" stroke="#9e2f19" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 8"/>
-    <circle cx="400" cy="582" r="5" fill="#9e2f19"/>
-    <text x="400" y="616" font-size="20" font-weight="bold" fill="#9e2f19" text-anchor="middle">Вопросы</text>
-    <circle cx="400" cy="490" r="22" fill="#9e2f19" stroke="#9e2f19" stroke-width="2.09"/>
-    <text x="400" y="497" font-size="19" font-weight="bold" fill="#f4eedf" text-anchor="middle">09</text>
-    <text x="400" y="551" font-size="20" font-weight="bold" fill="#26211e" text-anchor="middle">Интервью</text>
-    <path d="M18 653H462" fill="none" stroke="#cdc1af" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-    <circle cx="131" cy="698" r="20" fill="#f4eedf" stroke="#9e2f19" stroke-width="1.9"/>
-    <text x="131" y="704" font-size="17" font-weight="bold" fill="#9e2f19" text-anchor="middle">11</text>
-    <text x="167" y="705" font-size="22" font-weight="bold" fill="#9e2f19" text-anchor="start">Книги и курсы</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 744" role="img" aria-label="ML Engineer. Главы и задания" width="480" height="744"><style>
+svg{font-family:Arial,Helvetica,sans-serif;--ink:#302921;--paper:#f6f0e4;--middle:#eee5d3;--guide:#bfb29d;--accent:#962f18;--dim:#665746;--tool:#962f18;--muted:#786c5f;}
+.route { fill: none; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.route .guide { stroke: var(--guide); }
+.route .ink { stroke: var(--accent); }
+.route .tools { stroke: var(--tool); }
+.mapLink { outline: none; fill: var(--ink); --color: var(--accent); }
+.mapLink.tools { --color: var(--tool); }
+.mapLink.other { --color: var(--muted); fill: var(--dim); }
+.mapLink text { pointer-events: none; text-anchor: middle; }
+.mapLink .num { fill: var(--color); font-weight: bold; }
+.mapLink .label { font-weight: 600; }
+.mapLink.extra .label { font-weight: normal; fill: var(--color); }
+.mapLink .note { fill: var(--dim); }
+.mapLink .outline { fill: var(--paper); stroke: var(--color); }
+.mapLink.mid .outline { fill: var(--middle); }
+.mapLink .solid { fill: var(--color); pointer-events: none; }
+.mapLink .solid text { font-weight: bold; fill: rgb(255, 255, 255); }
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes trace0{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}19.5597%{stroke-dashoffset:0.878421}80.4403%{stroke-dashoffset:0.121579;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw0{animation:trace0 675ms linear 425ms backwards}
+@keyframes trace1{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}19.5597%{stroke-dashoffset:0.878421}80.4403%{stroke-dashoffset:0.121579;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw1{animation:trace1 675ms linear 1498ms backwards}
+@keyframes trace2{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}19.5597%{stroke-dashoffset:0.878421}80.4403%{stroke-dashoffset:0.121579;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw2{animation:trace2 675ms linear 2571ms backwards}
+@keyframes trace3{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}3.15154%{stroke-dashoffset:0.98373}96.84846%{stroke-dashoffset:0.01627;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw3{animation:trace3 4188ms linear 3644ms backwards}
+@keyframes trace4{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}6.68574%{stroke-dashoffset:0.964176}93.31426%{stroke-dashoffset:0.035824;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw4{animation:trace4 1974ms linear 8810ms backwards}
+@keyframes trace5{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}13.74182%{stroke-dashoffset:0.920345}86.25818%{stroke-dashoffset:0.079655;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw5{animation:trace5 961ms linear 11182ms backwards}
+@keyframes trace6{from{opacity:0;stroke-dashoffset:1;animation-timing-function:cubic-bezier(.33333,0,.66667,.33333)}0.1%{opacity:1}13.74182%{stroke-dashoffset:0.920345}86.25818%{stroke-dashoffset:0.079655;animation-timing-function:cubic-bezier(.33333,.66667,.66667,1)}to{stroke-dashoffset:0}}
+#draw6{animation:trace6 961ms linear 12541ms backwards}
+@keyframes wipeRight{from{width:0}}@keyframes wipeDown{from{height:0}}
+#mask01{animation:wipeRight 195ms cubic-bezier(.33333,0,.66667,1) 0ms backwards}
+#mask02{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 1100ms backwards}
+#mask03{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 2173ms backwards}
+#mask04{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 3246ms backwards}
+#mask05{animation:wipeDown 218ms cubic-bezier(.33333,0,.66667,1) 7832ms backwards}
+#mask07{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 10784ms backwards}
+#mask08{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 12143ms backwards}
+#mask09{animation:wipeRight 218ms cubic-bezier(.33333,0,.66667,1) 13501ms backwards}
+}
+</style>
+  <rect width="480" height="744" fill="var(--paper)"/>
+  <rect y="193" width="480" height="238" fill="var(--middle)"/>
+  <defs><path id="edge0" d="M82 108H158" pathLength="1"/><path id="edge1" d="M202 108H278" pathLength="1"/><path id="edge2" d="M322 108H398" pathLength="1"/><path id="edge3" d="M442 108H449Q467 108 467 126V217Q467 236 448 236H99Q80 236 80 255V285" pathLength="1"/><path id="edge4" d="M58 307H31Q13 307 13 325V468Q13 490 35 490H58" pathLength="1"/><path id="edge5" d="M102 490H218" pathLength="1"/><path id="edge6" d="M262 490H378" pathLength="1"/></defs>
+  <g class="route"><use class="guide" href="#edge0" stroke-width="2"/><use class="ink " id="draw0" href="#edge0" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge1" stroke-width="2"/><use class="ink " id="draw1" href="#edge1" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge2" stroke-width="2"/><use class="ink " id="draw2" href="#edge2" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge3" stroke-width="2"/><use class="ink " id="draw3" href="#edge3" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge4" stroke-width="2"/><use class="ink " id="draw4" href="#edge4" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge5" stroke-width="2"/><use class="ink " id="draw5" href="#edge5" stroke-width="3.6" stroke-dasharray="1 1.1"/><use class="guide" href="#edge6" stroke-width="2"/><use class="ink " id="draw6" href="#edge6" stroke-width="3.6" stroke-dasharray="1 1.1"/></g>
+  <g class="mapLink extra"><text class="label" x="60" y="47" font-size="19">Дубли</text></g>
+<g class="mapLink extra"><text class="label" x="180" y="47" font-size="19">A/B-тест</text></g>
+<g class="mapLink extra"><text class="label" x="300" y="47" font-size="19">SQL</text></g>
+<g class="mapLink extra"><text class="label" x="420" y="47" font-size="19">Звонки</text></g>
+<g class="mapLink"><circle class="outline" cx="60" cy="108" r="22" stroke-width="2.3"/><g class="num"><text x="60" y="114.65" font-size="19">01</text></g><clipPath id="wipe01"><rect id="mask01" x="38" y="86" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe01)"><circle cx="60" cy="108" r="22"/><text x="60" y="114.65" font-size="19">01</text></g><text class="label" x="60" y="168" font-size="20">Python</text></g>
+<g class="mapLink"><circle class="outline" cx="180" cy="108" r="22" stroke-width="2.3"/><g class="num"><text x="180" y="114.65" font-size="19">02</text></g><clipPath id="wipe02"><rect id="mask02" x="158" y="86" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe02)"><circle cx="180" cy="108" r="22"/><text x="180" y="114.65" font-size="19">02</text></g><text class="label" x="180" y="168" font-size="18">Математика</text></g>
+<g class="mapLink"><circle class="outline" cx="300" cy="108" r="22" stroke-width="2.3"/><g class="num"><text x="300" y="114.65" font-size="19">03</text></g><clipPath id="wipe03"><rect id="mask03" x="278" y="86" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe03)"><circle cx="300" cy="108" r="22"/><text x="300" y="114.65" font-size="19">03</text></g><text class="label" x="300" y="168" font-size="20">Данные</text></g>
+<g class="mapLink"><circle class="outline" cx="420" cy="108" r="22" stroke-width="2.3"/><g class="num"><text x="420" y="114.65" font-size="19">04</text></g><clipPath id="wipe04"><rect id="mask04" x="398" y="86" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe04)"><circle cx="420" cy="108" r="22"/><text x="420" y="114.65" font-size="19">04</text></g><text class="label" x="420" y="168" font-size="20">Модели</text></g>
+<g class="mapLink mid"><circle class="outline" cx="80" cy="307" r="22" stroke-width="2.3"/><g class="num"><text x="80" y="313.65" font-size="19">05</text></g><clipPath id="wipe05"><rect id="mask05" x="58" y="285" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe05)"><circle cx="80" cy="307" r="22"/><text x="80" y="313.65" font-size="19">05</text></g><text class="label" x="80" y="367" font-size="20">Нейросети</text></g>
+<g class="mapLink mid other"><circle class="outline" cx="240" cy="307" r="22" stroke-width="2.3"/><g class="num"><text x="240" y="313.65" font-size="19">06</text></g><text class="label" x="240" y="367" font-size="20">NLP и RAG</text></g>
+<g class="mapLink mid other"><circle class="outline" cx="400" cy="307" r="22" stroke-width="2.3"/><g class="num"><text x="400" y="313.65" font-size="19">10</text></g><text class="label" x="400" y="367" font-size="20">Велопрокат</text></g>
+<g class="mapLink"><circle class="outline" cx="80" cy="490" r="22" stroke-width="2.3"/><g class="num"><text x="80" y="496.65" font-size="19">07</text></g><clipPath id="wipe07"><rect id="mask07" x="58" y="468" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe07)"><circle cx="80" cy="490" r="22"/><text x="80" y="496.65" font-size="19">07</text></g><text class="label" x="80" y="550" font-size="20">MLOps</text></g>
+<g class="mapLink"><circle class="outline" cx="240" cy="490" r="22" stroke-width="2.3"/><g class="num"><text x="240" y="496.65" font-size="19">08</text></g><clipPath id="wipe08"><rect id="mask08" x="218" y="468" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe08)"><circle cx="240" cy="490" r="22"/><text x="240" y="496.65" font-size="19">08</text></g><text class="label" x="240" y="550" font-size="20">ML-система</text></g>
+<g class="mapLink"><circle class="outline" cx="400" cy="490" r="22" stroke-width="2.3"/><g class="num"><text x="400" y="496.65" font-size="19">09</text></g><clipPath id="wipe09"><rect id="mask09" x="378" y="468" width="44" height="44"/></clipPath>
+        <g class="solid" clip-path="url(#wipe09)"><circle cx="400" cy="490" r="22"/><text x="400" y="496.65" font-size="19">09</text></g><text class="label" x="400" y="550" font-size="20">Интервью</text></g>
+<g class="mapLink extra"><text class="label" x="80" y="619" font-size="20">Откат</text></g>
+<g class="mapLink extra"><text class="label" x="240" y="619" font-size="20">Схема</text></g>
+<g class="mapLink extra"><text class="label" x="400" y="619" font-size="20">Вопросы</text></g>
+<g class="mapLink extra"><circle class="outline" cx="131" cy="698" r="20" stroke-width="2.3"/><g class="num"><text x="131" y="704.65" font-size="19">11</text></g><text class="label" x="267" y="705" font-size="22">Книги и курсы</text></g>
+  </svg>
