@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+<title id="title">Latest training snapshot</title>
+<desc id="desc">Allow 30 days of observation and two days for delivery. Use day 98 for the day 130 shift and day 148 for day 180.</desc>
+<style>
+.slice0{transform:translate(-704px,0px) rotate(0deg)}
+.result0{opacity:1}
+.bar0{transform:scaleX(1)}
+.slice1{transform:translate(-704px,0px) rotate(0deg)}
+.result1{opacity:1}
+.bar1{transform:scaleX(1)}
+@media (prefers-reduced-motion:no-preference){
+.slice0{animation:k-slice0 8.2s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-slice0{
+0%{transform:translate(0px,0px) rotate(0deg)}
+12%{transform:translate(0px,0px) rotate(0deg)}
+28%{transform:translate(-704px,0px) rotate(0deg)}
+89%{transform:translate(-704px,0px) rotate(0deg)}
+100%{transform:translate(0px,0px) rotate(0deg)}
+}
+.result0{animation:k-result0 8.2s linear infinite}
+@keyframes k-result0{
+0%{opacity:0}
+28%{opacity:0}
+32%{opacity:1}
+84%{opacity:1}
+89%{opacity:0}
+100%{opacity:0}
+}
+.bar0{animation:k-bar0 8.2s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-bar0{
+0%{transform:scaleX(0)}
+12%{transform:scaleX(0)}
+28%{transform:scaleX(1)}
+89%{transform:scaleX(1)}
+100%{transform:scaleX(0)}
+}
+.slice1{animation:k-slice1 8.2s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-slice1{
+0%{transform:translate(0px,0px) rotate(0deg)}
+43%{transform:translate(0px,0px) rotate(0deg)}
+59%{transform:translate(-704px,0px) rotate(0deg)}
+89%{transform:translate(-704px,0px) rotate(0deg)}
+100%{transform:translate(0px,0px) rotate(0deg)}
+}
+.result1{animation:k-result1 8.2s linear infinite}
+@keyframes k-result1{
+0%{opacity:0}
+59%{opacity:0}
+63%{opacity:1}
+84%{opacity:1}
+89%{opacity:0}
+100%{opacity:0}
+}
+.bar1{animation:k-bar1 8.2s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-bar1{
+0%{transform:scaleX(0)}
+43%{transform:scaleX(0)}
+59%{transform:scaleX(1)}
+89%{transform:scaleX(1)}
+100%{transform:scaleX(0)}
+}
+}
+</style>
+<rect x="0" y="0" width="960" height="380" fill="#f7f1e3"/>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="34" y="53" font-size="31" font-weight="Georgia,Times New Roman,serif" fill="#116457" text-anchor="600">Snapshot</text>
+<text x="407" y="53" font-size="30" fill="#342c21" text-anchor="middle">30 days of observation</text>
+<text x="741" y="53" font-size="27" fill="#aa391b" text-anchor="middle">+ 2 days</text>
+<text x="928" y="53" font-size="30" font-weight="600" fill="#342c21" text-anchor="end" font-family="Georgia,Times New Roman,serif">Shift</text>
+<g transform="translate(0 95)"><g transform="translate(752 0)"><g class="bar0">
+<rect x="-704" y="0" width="704" height="40" fill="#a6c8b6"/>
+</g></g>
+<rect x="752" y="0" width="47" height="40" fill="#f5b68b"/>
+<path d="M48.00 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M71.47 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M94.94 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M118.41 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M141.88 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M165.35 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M188.82 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M212.29 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M235.76 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M259.23 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M282.70 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M306.17 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M329.64 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M353.11 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M376.58 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M400.05 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M423.52 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M446.99 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M470.46 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M493.93 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M517.40 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M540.87 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M564.34 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M587.81 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M611.28 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M634.75 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M658.22 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M681.69 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M705.16 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M728.63 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M752.10 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M775.57 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M799.04 40v6" stroke="#685642" stroke-width="1.6" fill="none" />
+<path d="M799 -24V60" stroke="#342c21" stroke-width="3" fill="none" />
+<path d="M752 0V52" stroke="#685642" stroke-width="2" fill="none" />
+<text x="815" y="34" font-size="43" font-weight="Georgia,Times New Roman,serif" fill="#342c21" text-anchor="700">130</text>
+<text x="752" y="84" font-size="27" fill="#685642" text-anchor="middle">128</text>
+<g class="slice0">
+<path d="M752 -19V58" stroke="#116457" stroke-width="3" fill="none" /><path d="M741 -18h22l-11 18Z" fill="#116457"/>
+</g>
+<g class="result0">
+<text x="48" y="91" font-size="37" font-weight="700" fill="#116457" text-anchor="middle" font-family="Georgia,Times New Roman,serif">98</text><text x="401" y="88" font-size="29" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">130 - 30 - 2 = 98</text>
+</g></g>
+<g transform="translate(0 244)"><g transform="translate(752 0)"><g class="bar1">
+<rect x="-704" y="0" width="704" height="40" fill="#a6c8b6"/>
+</g></g>
+<rect x="752" y="0" width="47" height="40" fill="#f5b68b"/>
+<path d="M48.00 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M71.47 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M94.94 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M118.41 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M141.88 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M165.35 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M188.82 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M212.29 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M235.76 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M259.23 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M282.70 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M306.17 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M329.64 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M353.11 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M376.58 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M400.05 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M423.52 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M446.99 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M470.46 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M493.93 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M517.40 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M540.87 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M564.34 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M587.81 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M611.28 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M634.75 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M658.22 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M681.69 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M705.16 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M728.63 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M752.10 40v13" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M775.57 40v6" stroke="#685642" stroke-width="1.6" fill="none" /><path d="M799.04 40v6" stroke="#685642" stroke-width="1.6" fill="none" />
+<path d="M799 -24V60" stroke="#342c21" stroke-width="3" fill="none" />
+<path d="M752 0V52" stroke="#685642" stroke-width="2" fill="none" />
+<text x="815" y="34" font-size="43" font-weight="Georgia,Times New Roman,serif" fill="#342c21" text-anchor="700">180</text>
+<text x="752" y="84" font-size="27" fill="#685642" text-anchor="middle">178</text>
+<g class="slice1">
+<path d="M752 -19V58" stroke="#116457" stroke-width="3" fill="none" /><path d="M741 -18h22l-11 18Z" fill="#116457"/>
+</g>
+<g class="result1">
+<text x="48" y="91" font-size="37" font-weight="700" fill="#116457" text-anchor="middle" font-family="Georgia,Times New Roman,serif">148</text><text x="401" y="88" font-size="29" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">180 - 30 - 2 = 148</text>
+</g></g>
+</g>
+</svg>

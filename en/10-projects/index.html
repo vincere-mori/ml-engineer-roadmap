@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A portfolio project | ML Engineer Roadmap</title>
+<meta name="description" content="Forecast tomorrow’s bike rentals. Compare your model with a simple rule and find the days it gets wrong.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/10-projects/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/10-projects/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/10-projects/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A portfolio project | ML Engineer Roadmap">
+<meta property="og:description" content="Forecast tomorrow’s bike rentals. Compare your model with a simple rule and find the days it gets wrong.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/10-projects/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/10-projects/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/10_projects.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/10-projects/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/" aria-current="page"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 10 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/" aria-current="page"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>A portfolio project</h1><a class="jump" href="#forecast-the-next-day"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Predict tomorrow's bike rentals</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>A bike rental operator wants tomorrow's trip count by the end of today. A simple forecast for next Monday is the number of rides last Monday. Before training a model, find out how often that rule gets you into trouble.</p>
+<h2 id="forecast-the-next-day">Forecast the next day</h2>
+<p>Open a fresh <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab notebook</a> or use Python with pandas. This first cell reads <code>day.csv</code> directly from the <a href="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset" target="_blank" rel="noopener">UCI Bike Sharing dataset</a>. It contains 731 daily observations from Washington, D.C., in 2011 and 2012.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>from urllib.request import urlopen
+from zipfile import ZipFile
+from io import BytesIO
+import pandas as pd
+
+url = &quot;https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip&quot;
+with urlopen(url, timeout=30) as response:
+    archive = ZipFile(BytesIO(response.read()))
+
+with archive.open(&quot;day.csv&quot;) as file:
+    rides = pd.read_csv(file, parse_dates=[&quot;dteday&quot;])
+
+rides = rides.set_index(&quot;dteday&quot;).sort_index()</code></pre></div>
+<p>The <code>cnt</code> column holds daily rides. To predict tomorrow, would you use today’s count or the count from the same weekday last week? Make a guess before you run the comparison.</p>
+<p>For each rule, calculate the mean absolute error (MAE) over November and December 2012. Find the three biggest misses for the weekly rule. Keep October available for the first days of November.</p>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Use <code>asfreq("D")</code> so a missing Wednesday won’t throw off a seven-row shift. Apply <code>shift</code> to the whole series before selecting the evaluation dates.</p>
+</details>
+
+<details>
+<summary><strong>Check the two forecasts</strong></summary>
+
+
+<p>Each forecast covers 61 days. Yesterday’s count gives an MAE of <strong>783.5 rides</strong>. Last week’s gives <strong>1,486.7</strong>. If you have fewer days, check when you selected November and December.</p>
+</details>
+
+<details>
+<summary><strong>See the pandas calculation</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>daily = rides[&quot;cnt&quot;].asfreq(&quot;D&quot;)
+for lag in (1, 7):
+    forecast = daily.shift(lag)
+    errors = (daily - forecast).abs().loc[&quot;2012-11-01&quot;:&quot;2012-12-31&quot;]
+    print(lag, errors.count(), round(errors.mean(), 1))
+    if lag == 7:
+        print(errors.nlargest(3))</code></pre></div>
+</details>
+
+<h2 id="what-happened-on-november-5">What happened on November 5?</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Monday</th>
+<th style="text-align: right;">Rides</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>October 22</td>
+<td style="text-align: right;">7,058</td>
+</tr>
+<tr>
+<td>October 29</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>November 5</td>
+<td style="text-align: right;">5,259</td>
+</tr>
+<tr>
+<td>November 12</td>
+<td style="text-align: right;">6,269</td>
+</tr>
+</tbody>
+</table></div>
+<p>Can you recover the November 5 error from these four rows? Which day’s news would you check first?</p>
+<details>
+<summary><strong>Investigate that Monday</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/bikes.en.svg" alt="The November 5 forecast repeats the 22 trips on October 29. There were 5,259 trips, an error of 5,237." /></p>
+<p>The weekly rule predicted just 22 trips for November 5. A week earlier, <a href="https://www.arlnow.com/2012/10/31/bikeshare-fares-well-but-cyclists-cautioned-of-hazards/" target="_blank" rel="noopener">Capital Bikeshare had suspended service during Hurricane Sandy</a>. Repeating that unusually quiet Monday cost the forecast 5,237 rides in a single day.</p>
+</details>
+
+<p>Try the median of several previous Mondays. The November error gave you that idea, so test it on other periods before drawing a conclusion.</p>
+<h2 id="add-a-model">Add a model</h2>
+<p>Start with day of week, month and a holiday flag. For a forecast indexed by the day you're predicting, use <code>daily.shift(1)</code> for the last known count and <code>daily.shift(1).rolling(7).mean()</code> for the trailing average.</p>
+<p>Two columns are particularly tempting. For the day you're predicting, <code>casual</code> and <code>registered</code> add up to the answer. Leave them out. The recorded weather also comes from the future. Use archived forecasts available the previous evening or start with calendar features and ride history alone.</p>
+<p>Use <a href="https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html" target="_blank" rel="noopener">successive time windows</a>, training on earlier dates each time. Publish a small table of monthly errors and a chart of the forecasts against actual rides. The four Mondays would make a useful caption. Keep a <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md" target="_blank" rel="noopener">record of your experiments</a>.</p>
+<details>
+<summary><strong>Four other projects to try</strong></summary>
+
+
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Project</th>
+<th>First comparison</th>
+<th>Cases to inspect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://grouplens.org/datasets/movielens/latest/" target="_blank" rel="noopener">MovieLens</a> recommendations</td>
+<td>Popular films from the previous period</td>
+<td>Users with two ratings</td>
+</tr>
+<tr>
+<td><a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener">Online Retail</a> repeat purchases</td>
+<td>Days since last order</td>
+<td>Returns and cancellations</td>
+</tr>
+<tr>
+<td><a href="https://github.com/clinc/oos-eval" target="_blank" rel="noopener">CLINC150</a> support routing</td>
+<td>TF-IDF and a linear classifier</td>
+<td>Unknown topics</td>
+</tr>
+<tr>
+<td>Documentation search</td>
+<td>Word overlap with page titles</td>
+<td>Old pages and version numbers</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+
+<details>
+<summary><strong>Code review</strong> / Is the forecast ready for the rental team?</summary>
+
+
+<p>Choose three non-overlapping 28-day windows. Each evening, predict the next day using only what you knew that evening. Freeze the model selection rule before the last window.</p>
+<p>For each window, compare model MAE and the weekly baseline on the same dates. Remove tomorrow's actual weather. If the gain disappears, look for archived weather forecasts with issue times. Document the worst week and what the rental team should do when a file is late.</p>
+</details>
+
+<p><a href="../../en/11-resources/">Books and courses</a></p></div>
+<div class="navEnd"><a class="prevLink" href="../../en/04-classical-ml/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Choose another topic</a><a class="nextLink" href="../../en/07-mlops/">Chapter 7. Shipping a model<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/10_projects.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#forecast-the-next-day"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Forecast the next day</a>
+<a href="#what-happened-on-november-5"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>What happened on November 5?</a>
+<a href="#add-a-model"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Add a model</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/" aria-current="page"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running a model again | ML Engineer Roadmap</title>
+<meta name="description" content="Reproduce a churn prediction, plan a scheduled run and decide when to roll back a model.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/07-mlops/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/07-mlops/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/07-mlops/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Running a model again | ML Engineer Roadmap">
+<meta property="og:description" content="Reproduce a churn prediction, plan a scheduled run and decide when to roll back a model.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/07-mlops/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/07-mlops/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/07-mlops/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/" aria-current="page"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 7 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/" aria-current="page"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>Running a model again</h1><a class="jump" href="#a-clean-run"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Reproduce the churn scores in a clean environment</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Imagine a teammate has to run your forecast tomorrow morning. They can read the repository, but they can't see the packages on your laptop or the cells you ran out of order. Try following your own instructions in a clean environment.</p>
+<h2 id="a-clean-run">A clean run</h2>
+<p>Use <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.en.md#2-churn-prediction" target="_blank" rel="noopener">the churn lab</a>. If you need a copy, follow <a href="../../en/03-data/#run-the-store-example">the setup commands</a>. From the repository root, run <code>python lab/churn.py</code> once and keep the output.</p>
+<p>Create a fresh environment using Python 3.10 or later. Choose a different directory name if <code>.venv-check</code> already exists.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python -m venv .venv-check</code></pre></div>
+<p>Call the interpreter directly. No activation step is needed.</p>
+<p><strong>Windows PowerShell</strong></p>
+<div class="codebox"><div class="codehead">PowerShell<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="powershell"><code>.\.venv-check\Scripts\python.exe lab\churn.py</code></pre></div>
+<p><strong>macOS and Linux</strong></p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>.venv-check/bin/python lab/churn.py</code></pre></div>
+<p>For day 180, record the customer count and both precision scores in each run. If all three match, can you guarantee the operators would call the same people?</p>
+<details>
+<summary><strong>Check both runs</strong></summary>
+
+
+<p>Both runs should show 1,769 customers, 70% for <code>recency</code> and 67% for <code>learned</code>. This example uses only the standard library.</p>
+<p>Two different lists can score 70%. In <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">precision_at_k</a>, print <code>top</code> after sorting and compare the IDs across runs. When scores tie, the smaller ID comes first. Record that rule alongside the model.</p>
+</details>
+
+<h2 id="retraining-before-each-shift">Retraining before each shift</h2>
+<p>Until now the model trained on day 90. The store wants to retrain before every shift. Compare that policy with recency on days 130 and 180, with 100 calls per shift.</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=backtest-task" target="_blank" rel="noopener">Solve in Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">molab</a> / exercise 6 <code>backtest</code></p>
+<details>
+<summary><strong>Implement <code>backtest</code> and run the tests</strong></summary>
+
+
+<p>Implement <code>backtest(orders, day, k, as_of)</code>. Reuse the <a href="../../en/03-data/#the-same-order-arrived-twice">snapshot from chapter 3</a> and the <a href="../../en/04-classical-ml/#a-call-list-with-opt-outs">call list from chapter 4</a>. Orders arrive up to two days late.</p>
+<ol type="1">
+<li>Training takes 90 days of history, 30 days for outcomes and two days for late arrivals. Find the latest training cutoff available at the start of <code>day</code>. Raise <code>ValueError</code> if <code>day &lt; 122</code> or <code>as_of &lt; day + 32</code>.</li>
+<li>Train with <code>fit</code> at that cutoff. Label training rows with <code>churned</code> using only orders received before <code>day</code>. Rank customers on the morning of the shift. Use <code>shortlist</code> with no exclusions for the model. For the baseline, sort by decreasing age, then increasing ID.</li>
+<li>Evaluate using orders received before <code>as_of</code>. Return <code>(baseline_hits, model_hits, customers_only_on_model_list)</code> as three counts. A hit means the customer made no purchase in the next 30 days.</li>
+</ol>
+<p>To <a href="../../en/notebooks/#coding-exercises">work locally</a>, edit <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a> and run this from the project root.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/check_practice.py Backtest</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>On day 130 the latest training cutoff is day 98. Rebuild features as of that morning. Orders arriving later can inform the labels but must stay out of those features.</p>
+</details>
+
+<details>
+<summary><strong>Check the code and interpret the result</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/windows.en.svg" alt="Allow 30 days of observation and two days for delivery. Use day 98 for the day 130 shift and day 148 for day 180." /></p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>def backtest(orders, day, k, as_of):
+    if day &lt; 122 or as_of &lt; day + 32:
+        raise ValueError(day)
+
+    train_day = day - 32
+    known = [o for o in orders if o.received &lt; day]
+    train = snapshot(known, train_day)
+    risk = fit(train, churned(known, train_day, train))
+
+    rows = snapshot(known, day)
+    model = set(shortlist(rows, risk, set(), k))
+    baseline = set(sorted(rows, key=lambda u: (-rows[u][0], u))[:k])
+
+    observed = [o for o in orders if o.received &lt; as_of]
+    lost = churned(observed, day, rows)
+    return len(baseline &amp; lost), len(model &amp; lost), len(model - baseline)</code></pre></div>
+<p>With <code>make_orders()</code> and <code>as_of=212</code> the results are <code>(64, 69, 39)</code> and <code>(70, 56, 59)</code>. The model trails recency by 14 hits on the second date. The <a href="../../en/04-classical-ml/">earlier experiment</a> used both a different training date and a different tie-breaker. How would you isolate the effect of retraining?</p>
+</details>
+
+</details>
+
+<h2 id="what-to-save">What to save</h2>
+<p>Keep plots and error analysis in the notebook. Put feature calculations in one module shared by training and prediction. For a larger example, see the <a href="https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/05-deployment" target="_blank" rel="noopener">deployment chapter of ML Zoomcamp</a>.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Keep</th>
+<th>Why you might need it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prediction date and input snapshot</td>
+<td>Orders may be corrected after the run</td>
+</tr>
+<tr>
+<td>Code revision, settings and dependencies</td>
+<td>Find out what changed between runs</td>
+</tr>
+<tr>
+<td>Fitted transformations and model weights</td>
+<td>Apply the same encoding and scaling</td>
+</tr>
+<tr>
+<td>Customer ID, score and rank</td>
+<td>Explain who made the call list</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="try-a-release-and-a-rollback">Try a release and a rollback</h2>
+<p>Run the candidate in parallel while operators keep using the old list. Compare overlaps, missing features, runtime and the number of eligible customers. Stop delivery if the inputs are incomplete. Rolling back a model won't bring back a missing file.</p>
+<p>Restore the previous model with its transformations, then repeat one prediction. Track input freshness immediately. Check actual churn 30 days later, once the outcome is known.</p>
+<details>
+<summary><strong>Further reading</strong></summary>
+
+
+<ul>
+<li><a href="https://mlflow.org/docs/latest/ml/model-registry/" target="_blank" rel="noopener">MLflow registry</a></li>
+<li><a href="https://madewithml.com/" target="_blank" rel="noopener">Made With ML</a></li>
+<li><a href="https://github.com/DataTalksClub/mlops-zoomcamp" target="_blank" rel="noopener">MLOps Zoomcamp</a></li>
+<li><a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener">Monitoring distributed systems</a></li>
+</ul>
+</details>
+
+<details>
+<summary><strong>Code review</strong> / What if the job crashes after delivery?</summary>
+
+
+<p>Write the list to a temporary file. Check the date, unique customer count and order before replacing the published file atomically on the same filesystem.</p>
+<p>Now let the call center accept a list and lose its acknowledgment. A retry with the same shift ID should return the original receipt. Build a fake receiver that drops the first response. Two requests, one accepted list. An atomic file rename alone can't guarantee that.</p>
+</details>
+
+</div>
+<div class="navEnd"><a class="prevLink" href="../../en/04-classical-ml/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Project options</a><a class="nextLink" href="../../en/08-system-design/">Chapter 8. ML system design<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/07_mlops.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#a-clean-run"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>A clean run</a>
+<a href="#retraining-before-each-shift"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Retraining before each shift</a>
+<a href="#what-to-save"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>What to save</a>
+<a href="#try-a-release-and-a-rollback"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Try a release and a rollback</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/" aria-current="page"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

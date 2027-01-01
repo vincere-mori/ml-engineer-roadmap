@@ -2,4 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/</loc></url>
   <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/01-foundations/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/02-math/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/03-data/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/04-classical-ml/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/05-deep-learning/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/06-modern-ai/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/07-mlops/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/08-system-design/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/09-career/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/10-projects/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/11-resources/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/notebooks/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/ru/review/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/01-foundations/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/02-math/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/03-data/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/04-classical-ml/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/05-deep-learning/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/06-modern-ai/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/07-mlops/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/08-system-design/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/09-career/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/10-projects/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/11-resources/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/notebooks/</loc></url>
+  <url><loc>https://vincere-mori.github.io/ml-engineer-roadmap/en/review/</loc></url>
 </urlset>

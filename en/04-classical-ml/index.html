@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparing models | ML Engineer Roadmap</title>
+<meta name="description" content="A call centre has 100 calls to make. Compare two ranked lists and see how many customers who churned appear in each.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/04-classical-ml/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/04-classical-ml/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/04-classical-ml/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Comparing models | ML Engineer Roadmap">
+<meta property="og:description" content="A call centre has 100 calls to make. Compare two ranked lists and see how many customers who churned appear in each.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/04-classical-ml/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/04-classical-ml/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/04-classical-ml/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/" aria-current="page"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 4 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/" aria-current="page"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>Comparing models</h1><a class="jump" href="#who-gets-a-call"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Choose a list for the call center</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Predicting a car's price is regression. Deciding whether a message is spam is classification. The store has a classification problem with a practical limit. Even if 400 customers look likely to leave, the team can only call 100.</p>
+<h2 id="who-gets-a-call">Who gets a call?</h2>
+<p>We'll call a customer inactive if they make no purchase in the next 30 days. For a list of 100, the fraction that actually goes inactive is <strong>precision@100</strong>.</p>
+<p>In the <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.en.md#2-churn-prediction" target="_blank" rel="noopener">churn lab</a>, <code>recency</code> puts people who haven't bought anything for the longest time first. The <code>learned</code> model groups customers by recency and purchase count, then estimates the risk for each group.</p>
+<p>On day 130, <strong>64</strong> of the 100 customers picked by the rule went inactive. The model found <strong>62</strong>. Pick one method before opening the results for day 180.</p>
+<p>Write down which list you’d send and how many hits you’d give up by picking the other one. Can you tell how many customers a call would bring back?</p>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Both lists have the same length. What earns a hit here? Did this comparison assign calls to anyone?</p>
+</details>
+
+<details>
+<summary><strong>See how your choice held up</strong></summary>
+
+
+<p>I'd keep the rule. It found two more inactive customers on day 130. On day 180 it found 70, compared with 67 for the model.</p>
+<p>These counts tell us who went inactive. They don’t measure the effect of a call.</p>
+<p>Read <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">bucket</a>. Customers with the same number of purchases can get the same score whether their last order was 15 or 80 days ago. Customer ID breaks the tie. I'd inspect who moved across position 100 before trying another algorithm.</p>
+</details>
+
+<p>Run <code>python lab/churn.py</code> to reproduce the scores. <a href="../../en/03-data/#run-the-store-example">Setup and tests</a> are in chapter 3. The model fits on day 90, we choose a method on day 130 and use day 180 for the final comparison. If you start tuning against day 180, you'll need another date to evaluate the change.</p>
+<details>
+<summary><strong>Train logistic regression</strong></summary>
+
+
+<p>In the <a href="../../en/03-data/#run-the-store-example">store example</a>, a 15-day gap and an 80-day gap can fall into the same group. What if the model got the exact number of days instead?</p>
+<p>Create <code>experiment.py</code> next to the <code>lab</code> directory in <code>ml-engineer-roadmap</code>. Run <code>python -m pip install scikit-learn</code>.</p>
+<p>Each ID in <code>train</code> maps to a pair of values, days since the last purchase and purchase count. The set <code>left</code> contains the IDs of customers who made no purchase in the next 30 days. Complete <code>fit_model</code> so it returns a fitted pipeline that scales the features and trains logistic regression.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+from lab.churn import churned, features, make_orders, precision_at_k
+
+orders = make_orders()
+train = features(orders, 90)
+left = churned(orders, 90, train)
+
+def fit_model(train, left):
+    return None</code></pre></div>
+<p>Append this check and run <code>python experiment.py</code>. You’ll see the day followed by precision@100 for the rule and then for logistic regression. Why use <code>predict_proba</code> to rank customers?</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>model = fit_model(train, left)
+
+def compare(day):
+    rows = features(orders, day)
+    left = churned(orders, day, rows)
+    recency = {user: row[0] for user, row in rows.items()}
+    probabilities = model.predict_proba(list(rows.values()))[:, 1]
+    scores = dict(zip(rows, probabilities))
+    print(day, precision_at_k(recency, left), precision_at_k(scores, left))
+
+if model is None:
+    print(&quot;Finish fit_model and return the fitted model&quot;)
+else:
+    compare(130)</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Pair each row with a label for the same customer. Iterate over IDs in the same order as the dictionary values. Fit the scaler on day 90 only.</p>
+</details>
+
+<details>
+<summary><strong>Check the code and scores</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>def fit_model(train, left):
+    x = list(train.values())
+    y = [user in left for user in train]
+    model = make_pipeline(StandardScaler(), LogisticRegression())
+    return model.fit(x, y)</code></pre></div>
+<p>Replace the stub with this function. Add <code>compare(180)</code> below <code>compare(130)</code> at the same indentation and rerun without tuning.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Day</th>
+<th style="text-align: right;">Recency</th>
+<th style="text-align: right;">Logistic regression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>130, validation</td>
+<td style="text-align: right;">64/100</td>
+<td style="text-align: right;">71/100</td>
+</tr>
+<tr>
+<td>180, replay</td>
+<td style="text-align: right;">70/100</td>
+<td style="text-align: right;">72/100</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>predict</code> gives just two classes. <code>predict_proba</code> gives risk scores you can rank. The <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">scoring code</a> breaks ties by customer ID, smaller first.</p>
+<p>The lead shrank from seven hits to two. We had already seen day 180 when we chose to try a different model. I’d test on fresh dates before changing the call list.</p>
+</details>
+
+</details>
+
+<p>For a follow-up, try gradient boosting with the same features. Use only training labels that were available on the prediction date. Compare models on the same dates.</p>
+<h2 id="a-call-list-with-opt-outs">A call list with opt-outs</h2>
+<p>The highest-ranked customer opted out yesterday. Should the team get 99 numbers for a shift with 100 slots?</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=shortlist-task" target="_blank" rel="noopener">Solve in Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">molab</a> / exercise 5 <code>shortlist</code></p>
+<details>
+<summary><strong>Implement <code>shortlist</code> and run the tests</strong></summary>
+
+
+<p>Implement <code>shortlist(rows, risk, blocked, k)</code>. Each customer ID in <code>rows</code> maps to <code>(days_since_last_order, order_count)</code>. Exclude IDs in the set <code>blocked</code>. Return a list of <code>k</code> eligible IDs in call order.</p>
+<p>Look up the risk by <code>bucket(row)</code> from <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">churn.py</a>. Use 0.5 for unseen groups. Sort by higher risk, then longer time since purchase, then lower ID. Raise <code>ValueError</code> if <code>k</code> is nonpositive or there aren't enough eligible people.</p>
+<p>To <a href="../../en/notebooks/#coding-exercises">work locally</a>, edit <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a> and run this from the project root.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/check_practice.py Shortlist</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Check where you take the first <code>k</code> rows. A tuple sort key can order two numbers descending and the third ascending.</p>
+</details>
+
+<details>
+<summary><strong>Check the code and interpret the result</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>def shortlist(rows, risk, blocked, k):
+    def key(customer):
+        row = rows[customer]
+        score = risk.get(bucket(row), 0.5)
+        return -score, -row[0], customer
+
+    eligible = [user for user in rows if user not in blocked]
+    if not 0 &lt; k &lt;= len(eligible):
+        raise ValueError(k)
+    return sorted(eligible, key=key)[:k]</code></pre></div>
+<p>Remove the final ID key and reverse the input order. Which customers trade places? In the <a href="../../en/review/">store replay</a>, dozens of people were affected.</p>
+</details>
+
+</details>
+
+<h2 id="choosing-a-metric">Choosing a metric</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Decision</th>
+<th>A useful check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fill 100 call slots</td>
+<td>Precision among the first 100</td>
+</tr>
+<tr>
+<td>Catch as many missed payments as possible</td>
+<td>Recall at an acceptable false alarm rate</td>
+</tr>
+<tr>
+<td>Use a risk score as a probability</td>
+<td>Among people scored near 0.7, do roughly 70% leave?</td>
+</tr>
+<tr>
+<td>Predict daily rentals</td>
+<td>Mean absolute error in rides per day</td>
+</tr>
+</tbody>
+</table></div>
+<p>A good ranking tells you who is likely to leave. To learn whether a call changes their mind, you need a <a href="../../en/02-math/#did-the-discount-work">control group</a>.</p>
+<details>
+<summary><strong>Which models should I learn first?</strong></summary>
+
+
+<p>For prices, start with a median and then try linear regression. For spam, try logistic regression. <a href="https://mlcourse.ai/book/topic04/topic4_linear_models_part1_mse_likelihood_bias_variance.html" target="_blank" rel="noopener">mlcourse.ai</a> walks through both the math and the code.</p>
+<p>Fit a <a href="https://scikit-learn.org/stable/modules/tree.html" target="_blank" rel="noopener">shallow tree</a> and trace one example to a leaf. Remove the depth limit and compare training and validation scores. Next, try a <a href="https://scikit-learn.org/stable/modules/ensemble.html" target="_blank" rel="noopener">random forest and gradient boosting</a> on the same split. For images, <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">compare SVM with the nearest centroid</a>.</p>
+<p>If a score looks too good, check <a href="https://scikit-learn.org/stable/common_pitfalls.html" target="_blank" rel="noopener">common sources of leakage</a>. If each decision carries a different cost, use validation data to <a href="https://scikit-learn.org/stable/modules/classification_threshold.html" target="_blank" rel="noopener">select a threshold</a>.</p>
+</details>
+
+<details>
+<summary><strong>Code review</strong> / What breaks a tie at the cutoff?</summary>
+
+
+<p>Compare <code>learned</code> and <code>age_tiebreak</code> in the <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/review.py" target="_blank" rel="noopener">ranking code</a>. Which matches your <code>shortlist</code> with no opt-outs? Before you run it, write down who you expect to enter the new list.</p>
+<p>Count how many names change as well as how many hits you get. What happens if a single operator can only make half the calls?</p>
+<p><a href="../../en/review/">Compare the lists and the 20-store replay</a></p>
+</details>
+
+<hr />
+<p>Pick one branch. To keep working on the store, go straight to <a href="../../en/07-mlops/">shipping the model</a>.</p>
+<p><a href="../../en/05-deep-learning/">Neural nets</a> / <a href="../../en/06-modern-ai/">NLP and RAG</a> / <a href="../../en/10-projects/">Bike rentals</a></p>
+</div>
+<div class="navEnd"><a class="prevLink" href="../../en/03-data/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Back</a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/04_classical_ml.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#who-gets-a-call"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Who gets a call?</a>
+<a href="#a-call-list-with-opt-outs"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>A call list with opt-outs</a>
+<a href="#choosing-a-metric"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Choosing a metric</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/" aria-current="page"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

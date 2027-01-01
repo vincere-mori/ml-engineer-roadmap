@@ -9,8 +9,8 @@
 <meta name="google-site-verification" content="XCcrMwtjjdCS5wup1cZm6SJCs0pKUpIZtHXrV52AtWc" />
 <link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/">
 <link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/">
-<link rel="stylesheet" href="./map.css?v=1">
-<script defer src="./map.js?v=1"></script>
+<link rel="stylesheet" href="./map.css?v=2">
+<script defer src="./map.js?v=2"></script>
 </head>
 <body>
 <nav>
@@ -32,50 +32,65 @@
 </aside>
 <div id="view" class="sheet" aria-label="Карта со ссылками на главы и задания"></div>
 </main>
-<noscript><style>main,#zoom{display:none}</style><a href="https://github.com/vincere-mori/ml-engineer-roadmap">Главы и задания на GitHub</a></noscript>
+<details class="toc"><summary>Главы</summary><ol>
+<li><a href="./ru/01-foundations/">Python и тесты</a></li>
+<li><a href="./ru/02-math/">Математика</a></li>
+<li><a href="./ru/03-data/">Данные</a></li>
+<li><a href="./ru/04-classical-ml/">Сравнение моделей</a></li>
+<li><a href="./ru/05-deep-learning/">Нейросети</a></li>
+<li><a href="./ru/06-modern-ai/">Поиск и RAG</a></li>
+<li><a href="./ru/07-mlops/">Выпуск модели</a></li>
+<li><a href="./ru/08-system-design/">ML-система</a></li>
+<li><a href="./ru/09-career/">Первая работа</a></li>
+<li><a href="./ru/10-projects/">Проект для портфолио</a></li>
+<li><a href="./ru/11-resources/">Книги и курсы</a></li>
+<li><a href="./ru/notebooks/">Вопросы и ответы</a></li>
+<li><a href="./ru/review/">Задача на ревью</a></li>
+</ol></details>
+<noscript><style>main,#zoom{display:none}</style></noscript>
 <script type="application/json" id="course">
 {
   "notes": {"top":"Номер открывает главу. Над ним можно выбрать задание.","join":"Дальше у всех глава 7. Сможет ли коллега повторить твой расчёт?","finish":"Нарисуй схему своей системы и попробуй объяснить её на собеседовании.","done":"Дополнительные материалы к каждой главе есть в разделе 11."},
   "topics": ["Получится ли у сети запомнить все 32 рисунка с цифрами?","Спросили, где узнать кредитный рейтинг. Почему бот советует, как его повысить?","Как предсказать спрос на завтра? Взять данные за сегодня или за тот же день прошлой недели?"],
   "desktop": [
-    {"key":"01-extra","title":"Тест на дубли","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md#unittest","box":[0,0,290,93],"labels":[["Тест на дубли",24]]},
-    {"key":"02-extra","title":"A/B-тест скидки","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md#сработала-ли-скидка","box":[290,0,290,93],"labels":[["A/B-тест",24]]},
-    {"key":"03-extra","title":"Отбор в SQL","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md#перенеси-логику-в-sql","box":[580,0,290,93],"labels":[["Запрос в SQL",24]]},
-    {"key":"04-extra","title":"54 новых имени","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/review.md","box":[870,0,290,93],"labels":[["Список звонков",24]]},
-    {"key":"01","title":"01. Python и тесты","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md","box":[0,93,290,187],"x":149,"y":137,"r":32,"labels":[["Python и тесты",26],["Повторные заказы",23]]},
-    {"key":"02","title":"02. Математика","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md","box":[290,93,290,187],"x":430,"y":137,"r":32,"labels":[["Математика",26],["Расстояния, градиент",23]]},
-    {"key":"03","title":"03. Данные для ML","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md","box":[580,93,290,187],"x":711,"y":137,"r":32,"labels":[["Данные для ML",26],["SQL и утечки",23]]},
-    {"key":"04","title":"04. Выбор модели","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md","box":[870,93,290,187],"x":988,"y":137,"r":32,"labels":[["Выбор модели",26],["precision@100",23]]},
-    {"key":"05","title":"05. Нейросети","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/05_deep_learning.md","box":[0,400,386.667,207],"x":184,"y":448,"r":30,"labels":[["Нейросети",29],["PyTorch, 32 рисунка",23]]},
-    {"key":"06","title":"06. NLP и RAG","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/06_modern_ai.md","box":[386.667,400,386.667,207],"x":580,"y":448,"r":30,"labels":[["NLP и RAG",29],["Поиск и генерация",23]]},
-    {"key":"10","title":"10. Велопрокат","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md","box":[773.333,400,386.667,207],"x":976,"y":448,"r":30,"labels":[["Велопрокат",29],["Прогноз на завтра",23]]},
-    {"key":"07","title":"07. MLOps","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md","box":[0,607,386.667,165],"x":183,"y":667,"r":32,"labels":[["MLOps",26]]},
-    {"key":"08","title":"08. ML System Design","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/08_system_design.md","box":[386.667,607,386.667,165],"x":580,"y":667,"r":32,"labels":[["ML System Design",26]]},
-    {"key":"09","title":"09. Интервью","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md","box":[773.333,607,386.667,165],"x":966,"y":667,"r":32,"labels":[["Собеседование",26]]},
-    {"key":"07-extra","title":"Откат релиза","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md#как-выпустить-новую-версию","box":[0,772,386.667,84],"labels":[["Откат релиза",23]]},
-    {"key":"08-extra","title":"Схема системы","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/08_system_design.md#нарисуй-систему-на-одной-странице","box":[386.667,772,386.667,84],"labels":[["Схема системы",23]]},
+    {"key":"01-extra","title":"Тест на дубли","url":"./ru/01-foundations/#unittest","box":[0,0,290,93],"labels":[["Тест на дубли",24]]},
+    {"key":"02-extra","title":"A/B-тест скидки","url":"./ru/02-math/#сработала-ли-скидка","box":[290,0,290,93],"labels":[["A/B-тест",24]]},
+    {"key":"03-extra","title":"Отбор в SQL","url":"./ru/03-data/#перенеси-логику-в-sql","box":[580,0,290,93],"labels":[["Запрос в SQL",24]]},
+    {"key":"04-extra","title":"54 новых имени","url":"./ru/review/","box":[870,0,290,93],"labels":[["Список звонков",24]]},
+    {"key":"01","title":"01. Python и тесты","url":"./ru/01-foundations/","box":[0,93,290,187],"x":149,"y":137,"r":32,"labels":[["Python и тесты",26],["Повторные заказы",23]]},
+    {"key":"02","title":"02. Математика","url":"./ru/02-math/","box":[290,93,290,187],"x":430,"y":137,"r":32,"labels":[["Математика",26],["Расстояния, градиент",23]]},
+    {"key":"03","title":"03. Данные для ML","url":"./ru/03-data/","box":[580,93,290,187],"x":711,"y":137,"r":32,"labels":[["Данные для ML",26],["SQL и утечки",23]]},
+    {"key":"04","title":"04. Выбор модели","url":"./ru/04-classical-ml/","box":[870,93,290,187],"x":988,"y":137,"r":32,"labels":[["Выбор модели",26],["precision@100",23]]},
+    {"key":"05","title":"05. Нейросети","url":"./ru/05-deep-learning/","box":[0,400,386.667,207],"x":184,"y":448,"r":30,"labels":[["Нейросети",29],["PyTorch, 32 рисунка",23]]},
+    {"key":"06","title":"06. NLP и RAG","url":"./ru/06-modern-ai/","box":[386.667,400,386.667,207],"x":580,"y":448,"r":30,"labels":[["NLP и RAG",29],["Поиск и генерация",23]]},
+    {"key":"10","title":"10. Велопрокат","url":"./ru/10-projects/","box":[773.333,400,386.667,207],"x":976,"y":448,"r":30,"labels":[["Велопрокат",29],["Прогноз на завтра",23]]},
+    {"key":"07","title":"07. MLOps","url":"./ru/07-mlops/","box":[0,607,386.667,165],"x":183,"y":667,"r":32,"labels":[["MLOps",26]]},
+    {"key":"08","title":"08. ML System Design","url":"./ru/08-system-design/","box":[386.667,607,386.667,165],"x":580,"y":667,"r":32,"labels":[["ML System Design",26]]},
+    {"key":"09","title":"09. Интервью","url":"./ru/09-career/","box":[773.333,607,386.667,165],"x":966,"y":667,"r":32,"labels":[["Собеседование",26]]},
+    {"key":"07-extra","title":"Откат релиза","url":"./ru/07-mlops/#как-выпустить-новую-версию","box":[0,772,386.667,84],"labels":[["Откат релиза",23]]},
+    {"key":"08-extra","title":"Схема системы","url":"./ru/08-system-design/#нарисуй-систему-на-одной-странице","box":[386.667,772,386.667,84],"labels":[["Схема системы",23]]},
     {"key":"09-extra","title":"Вопросы к собесу","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/README.md","box":[773.333,772,386.667,84],"labels":[["Вопросы к собесу",23]]},
-    {"key":"11","title":"11. Книги и курсы","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/11_resources.md","box":[0,856,1160,103],"x":391,"y":907,"r":22,"labels":[["Книги и курсы к каждой теме",24]]}
+    {"key":"11","title":"11. Книги и курсы","url":"./ru/11-resources/","box":[0,856,1160,103],"x":391,"y":907,"r":22,"labels":[["Книги и курсы к каждой теме",24]]}
   ],
   "mobile": [
-    {"key":"01-extra","title":"Тест на дубли","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md#unittest","box":[0,0,120,77],"labels":[["Дубли",19]]},
-    {"key":"02-extra","title":"A/B-тест скидки","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md#сработала-ли-скидка","box":[120,0,120,77],"labels":[["A/B-тест",19]]},
-    {"key":"03-extra","title":"Отбор в SQL","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md#перенеси-логику-в-sql","box":[240,0,120,77],"labels":[["SQL",19]]},
-    {"key":"04-extra","title":"54 новых имени","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/review.md","box":[360,0,120,77],"labels":[["Звонки",19]]},
-    {"key":"01","title":"01. Python и тесты","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md","box":[0,77,120,116],"x":60,"y":108,"r":22,"labels":[["Python",20]]},
-    {"key":"02","title":"02. Математика","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/02_math.md","box":[120,77,120,116],"x":180,"y":108,"r":22,"labels":[["Математика",18]]},
-    {"key":"03","title":"03. Данные для ML","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md","box":[240,77,120,116],"x":300,"y":108,"r":22,"labels":[["Данные",20]]},
-    {"key":"04","title":"04. Выбор модели","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md","box":[360,77,120,116],"x":420,"y":108,"r":22,"labels":[["Модели",20]]},
-    {"key":"05","title":"05. Нейросети","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/05_deep_learning.md","box":[0,277,160,154],"x":80,"y":307,"r":22,"labels":[["Нейросети",20]]},
-    {"key":"06","title":"06. NLP и RAG","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/06_modern_ai.md","box":[160,277,160,154],"x":240,"y":307,"r":22,"labels":[["NLP и RAG",20]]},
-    {"key":"10","title":"10. Велопрокат","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md","box":[320,277,160,154],"x":400,"y":307,"r":22,"labels":[["Велопрокат",20]]},
-    {"key":"07","title":"07. MLOps","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md","box":[0,431,160,135],"x":80,"y":490,"r":22,"labels":[["MLOps",20]]},
-    {"key":"08","title":"08. ML System Design","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/08_system_design.md","box":[160,431,160,135],"x":240,"y":490,"r":22,"labels":[["ML-система",20]]},
-    {"key":"09","title":"09. Интервью","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md","box":[320,431,160,135],"x":400,"y":490,"r":22,"labels":[["Интервью",20]]},
-    {"key":"07-extra","title":"Откат релиза","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md#как-выпустить-новую-версию","box":[0,566,160,86],"labels":[["Откат",20]]},
-    {"key":"08-extra","title":"Схема системы","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/08_system_design.md#нарисуй-систему-на-одной-странице","box":[160,566,160,86],"labels":[["Схема",20]]},
+    {"key":"01-extra","title":"Тест на дубли","url":"./ru/01-foundations/#unittest","box":[0,0,120,77],"labels":[["Дубли",19]]},
+    {"key":"02-extra","title":"A/B-тест скидки","url":"./ru/02-math/#сработала-ли-скидка","box":[120,0,120,77],"labels":[["A/B-тест",19]]},
+    {"key":"03-extra","title":"Отбор в SQL","url":"./ru/03-data/#перенеси-логику-в-sql","box":[240,0,120,77],"labels":[["SQL",19]]},
+    {"key":"04-extra","title":"54 новых имени","url":"./ru/review/","box":[360,0,120,77],"labels":[["Звонки",19]]},
+    {"key":"01","title":"01. Python и тесты","url":"./ru/01-foundations/","box":[0,77,120,116],"x":60,"y":108,"r":22,"labels":[["Python",20]]},
+    {"key":"02","title":"02. Математика","url":"./ru/02-math/","box":[120,77,120,116],"x":180,"y":108,"r":22,"labels":[["Математика",18]]},
+    {"key":"03","title":"03. Данные для ML","url":"./ru/03-data/","box":[240,77,120,116],"x":300,"y":108,"r":22,"labels":[["Данные",20]]},
+    {"key":"04","title":"04. Выбор модели","url":"./ru/04-classical-ml/","box":[360,77,120,116],"x":420,"y":108,"r":22,"labels":[["Модели",20]]},
+    {"key":"05","title":"05. Нейросети","url":"./ru/05-deep-learning/","box":[0,277,160,154],"x":80,"y":307,"r":22,"labels":[["Нейросети",20]]},
+    {"key":"06","title":"06. NLP и RAG","url":"./ru/06-modern-ai/","box":[160,277,160,154],"x":240,"y":307,"r":22,"labels":[["NLP и RAG",20]]},
+    {"key":"10","title":"10. Велопрокат","url":"./ru/10-projects/","box":[320,277,160,154],"x":400,"y":307,"r":22,"labels":[["Велопрокат",20]]},
+    {"key":"07","title":"07. MLOps","url":"./ru/07-mlops/","box":[0,431,160,135],"x":80,"y":490,"r":22,"labels":[["MLOps",20]]},
+    {"key":"08","title":"08. ML System Design","url":"./ru/08-system-design/","box":[160,431,160,135],"x":240,"y":490,"r":22,"labels":[["ML-система",20]]},
+    {"key":"09","title":"09. Интервью","url":"./ru/09-career/","box":[320,431,160,135],"x":400,"y":490,"r":22,"labels":[["Интервью",20]]},
+    {"key":"07-extra","title":"Откат релиза","url":"./ru/07-mlops/#как-выпустить-новую-версию","box":[0,566,160,86],"labels":[["Откат",20]]},
+    {"key":"08-extra","title":"Схема системы","url":"./ru/08-system-design/#нарисуй-систему-на-одной-странице","box":[160,566,160,86],"labels":[["Схема",20]]},
     {"key":"09-extra","title":"Вопросы к собесу","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/README.md","box":[320,566,160,86],"labels":[["Вопросы",20]]},
-    {"key":"11","title":"11. Книги и курсы","url":"https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/11_resources.md","box":[0,652,480,92],"x":131,"y":698,"r":20,"labels":[["Книги и курсы",22]]}
+    {"key":"11","title":"11. Книги и курсы","url":"./ru/11-resources/","box":[0,652,480,92],"x":131,"y":698,"r":20,"labels":[["Книги и курсы",22]]}
   ]
 }
 </script>

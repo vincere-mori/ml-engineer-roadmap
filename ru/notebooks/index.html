@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как запустить блокноты. Вопросы и ответы | ML Engineer Roadmap</title>
+<meta name="description" content="Как открыть учебный блокнот, запустить примеры по ML, сохранить решение и проверить результат.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/notebooks/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/notebooks/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/notebooks/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как запустить блокноты. Вопросы и ответы | ML Engineer Roadmap">
+<meta property="og:description" content="Как открыть учебный блокнот, запустить примеры по ML, сохранить решение и проверить результат.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/notebooks/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/notebooks/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/notebooks.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/notebooks/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Дополнительно<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>FAQ</h1></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p><a href="#запуск-кода">Запуск кода</a> / <a href="#как-сохранить-решения">Как сохранить решения</a> / <a href="#задания-с-тестами">Задания с тестами</a> / <a href="#разбор-результатов">Разбор результатов</a></p>
+<h2 id="с-чего-начать">С чего начать</h2>
+<details>
+<summary><strong>Сколько математики нужно для старта?</strong></summary>
+
+
+<blockquote>
+<p>Для <a href="../../ru/02-math/#на-что-похож-рисунок">первого классификатора</a> достаточно понимать, что такое среднее и расстояние между точками. Попробуй посчитать, какой из двух образцов ближе к новому рисунку.</p>
+<p>Производные пригодятся, когда дойдёшь до изменения весов, а вероятность и статистика понадобятся для сравнения экспериментов. В <a href="../../ru/02-math/">главе 2</a> есть примеры для каждой темы.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Что учить для работы с таблицами?</strong></summary>
+
+
+<blockquote>
+<p>Пройди <a href="../../ru/03-data/">подготовку данных</a> и <a href="../../ru/04-classical-ml/">классический ML</a>, затем возьми <a href="../../ru/10-projects/">задачу велопроката</a>. Когда появится первый прогноз, вернись к <a href="../../ru/07-mlops/">повторному запуску</a>. Нейросети и языковые модели для этого проекта можно отложить.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Уже пишу на Python. Где задачи посложнее?</strong></summary>
+
+
+<blockquote>
+<p>Если уже пишешь на Python, начни с <a href="../../ru/03-data/#заказ-пришёл-второй-раз">заказов за прошлые 90 дней</a>. Затем <a href="../../ru/04-classical-ml/#список-с-отказами-от-звонков">собери список для обзвона</a> и <a href="../../ru/07-mlops/#что-даст-переобучение-перед-сменой">проверь его на двух датах</a>. Для собеседования попробуй <a href="../../ru/review/">объяснить, почему поменялись 54 имени</a>.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Как заниматься после работы?</strong></summary>
+
+
+<blockquote>
+<p>Начни с <a href="../../ru/03-data/">заказов</a>. За один вечер собери выборку на одну дату, за следующий сравни её с SQL. Когда данные совпадут, <a href="../../ru/04-classical-ml/">сравни два списка клиентов</a> и <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.md#%D0%BC%D0%BE%D0%B9-%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82" target="_blank" rel="noopener">запиши решение</a>.</p>
+<p>Дальше выбери одну задачу. Для своего проекта подойдёт <a href="../../ru/10-projects/">велопрокат</a>, для практики с нейросетями <a href="../../ru/05-deep-learning/">цифры</a>. После любой ветки <a href="../../ru/07-mlops/">повтори запуск в чистом окружении</a>.</p>
+</blockquote>
+</details>
+
+<h2 id="запуск-кода">Запуск кода</h2>
+<details>
+<summary><strong>Как проверить свою функцию в блокноте?</strong></summary>
+
+
+<blockquote>
+<p>В <a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">Colab</a> сначала выбери «Выполнить все». В задании замени <code>return None</code> своим кодом и нажми <code>Shift+Enter</code> дважды. Если исправил функцию, запусти заново и её, и проверку под ней.</p>
+<p>В <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">molab</a> дождись загрузки Python. Замени <code>return None</code> и нажми <code>Ctrl+Enter</code> в ячейке с функцией. Проверка обновится сама. Подсказку и решение можно открыть по отдельности.</p>
+<p>Локально в <code>marimo edit</code> работает то же сочетание клавиш. Если ячейки остались серыми, нажми жёлтую кнопку запуска справа внизу.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Где менять код и смотреть графики?</strong></summary>
+
+
+<blockquote>
+<p><strong><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">Посмотреть готовые графики</a></strong> можно прямо на GitHub.</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">Запустить в Colab</a></strong>. Войди в аккаунт Google и выбери «Среда выполнения» &gt;&gt; «Выполнить все». Для сравнения выбери «Ближайший центр» в поле <code>model</code> и выполни эту и следующие ячейки ещё раз.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Как запустить marimo локально?</strong></summary>
+
+
+<blockquote>
+<p>Понадобятся Git и Python 3.11 или новее. Если проект уже скачан, начни с третьей команды из папки <code>ml-engineer-roadmap</code>.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+python -m pip install marimo numpy pandas scikit-learn matplotlib
+python -m marimo edit lab/explore_digits.py</code></pre></div>
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py" target="_blank" rel="noopener">блокноте marimo</a> выбери другую модель над матрицей ошибок. Графики пересчитаются сами. Режим <code>run</code> подходит для просмотра без правки кода.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Почему не найден файл lab/churn.py?</strong></summary>
+
+
+<blockquote>
+<p>Команды из глав рассчитаны на запуск из папки, где рядом лежат <code>README.md</code> и каталог <code>lab</code>. В Windows проверь содержимое командой <code>dir</code>, в macOS или Linux командой <code>ls</code>. Если ты уже внутри <code>lab</code>, выполни <code>python churn.py</code>.</p>
+</blockquote>
+</details>
+
+<h2 id="как-сохранить-решения">Как сохранить решения</h2>
+<details>
+<summary><strong>Как в Colab продолжить с того места, где остановился?</strong></summary>
+
+
+<blockquote>
+<p>В <a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">Colab</a> войди в Google и выбери «Файл» &gt;&gt; «Сохранить копию на Диске». Пиши код в копии. В следующий раз открой её с Диска. Ссылка из главы ведёт к исходному заданию.</p>
+<p>После отключения среды код останется в файле, а переменные придётся создать заново. Выбери «Среда выполнения» &gt;&gt; «Выполнить все».</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Как сохранить в molab копию со своими решениями?</strong></summary>
+
+
+<blockquote>
+<p>В режиме <strong>WebAssembly</strong> правки пропадут при перезагрузке. Если уже начал, не закрывай вкладку с кодом. Открой <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">исходный блокнот</a> в новой вкладке.</p>
+<ol type="1">
+<li>Если есть аккаунт molab, нажми <strong>Sign In</strong>, затем <strong>Fork</strong> справа вверху.</li>
+<li>Работай в своей копии. Если часть кода уже готова, перенеси функции из первой вкладки и запусти каждую через <code>Ctrl+Enter</code>.</li>
+<li>Добавь в закладки адрес копии. Ссылка из роудмапа снова откроет исходный блокнот.</li>
+</ol>
+<p>Без аккаунта можно сохранить решения на компьютере. Открой <code>lab/explore_digits.py</code> по инструкции <a href="#запуск-кода">локального запуска</a>. Перенеси код в соответствующие ячейки и нажми <code>Ctrl+S</code>.</p>
+</blockquote>
+</details>
+
+<h2 id="задания-с-тестами">Задания с тестами</h2>
+<p><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=snapshot-task" target="_blank" rel="noopener">Задания 4-6 в Colab</a> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">molab</a></p>
+<p>В Colab выбери «Выполнить все». В конце блокнота найдёшь <code>snapshot</code>, <code>shortlist</code>, <code>backtest</code>. Для <code>backtest</code> сначала реши задания 4 и 5.</p>
+<details>
+<summary><strong>Как запустить те же задания локально?</strong></summary>
+
+
+<blockquote>
+<p>Для первого запуска выполни две команды. Понадобятся Git и Python 3.11 или новее.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap</code></pre></div>
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a> замени <code>raise NotImplementedError</code> в функции из <a href="../../ru/03-data/#заказ-пришёл-второй-раз">первого задания</a>. Сохрани файл и запусти проверку.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>python lab/check_practice.py Snapshot</code></pre></div>
+<p>Запускай тесты из папки <code>ml-engineer-roadmap</code>. Для остальных заданий замени <code>Snapshot</code> на <code>Shortlist</code> или <code>Backtest</code>. Без имени запустятся все три группы.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Тесты прошли, хотя я ничего не написал. Почему?</strong></summary>
+
+
+<blockquote>
+<p>Команда <code>python -m unittest discover -s lab</code> проверяет готовые примеры. Для своего кода запускай <code>python lab/check_practice.py Snapshot</code>. Если видишь <code>NotImplementedError</code>, проверь имя функции в последней строке ошибки. Если видишь <code>AssertionError</code>, открой <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/check_practice.py" target="_blank" rel="noopener">тест</a> с таким же именем и сравни ожидаемый результат с тем, что вернула функция.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Как понять, что пора идти дальше?</strong></summary>
+
+
+<blockquote>
+<p>Измени одно условие и предскажи результат до запуска. Например, что случится со списком, если первому клиенту нельзя звонить? Добавь свой тест и сохрани его в <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.md" target="_blank" rel="noopener">журнале</a>. Если пришлось открыть решение, попробуй завтра написать функцию заново.</p>
+</blockquote>
+</details>
+
+<h2 id="разбор-результатов">Разбор результатов</h2>
+<details>
+<summary><strong>Почему не совпала точность SVM?</strong></summary>
+
+
+<blockquote>
+<p>Сверь разбиение с <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">блокнотом</a>. В обучении 1437 рисунков, в тесте 360. Параметры разбиения заданы в разделе «Одинаковый тест». Важны и <code>random_state=127</code>, и <code>stratify=y</code>.</p>
+<p>У SVM проверь <code>C=5</code>. Если всё совпало, сравни индексы ошибок. Одинаковое число промахов ещё не означает, что модели ошибаются на одних рисунках.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Как описать проигрыш модели в резюме?</strong></summary>
+
+
+<blockquote>
+<p>Для <a href="../../ru/04-classical-ml/#когда-важны-первые-сто-мест">учебного примера с оттоком</a> подойдёт такая формулировка.</p>
+<p>«Сравнил два способа отбора клиентов на искусственных данных. В тестовом списке из 100 человек правило по давности покупки выявило 70 ушедших клиентов, модель выявила 67».</p>
+<p>Если сам повторил этот расчёт, приложи <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.md#%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%80-%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B8" target="_blank" rel="noopener">таблицу с обеими датами</a>. На собеседовании объясни, почему решил оставить правило.</p>
+</blockquote>
+</details>
+
+</div>
+
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/notebooks.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#с-чего-начать"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>С чего начать</a>
+<a href="#запуск-кода"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Запуск кода</a>
+<a href="#как-сохранить-решения"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как сохранить решения</a>
+<a href="#задания-с-тестами"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Задания с тестами</a>
+<a href="#разбор-результатов"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Разбор результатов</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

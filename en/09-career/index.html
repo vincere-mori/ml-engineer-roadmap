@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first ML job | ML Engineer Roadmap</title>
+<meta name="description" content="Read an ML job posting and prepare to discuss a project, its metric and its mistakes in an interview.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/09-career/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/09-career/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/09-career/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Your first ML job | ML Engineer Roadmap">
+<meta property="og:description" content="Read an ML job posting and prepare to discuss a project, its metric and its mistakes in an interview.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/09-career/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/09-career/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/09_career.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/09-career/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/" aria-current="page"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 9 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/" aria-current="page"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>Your first ML job</h1><a class="jump" href="#writing-a-resume-entry"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Describe a project in two sentences</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Open five listings you'd actually apply for. Highlight the tasks that turn up more than once. For each one, find something you could show an interviewer. A link to a query that catches late purchases says more than a list of database products.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>The role mentions</th>
+<th>Evidence you could bring</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Time-dependent features</td>
+<td><a href="../../en/03-data/#try-the-filter-in-sql">A query and a leakage test</a></td>
+</tr>
+<tr>
+<td>Model selection</td>
+<td><a href="../../en/04-classical-ml/#who-gets-a-call">Two scores on a held-out period</a></td>
+</tr>
+<tr>
+<td>Reproducibility</td>
+<td><a href="../../en/07-mlops/#a-clean-run">A clean run</a> with the input snapshot</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td><a href="../../en/06-modern-ai/#check-the-evidence">A reply that got the right document but the wrong answer</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="writing-a-resume-entry">Writing a resume entry</h2>
+<p>Pick an experiment you ran yourself. In the first sentence, name the decision. In the second, say what you compared and how it turned out. Label simulated data as such.</p>
+<details>
+<summary><strong>Check your two sentences</strong></summary>
+
+
+<p>Show the two sentences to someone who hasn’t seen the project. Can they identify the data, the measurement and your decision? If you wrote “retained customers,” where did you measure the effect of the calls?</p>
+</details>
+
+<details>
+<summary><strong>Example for the churn lab</strong></summary>
+
+
+<p>I compared two ways to prioritize 100 customers for a call using simulated order histories. On the test date, a rule based on time since purchase identified 70 customers who made no further purchases in 30 days, compared with 67 for the model.</p>
+<p>You can explain why you kept the rule. You'd need a separate experiment to claim the calls prevented churn.</p>
+</details>
+
+<p>If you need a project, try <a href="../../en/10-projects/#forecast-the-next-day">forecasting bike rentals</a>. Be ready to explain which facts you could have known the evening before the forecast.</p>
+<h2 id="preparing-for-an-interview">Preparing for an interview</h2>
+<p>Pick a topic in the <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/questions.md" target="_blank" rel="noopener">question bank</a>. Answer aloud before opening the notes. For a design round, ask a friend to change a constraint halfway through a <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/interview.md#ml-system-design-cases" target="_blank" rel="noopener">case</a>. For coding practice, choose a <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/interview.md#ml-coding-tasks" target="_blank" rel="noopener">task</a> and write a small example with the expected output first.</p>
+<h2 id="looking-for-work-in-russia">Looking for work in Russia</h2>
+<p><a href="https://career.habr.com/vacancies" target="_blank" rel="noopener">Habr Career</a>, <a href="https://hh.ru" target="_blank" rel="noopener">hh.ru</a>, <a href="https://getmatch.ru" target="_blank" rel="noopener">getmatch</a> and <a href="https://ods.ai" target="_blank" rel="noopener">ODS</a> are starting points. For internships, check dates, hours and eligibility on the program page, such as <a href="https://yandex.ru/yaintern/internship" target="_blank" rel="noopener">Yandex internships</a>. Compare base pay, bonus rules, taxes and on-call duties over the same period.</p>
+<h2 id="salaries">Salaries</h2>
+<details>
+<summary><strong>Historical salary ranges in Russia</strong></summary>
+
+
+<p>These ranges are historical figures for 2025-2026, in thousands of RUB.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th style="text-align: right;">Junior</th>
+<th style="text-align: right;">Middle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moscow</td>
+<td style="text-align: right;">104-181</td>
+<td style="text-align: right;">200-300</td>
+</tr>
+<tr>
+<td>St Petersburg</td>
+<td style="text-align: right;">90-147</td>
+<td style="text-align: right;">180-250</td>
+</tr>
+<tr>
+<td>Regions</td>
+<td style="text-align: right;">70-122</td>
+<td style="text-align: right;">128-200</td>
+</tr>
+<tr>
+<td>Remote</td>
+<td style="text-align: right;">61-150</td>
+<td style="text-align: right;">150-260</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Location</th>
+<th style="text-align: right;">Senior</th>
+<th style="text-align: right;">Lead / Architect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Moscow</td>
+<td style="text-align: right;">290-400</td>
+<td style="text-align: right;">375-550</td>
+</tr>
+<tr>
+<td>St Petersburg</td>
+<td style="text-align: right;">300-420</td>
+<td style="text-align: right;">380-442</td>
+</tr>
+<tr>
+<td>Regions</td>
+<td style="text-align: right;">296-346</td>
+<td style="text-align: right;">365-528</td>
+</tr>
+<tr>
+<td>Remote</td>
+<td style="text-align: right;">275-400</td>
+<td style="text-align: right;">320-460</td>
+</tr>
+</tbody>
+</table></div>
+<p>From the <a href="https://edu.habr.com/professions/ml-inzhener" target="_blank" rel="noopener">Habr Education ML engineer profile</a>. The source table does not specify whether the figures are before or after tax and has no separate intern row.</p>
+<p>To compare an offer, check listings for your role, city and work arrangement on <a href="https://career.habr.com/vacancies" target="_blank" rel="noopener">Habr Career</a>, <a href="https://getmatch.ru" target="_blank" rel="noopener">getmatch</a> and <a href="https://hh.ru" target="_blank" rel="noopener">hh.ru</a>.</p>
+</details>
+
+<details>
+<summary><strong>Code review</strong> / How many customers did you retain?</summary>
+
+
+<p>Use the <a href="../../en/review/">experiment</a> to explain what 72 out of 100 measures, who wasn't contacted and what you still don't know.</p>
+<p>If your résumé says “retained 72 customers”, rewrite it. We know who stopped buying in the simulation. We haven't measured the effect of a call. Design a follow-up that would let you make a retention claim.</p>
+</details>
+
+<p><a href="../../en/10-projects/">Another project</a></p></div>
+<div class="navEnd"><a class="prevLink" href="../../en/08-system-design/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Back</a><a class="nextLink" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/questions.md">Interview questions<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/09_career.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#writing-a-resume-entry"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Writing a resume entry</a>
+<a href="#preparing-for-an-interview"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Preparing for an interview</a>
+<a href="#looking-for-work-in-russia"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Looking for work in Russia</a>
+<a href="#salaries"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Salaries</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/" aria-current="page"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

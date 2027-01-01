@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img" aria-labelledby="title desc">
+<title id="title">Велопрокат после урагана</title>
+<desc id="desc">Прогноз на 5 ноября повторил 22 поездки 29 октября. На самом деле поездок было 5259. Ошибка 5237.</desc>
+<style>
+.forecast{transform:translate(545px,285px) rotate(0deg)}
+.ticket{opacity:1}
+.gap{opacity:1}
+.curve{stroke-dasharray:456 456}
+.curve{stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){
+.forecast{animation:k-forecast 6.7s linear infinite}
+@keyframes k-forecast{
+0%{transform:translate(307px,285px) rotate(0deg)}
+16%{transform:translate(307px,285px) rotate(0deg)}
+17.8%{transform:translate(318.9px,250px) rotate(0deg)}
+19.6%{transform:translate(330.8px,219px) rotate(0deg)}
+21.4%{transform:translate(342.7px,192px) rotate(0deg)}
+23.2%{transform:translate(354.6px,169px) rotate(0deg)}
+25%{transform:translate(366.5px,148px) rotate(0deg)}
+26.8%{transform:translate(378.4px,132px) rotate(0deg)}
+28.6%{transform:translate(390.3px,119px) rotate(0deg)}
+30.4%{transform:translate(402.2px,110px) rotate(0deg)}
+32.2%{transform:translate(414.1px,105px) rotate(0deg)}
+34%{transform:translate(426px,103px) rotate(0deg)}
+35.8%{transform:translate(437.9px,105px) rotate(0deg)}
+37.6%{transform:translate(449.79999999999995px,110px) rotate(0deg)}
+39.400000000000006%{transform:translate(461.70000000000005px,119px) rotate(0deg)}
+41.2%{transform:translate(473.6px,132px) rotate(0deg)}
+43%{transform:translate(485.5px,148px) rotate(0deg)}
+44.8%{transform:translate(497.4px,169px) rotate(0deg)}
+46.6%{transform:translate(509.29999999999995px,192px) rotate(0deg)}
+48.4%{transform:translate(521.2px,219px) rotate(0deg)}
+50.2%{transform:translate(533.1px,250px) rotate(0deg)}
+52%{transform:translate(545px,285px) rotate(0deg)}
+94%{transform:translate(545px,285px) rotate(0deg)}
+95%{transform:translate(307px,285px) rotate(0deg)}
+100%{transform:translate(307px,285px) rotate(0deg)}
+}
+.ticket{animation:k-ticket 6.7s linear infinite}
+@keyframes k-ticket{
+0%{opacity:0}
+11%{opacity:0}
+15%{opacity:1}
+85%{opacity:1}
+91%{opacity:0}
+100%{opacity:0}
+}
+.gap{animation:k-gap 6.7s linear infinite}
+@keyframes k-gap{
+0%{opacity:0}
+54%{opacity:0}
+61%{opacity:1}
+82%{opacity:1}
+88%{opacity:0}
+100%{opacity:0}
+}
+.curve{animation:k-curve 6.7s linear infinite}
+@keyframes k-curve{
+0%{stroke-dashoffset:456}
+16%{stroke-dashoffset:456}
+17.8%{stroke-dashoffset:419.4}
+19.6%{stroke-dashoffset:386.3}
+21.4%{stroke-dashoffset:356.5}
+23.2%{stroke-dashoffset:330}
+25%{stroke-dashoffset:306.7}
+26.8%{stroke-dashoffset:286.5}
+28.6%{stroke-dashoffset:269}
+30.4%{stroke-dashoffset:254.1}
+32.2%{stroke-dashoffset:241}
+34%{stroke-dashoffset:228.9}
+35.8%{stroke-dashoffset:216.9}
+37.6%{stroke-dashoffset:203.8}
+39.400000000000006%{stroke-dashoffset:188.8}
+41.2%{stroke-dashoffset:171.4}
+43%{stroke-dashoffset:151.1}
+44.8%{stroke-dashoffset:127.9}
+46.6%{stroke-dashoffset:101.4}
+48.4%{stroke-dashoffset:71.6}
+50.2%{stroke-dashoffset:38.4}
+52%{stroke-dashoffset:1.9}
+86%{stroke-dashoffset:0}
+94%{stroke-dashoffset:456}
+100%{stroke-dashoffset:456}
+}
+}
+</style>
+<rect x="0" y="0" width="960" height="405" fill="#f7f1e3"/>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<path d="M44 324H916" stroke="#685642" stroke-width="2" fill="none" />
+<rect x="61" y="75.97" width="88" height="247.03" fill="#a6c8b6"/><text x="105" y="59.97" font-size="33" font-weight="600" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">7058</text><text x="105" y="370" font-size="30" fill="#342c21" text-anchor="middle">22 окт</text>
+<rect x="263" y="322.23" width="88" height="0.7699999999999818" fill="#aa391b"/><text x="307" y="306.23" font-size="33" font-weight="600" fill="#aa391b" text-anchor="middle" font-family="Georgia,Times New Roman,serif">22</text><text x="307" y="370" font-size="30" fill="#342c21" text-anchor="middle">29 окт</text>
+<rect x="501" y="138.93" width="88" height="184.07" fill="#a6c8b6"/><text x="545" y="122.93" font-size="33" font-weight="600" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">5259</text><text x="545" y="370" font-size="30" fill="#342c21" text-anchor="middle">5 ноя</text>
+<rect x="809" y="103.58" width="88" height="219.42000000000002" fill="#a6c8b6"/><text x="853" y="87.58" font-size="33" font-weight="600" fill="#342c21" text-anchor="middle" font-family="Georgia,Times New Roman,serif">6269</text><text x="853" y="370" font-size="30" fill="#342c21" text-anchor="middle">12 ноя</text>
+<text x="425" y="54" font-size="31" fill="#aa391b" text-anchor="middle" font-family="Georgia,Times New Roman,serif">Прогноз на 5 ноября</text>
+<g class="curve">
+<path d="M307 285Q426 -79 545 285" stroke="#aa391b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="ticket">
+<g class="forecast">
+<rect x="-33" y="-23" width="66" height="46" fill="#fffaf0" stroke="#aa391b" stroke-width="2"/><text x="0" y="11" font-size="33" font-weight="600" fill="#aa391b" text-anchor="middle" font-family="Georgia,Times New Roman,serif">22</text>
+</g>
+</g>
+<g class="gap">
+<path d="M599 139h15v183h-15" stroke="#aa391b" stroke-width="3" fill="none" /><text x="631" y="202" font-size="26" fill="#aa391b">Ошибка</text><text x="627" y="248" font-size="43" font-weight="600" fill="#aa391b" font-family="Georgia,Times New Roman,serif">5237</text>
+</g>
+</g>
+</svg>

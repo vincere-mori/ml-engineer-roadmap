@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What the store knew on Monday | ML Engineer Roadmap</title>
+<meta name="description" content="Build features in Python and SQL. Check which orders the store actually knew about at prediction time.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/03-data/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/03-data/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/03-data/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What the store knew on Monday | ML Engineer Roadmap">
+<meta property="og:description" content="Build features in Python and SQL. Check which orders the store actually knew about at prediction time.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/03-data/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/03-data/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/03-data/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/" aria-current="page"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 3 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/" aria-current="page"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>What the store knew on Monday</h1><a class="jump" href="#which-orders-count"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Count purchases without using future data</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>A purchase happens on Sunday. The warehouse receives the record on Tuesday. An export you pull today will show the sale on Sunday. A model that ran on Monday had no way to know about it.</p>
+<p>That small difference between event time and arrival time is enough to make a test score look better than the model could ever do in use.</p>
+<h2 id="which-orders-count">Which orders count?</h2>
+<p>The store prepares its call list at the start of day 180. It uses purchases from the previous 90 days. For this exercise a row stamped as received on day 180 arrives <strong>after</strong> the list is ready.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Purchase day</th>
+<th style="text-align: right;">Received on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">90</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">91</td>
+</tr>
+<tr>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">179</td>
+</tr>
+<tr>
+<td style="text-align: right;">179</td>
+<td style="text-align: right;">180</td>
+</tr>
+</tbody>
+</table></div>
+<p>All four rows belong to one customer. Count the purchases the store can use. How many days have passed since the most recent one?</p>
+<details>
+<summary><strong>Check your answer</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/cutoff.en.svg" alt="Only the orders from days 90 and 178 qualify for the day 180 forecast." /></p>
+<p>Keep days 90 and 178. Day 89 is too old and the record for day 179 arrived too late. The two features for this customer are a purchase count of 2 and a recency of 2 days.</p>
+</details>
+
+<h2 id="try-the-filter-in-sql">Try the filter in SQL</h2>
+<p>If you're new to SQL, practice <code>SELECT</code>, <code>WHERE</code> and <code>GROUP BY</code> in <a href="https://sqlbolt.com/" target="_blank" rel="noopener">SQLBolt</a>. Then paste this example into <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a> or a Python script. SQLite comes with Python and the table lives in memory.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>import sqlite3
+
+db = sqlite3.connect(&quot;:memory:&quot;)
+db.execute(&quot;CREATE TABLE orders (customer INTEGER, day INTEGER, received INTEGER)&quot;)
+orders = [(12, 89, 90), (12, 90, 91), (12, 178, 179), (12, 179, 180)]
+db.executemany(&quot;INSERT INTO orders VALUES (?, ?, ?)&quot;, orders)</code></pre></div>
+<p>Write a query in a Python string called <code>query</code>. Return each customer’s ID, days since their last purchase and purchase count. The list goes out at the start of day 180 and covers the previous 90 days. Account for when the store learned about each purchase.</p>
+<p>Run your query.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>print(db.execute(query).fetchall())</code></pre></div>
+<p>Try one more row in the same database. Customer 13 bought on day 179 and the record arrived on day 181. Should this customer appear?</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>db.execute(&quot;INSERT INTO orders VALUES (13, 179, 181)&quot;)
+print(db.execute(query).fetchall())</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Picture running this on the morning of day 180. Which rows could you have seen by then? Decide which end of the 90-day window is inclusive before finding the latest purchase.</p>
+</details>
+
+<details>
+<summary><strong>Check the rows without seeing SQL</strong></summary>
+
+
+<p>Both runs should return <code>[(12, 2, 2)]</code>. The last purchase was two days ago and there were two purchases. The store won’t see customer 13’s order until tomorrow.</p>
+</details>
+
+<details>
+<summary><strong>Compare queries and spot the leak</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>query = &#39;&#39;&#39;
+SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
+FROM orders
+WHERE day &gt;= 90 AND day &lt; 180 AND received &lt; 180
+GROUP BY customer
+ORDER BY customer
+&#39;&#39;&#39;
+print(db.execute(query).fetchall())</code></pre></div>
+<p>Remove <code>AND received &lt; 180</code> and run the query again. Customer 12 now has <code>(12, 1, 3)</code>. If you added customer 13, that row appears too. Both changes use information the store didn’t have yet.</p>
+</details>
+
+<details>
+<summary><strong>Check the SQL result with pandas</strong></summary>
+
+
+<p>Restore <code>received &lt; 180</code> in <code>query</code> if you removed it. Keep the same session with <code>db</code> open. If you’re running locally, install pandas with <code>python -m pip install pandas</code>.</p>
+<p>Fill in <code>pandas_snapshot</code> without using SQL. Return a list of <code>(customer, recency, purchases)</code> tuples sorted by customer ID. It should still work tomorrow when <code>today</code> changes.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>import pandas as pd
+
+orders_df = pd.read_sql_query(&quot;SELECT * FROM orders&quot;, db)
+
+def pandas_snapshot(frame, today):
+    return None</code></pre></div>
+<p>Both numbers for customer 12 are two. Swapping the columns would go unnoticed. Try two more customers. You should get three <code>True</code> values.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>sample = pd.DataFrame(
+    [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
+    columns=orders_df.columns,
+)
+print(pandas_snapshot(sample, 180) == [(14, 15, 2)])
+print(pandas_snapshot(sample, 181) == [(14, 11, 3)])
+print(pandas_snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Filter for what was visible that morning before grouping. Which purchase first appears on the morning of day 181?</p>
+</details>
+
+<details>
+<summary><strong>Check the code and dates</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>def pandas_snapshot(frame, today):
+    visible = frame[
+        (frame[&quot;day&quot;] &gt;= today - 90)
+        &amp; (frame[&quot;day&quot;] &lt; today)
+        &amp; (frame[&quot;received&quot;] &lt; today)
+    ]
+    rows = []
+    for customer, group in visible.groupby(&quot;customer&quot;, sort=True):
+        rows.append((customer, today - group[&quot;day&quot;].max(), len(group)))
+    return rows</code></pre></div>
+<p>On day 180, the last known purchase for customer 14 was on day 165. The next morning the purchase from day 170 becomes visible. Recency falls even though nobody placed a new order overnight.</p>
+</details>
+
+</details>
+
+<h2 id="what-about-customers-who-bought-nothing">What about customers who bought nothing?</h2>
+<p>They don't appear in the query result. If they need a score too, start from the customer table and use a <code>LEFT JOIN</code>. Before filling missing counts with zero, check whether yesterday's file actually arrived.</p>
+<details>
+<summary><strong>Working with larger tables</strong></summary>
+
+
+<p>When you <a href="https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html" target="_blank" rel="noopener">join orders to a customer lookup</a>, try <code>validate="many_to_one"</code>. Add a duplicate customer to the lookup and see what fails.</p>
+<p>Once you need each customer's previous purchase, try <a href="https://www.postgresql.org/docs/current/tutorial-window.html" target="_blank" rel="noopener">window functions</a>. To reconstruct features at many prediction times, see <a href="https://docs.feast.dev/getting-started/concepts/point-in-time-joins" target="_blank" rel="noopener">point-in-time joins</a>. <a href="https://sql-ex.ru/" target="_blank" rel="noopener">SQL-EX</a> has more practice queries.</p>
+</details>
+
+<h2 id="run-the-store-example">Run the store example</h2>
+<p>These commands use Git and Python 3.10 or later. If you already have a copy, run the last two from the repository root. The <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">script</a> generates purchases for 2,000 fictional customers. The <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/test_churn.py" target="_blank" rel="noopener">tests</a> cover late and duplicate records.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+python lab/churn.py
+python -m unittest discover -s lab</code></pre></div>
+<p>Keep the output for the next chapter. We'll use the two lines under <code>day=130</code> to decide which list to send.</p>
+<h2 id="the-same-order-arrived-twice">The same order arrived twice</h2>
+<p>The register resent an order a day later. This time it named a different customer. Should that correction break yesterday's report?</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=snapshot-task" target="_blank" rel="noopener">Solve in Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">molab</a> / exercise 4 <code>snapshot</code></p>
+<details>
+<summary><strong>Implement <code>snapshot</code> and run the tests</strong></summary>
+
+
+<p>Implement <code>snapshot(orders, day)</code>. Each row is a <code>Purchase(event_id, customer, day, received)</code>. Return <code>{customer: (days_since_last_order, order_count)}</code>.</p>
+<p>Keep the previous 90 days of purchases, including the left edge and excluding the cutoff day. Only use rows received strictly before the cutoff. Within that set, count an event ID once. Raise <code>ValueError</code> if the customer or purchase day disagrees for the same ID. Two IDs on the same day are two orders.</p>
+<p>To <a href="../../en/notebooks/#coding-exercises">work locally</a>, edit <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a> and run this from the project root.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/check_practice.py Snapshot</code></pre></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Filter for what had arrived first. A future correction must not break an earlier report. Measure age from the purchase date.</p>
+</details>
+
+<details>
+<summary><strong>Check the code and interpret the result</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="python"><code>def snapshot(orders, day):
+    seen = {}
+    rows = {}
+    for order in orders:
+        if order.received &gt;= day or not day - 90 &lt;= order.day &lt; day:
+            continue
+
+        key = order.event_id
+        value = (order.customer, order.day)
+        if key in seen:
+            if seen[key] != value:
+                raise ValueError(key)
+            continue
+        seen[key] = value
+
+        age = day - order.day
+        last, count = rows.get(order.customer, (age, 0))
+        rows[order.customer] = (min(last, age), count + 1)
+    return rows</code></pre></div>
+<p>Reverse the input. Which test catches a policy of always keeping the last copy of an order?</p>
+</details>
+
+</details>
+
+<details>
+<summary><strong>Code review</strong> / Can you reproduce Monday's report on Friday?</summary>
+
+
+<p>Save a snapshot for the start of day 130. Add an order placed on day 129 but received on day 131. Rebuild snapshots for days 130 and 132.</p>
+<p>Run the same test against SQL and <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">features</a>. The first snapshot must stay unchanged. The second includes a three-day-old purchase. If it's one day old, you've measured age from ingestion.</p>
+<p>For training on day 90, the last possible purchase in the label window is on day 119. Allow two days for reporting. All labels are available at the start of day 122.</p>
+</details>
+
+</div>
+<div class="navEnd"><a class="prevLink" href="../../en/02-math/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Back</a><a class="nextLink" href="../../en/04-classical-ml/">Chapter 4. Comparing models<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/03_data.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#which-orders-count"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Which orders count?</a>
+<a href="#try-the-filter-in-sql"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Try the filter in SQL</a>
+<a href="#what-about-customers-who-bought-nothing"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>What about customers who bought nothing?</a>
+<a href="#run-the-store-example"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Run the store example</a>
+<a href="#the-same-order-arrived-twice"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>The same order arrived twice</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/" aria-current="page"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

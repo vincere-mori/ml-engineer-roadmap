@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Первая работа в ML | ML Engineer Roadmap</title>
+<meta name="description" content="Разбери вакансию ML-инженера и подготовь рассказ о проекте, выборе метрики и ошибках на собеседовании.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/09-career/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/09-career/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/09-career/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Первая работа в ML | ML Engineer Roadmap">
+<meta property="og:description" content="Разбери вакансию ML-инженера и подготовь рассказ о проекте, выборе метрики и ошибках на собеседовании.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/09-career/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/09-career/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/09-career/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/" aria-current="page"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Глава 9 из 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/" aria-current="page"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>Первая работа в ML</h1><a class="jump" href="#как-рассказать-о-проекте"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Описать свой проект в резюме</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>У двух вакансий с названием ML Engineer может быть мало общего. В одной команде предстоит ставить эксперименты и обучать модели, в другой основная работа связана с инфраструктурой и скоростью сервиса.</p>
+<p>При поиске первой работы полезно сохранить несколько интересных вакансий и выписать из них задачи. Так проще понять, какие пробелы стоит закрыть до собеседования и о каком проекте рассказать на встрече.</p>
+<h2 id="как-читать-вакансии">Как читать вакансии</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Что пишут</th>
+<th>Что стоит уточнить у команды</th>
+<th>Что показать из своего проекта</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Строить признаки</td>
+<td>Когда данные становятся доступны?</td>
+<td>Запрос на дату прогноза и тест на поздний заказ</td>
+</tr>
+<tr>
+<td>Улучшать модель</td>
+<td>С чем сравнивают и как принимают решение о выпуске?</td>
+<td>Изменения по группам и пример новой ошибки</td>
+</tr>
+<tr>
+<td>Поддерживать сервис</td>
+<td>Кто разбирает сбои и как часто бывают дежурства?</td>
+<td>Замер задержки, журнал и проверку отката</td>
+</tr>
+<tr>
+<td>Развивать RAG</td>
+<td>Кто обновляет статьи и проверяет ответы?</td>
+<td>Вопрос, где модель ответила без достаточных оснований</td>
+</tr>
+</tbody>
+</table></div>
+<p>Если ты уже работаешь в бэкенде, начни с <a href="../../ru/07-mlops/">запуска чужой модели</a> и воспроизведи её обучение. Если приходишь из аналитики, возьми знакомую витрину и проверь, какие столбцы были доступны на момент принятия решения.</p>
+<h2 id="как-рассказать-о-проекте">Как рассказать о проекте</h2>
+<p>Возьми один расчёт, который ты повторил сам. В первой строке скажи, какое решение нужно было принять. Во второй укажи, с чем сравнивал результат и на каких данных.</p>
+<details>
+<summary><strong>Проверить свои две строки</strong></summary>
+
+
+<p>Дай их коллеге без ссылки на проект. Может ли он сказать, что ты измерил, на каких данных и какое решение принял? Если написал «удержал клиентов», покажи, где измерял эффект звонков.</p>
+</details>
+
+<details>
+<summary><strong>Пример для учебного проекта из главы 4</strong></summary>
+
+
+<p>Сравнил два способа отбора 100 клиентов для звонка на искусственной истории заказов. На тестовой дате правило по давности покупки нашло 70 клиентов без повторной покупки за месяц, модель по группам нашла 67.</p>
+<p>Здесь можно объяснить выбор правила. Утверждать, что звонки снизили отток, пока нельзя. Для этого потребуются результаты самого обзвона.</p>
+</details>
+
+<p>Если пока нечего показать, начни с <a href="../../ru/10-projects/#прогноз-на-завтра">проекта про велопрокат</a> и вернись с результатом. В описании укажи, как далеко вперёд делал прогноз и какие данные были доступны на тот момент.</p>
+<p>Сохрани в репозитории результаты запусков, на которые ссылаешься в резюме. Перед собеседованием проверь ссылку в браузере без авторизации.</p>
+<h2 id="где-искать">Где искать</h2>
+<p><a href="https://career.habr.com/vacancies" target="_blank" rel="noopener">Хабр Карьера</a>, <a href="https://hh.ru" target="_blank" rel="noopener">hh.ru</a>, <a href="https://getmatch.ru" target="_blank" rel="noopener">getmatch</a>, <a href="https://ods.ai" target="_blank" rel="noopener">ODS</a>. Для стажировки проверь сроки, нагрузку и требования к курсу обучения на сайте программы. Например, у Яндекса есть <a href="https://yandex.ru/yaintern/internship" target="_blank" rel="noopener">страница стажировок</a>.</p>
+<p>При обсуждении предложения уточни сумму до или после налогов, фиксированную часть, условия премии и дежурства. Сравни предложения за один и тот же период.</p>
+<h2 id="зарплаты">Зарплаты</h2>
+<p>В таблице собраны вилки за 2025-2026 годы в тысячах рублей. Для 2027 года в источнике пока нет данных.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Локация</th>
+<th style="text-align: right;">Junior</th>
+<th style="text-align: right;">Middle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Москва</td>
+<td style="text-align: right;">104-181</td>
+<td style="text-align: right;">200-300</td>
+</tr>
+<tr>
+<td>Петербург</td>
+<td style="text-align: right;">90-147</td>
+<td style="text-align: right;">180-250</td>
+</tr>
+<tr>
+<td>Регионы</td>
+<td style="text-align: right;">70-122</td>
+<td style="text-align: right;">128-200</td>
+</tr>
+<tr>
+<td>Удалёнка</td>
+<td style="text-align: right;">61-150</td>
+<td style="text-align: right;">150-260</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Локация</th>
+<th style="text-align: right;">Senior</th>
+<th style="text-align: right;">Lead / Architect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Москва</td>
+<td style="text-align: right;">290-400</td>
+<td style="text-align: right;">375-550</td>
+</tr>
+<tr>
+<td>Петербург</td>
+<td style="text-align: right;">300-420</td>
+<td style="text-align: right;">380-442</td>
+</tr>
+<tr>
+<td>Регионы</td>
+<td style="text-align: right;">296-346</td>
+<td style="text-align: right;">365-528</td>
+</tr>
+<tr>
+<td>Удалёнка</td>
+<td style="text-align: right;">275-400</td>
+<td style="text-align: right;">320-460</td>
+</tr>
+</tbody>
+</table></div>
+<p>По данным <a href="https://edu.habr.com/professions/ml-inzhener" target="_blank" rel="noopener">Хабр Образования</a>. Уровень дохода стажёров отдельно не указан. В источнике также не уточняется, вычтен ли налог.</p>
+<p>Для сравнения своего оффера смотри вакансии по нужной роли, городу и формату работы на <a href="https://career.habr.com/vacancies" target="_blank" rel="noopener">Хабр Карьере</a>, <a href="https://getmatch.ru" target="_blank" rel="noopener">getmatch</a> и <a href="https://hh.ru" target="_blank" rel="noopener">hh.ru</a>.</p>
+<h2 id="как-готовиться">Как готовиться</h2>
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/questions.md" target="_blank" rel="noopener">списке вопросов</a> есть подсказки к ответам. Попробуй сначала ответить вслух и только потом заглянуть в подсказку. Пересказать определение ROC-AUC обычно проще, чем объяснить, почему для своей задачи ты выбрал другую метрику.</p>
+<details>
+<summary><strong>На ревью</strong> / Как ответить на вопрос «Сколько клиентов вы удержали?»</summary>
+
+
+<p>Возьми <a href="../../ru/review/">результаты эксперимента</a>. Объясни, что означает 72 из 100, кому не звонили и что осталось неизвестным.</p>
+<p>Если в резюме написано «удержал 72 клиента», исправь строку. Мы знаем, кто не сделал следующую покупку в симуляции. Эффект звонка никто не измерял. Предложи проверку, после которой можно будет обсуждать удержание.</p>
+</details>
+
+<p><a href="../../ru/10-projects/">Ещё проект</a></p></div>
+<div class="navEnd"><a class="prevLink" href="../../ru/08-system-design/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Назад</a><a class="nextLink" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/interview/README.md">Вопросы и задачи для собеседования<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/09_career.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#как-читать-вакансии"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как читать вакансии</a>
+<a href="#как-рассказать-о-проекте"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как рассказать о проекте</a>
+<a href="#где-искать"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Где искать</a>
+<a href="#зарплаты"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Зарплаты</a>
+<a href="#как-готовиться"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как готовиться</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/" aria-current="page"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>
