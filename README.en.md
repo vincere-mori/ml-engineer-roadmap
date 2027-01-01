@@ -7,7 +7,7 @@
 
 <div align="center">
 
-[Русский](README.md) / **English** / [Books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md) &nbsp; <a href="https://github.com/vincere-mori/ml-engineer-roadmap#top" title="Click Star at the top of the repository"><img src="assets/star.en.svg" height="34" align="middle" alt="Star on GitHub"></a>
+[Русский](README.md) / **English** / [Books](docs/en/11_resources.md#free-books) / [FAQ](docs/en/notebooks.md) &nbsp; <a href="https://github.com/vincere-mori/ml-engineer-roadmap#top"><img src="assets/star.en.svg" height="34" align="middle" alt="Star on GitHub"></a> <sub>&nbsp;Click&nbsp;<strong>Star</strong>&nbsp;at&nbsp;the&nbsp;top</sub>
 
 </div>
 
