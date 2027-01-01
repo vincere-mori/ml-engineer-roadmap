@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc">
+<title id="title">Покупка и дата поступления</title>
+<desc id="desc">Для прогноза на день 180 подходят заказы за дни 90 и 178.</desc>
+<style>
+.sale0{transform:translate(140px,276px) rotate(-6deg)}
+@media (prefers-reduced-motion:no-preference){
+.sale0{animation:k-sale0 7.5s ease-in-out infinite}
+@keyframes k-sale0{
+0%{transform:translate(153px,243px) rotate(0deg)}
+6.4%{transform:translate(153px,243px) rotate(0deg)}
+12%{transform:translate(153px,224px) rotate(0deg)}
+22%{transform:translate(153px,224px) rotate(0deg)}
+32%{transform:translate(140px,276px) rotate(-6deg)}
+92%{transform:translate(140px,276px) rotate(-6deg)}
+100%{transform:translate(153px,243px) rotate(0deg)}
+}}
+.mark0{stroke-dasharray:80 80}
+@media (prefers-reduced-motion:no-preference){
+.mark0{animation:k-mark0 7.5s ease-in-out infinite}
+@keyframes k-mark0{
+0%{stroke-dashoffset:80}
+18.4%{stroke-dashoffset:80}
+22.8%{stroke-dashoffset:0}
+91.333%{stroke-dashoffset:0}
+100%{stroke-dashoffset:80}
+}}
+.why0{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.why0{animation:k-why0 7.5s ease-in-out infinite}
+@keyframes k-why0{
+0%{opacity:0}
+30.533%{opacity:0}
+34%{opacity:1}
+93.6%{opacity:1}
+96.533%{opacity:0}
+100%{opacity:0}
+}}
+.sale1{transform:translate(371px,224px) rotate(0deg)}
+@media (prefers-reduced-motion:no-preference){
+.sale1{animation:k-sale1 7.5s ease-in-out infinite}
+@keyframes k-sale1{
+0%{transform:translate(371px,243px) rotate(0deg)}
+10%{transform:translate(371px,243px) rotate(0deg)}
+15.6%{transform:translate(371px,224px) rotate(0deg)}
+92%{transform:translate(371px,224px) rotate(0deg)}
+100%{transform:translate(371px,243px) rotate(0deg)}
+}}
+.sale2{transform:translate(589px,224px) rotate(0deg)}
+@media (prefers-reduced-motion:no-preference){
+.sale2{animation:k-sale2 7.5s ease-in-out infinite}
+@keyframes k-sale2{
+0%{transform:translate(589px,243px) rotate(0deg)}
+13.6%{transform:translate(589px,243px) rotate(0deg)}
+19.2%{transform:translate(589px,224px) rotate(0deg)}
+92%{transform:translate(589px,224px) rotate(0deg)}
+100%{transform:translate(589px,243px) rotate(0deg)}
+}}
+.sale3{transform:translate(820px,276px) rotate(6deg)}
+@media (prefers-reduced-motion:no-preference){
+.sale3{animation:k-sale3 7.5s ease-in-out infinite}
+@keyframes k-sale3{
+0%{transform:translate(807px,243px) rotate(0deg)}
+17.2%{transform:translate(807px,243px) rotate(0deg)}
+22.8%{transform:translate(807px,224px) rotate(0deg)}
+40%{transform:translate(807px,224px) rotate(0deg)}
+50%{transform:translate(820px,276px) rotate(6deg)}
+92%{transform:translate(820px,276px) rotate(6deg)}
+100%{transform:translate(807px,243px) rotate(0deg)}
+}}
+.mark3{stroke-dasharray:80 80}
+@media (prefers-reduced-motion:no-preference){
+.mark3{animation:k-mark3 7.5s ease-in-out infinite}
+@keyframes k-mark3{
+0%{stroke-dashoffset:80}
+36.4%{stroke-dashoffset:80}
+40.8%{stroke-dashoffset:0}
+91.333%{stroke-dashoffset:0}
+100%{stroke-dashoffset:80}
+}}
+.why3{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.why3{animation:k-why3 7.5s ease-in-out infinite}
+@keyframes k-why3{
+0%{opacity:0}
+48.533%{opacity:0}
+52%{opacity:1}
+93.6%{opacity:1}
+96.533%{opacity:0}
+100%{opacity:0}
+}}
+.question{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.question{animation:k-question 7.5s ease-in-out infinite}
+@keyframes k-question{
+0%{opacity:1}
+51.467%{opacity:1}
+54.933%{opacity:0}
+96.667%{opacity:0}
+100%{opacity:1}
+}}
+.total{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.total{animation:k-total 7.5s ease-in-out infinite}
+@keyframes k-total{
+0%{opacity:0}
+54.933%{opacity:0}
+58.667%{opacity:1}
+93.6%{opacity:1}
+96.533%{opacity:0}
+100%{opacity:0}
+}}
+</style>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="960" height="460" rx="0" fill="#f4eedf" stroke="none" stroke-width="1"/>
+<text x="52" y="57" font-size="37" font-weight="600" fill="#352a21" text-anchor="start" font-family="Georgia,Times New Roman,serif">Что известно к утру 180-го дня?</text>
+<path d="M51 81H909" fill="none" stroke="#957f65" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="53" y="119" font-size="22" font-weight="400" fill="#6b5a47" text-anchor="start" >Заказы за предыдущие 90 дней</text>
+<text x="906" y="119" font-size="22" font-weight="400" fill="#6b5a47" text-anchor="end" >Получены до дня 180</text>
+<path d="M260 145V359M699 145V359" fill="none" stroke="#ad9374" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<rect x="263" y="146" width="432" height="212" rx="0" fill="#dae1ca" stroke="none" stroke-width="1"/>
+<text x="479" y="340" font-size="20" font-weight="600" fill="#176759" text-anchor="middle" >В расчёте</text>
+<defs>
+<g id="order0">
+<rect x="-91" y="-70" width="186" height="146" rx="0" fill="#3f321f22" stroke="none" stroke-width="1"/>
+<path d="M-93-72H93V-7a7 7 0 0 0 0 14V72H-93V7a7 7 0 0 0 0-14Z" fill="#fff9eb" stroke="#6b5a47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83 0H83" fill="none" stroke="#8e816b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="-72" y="-42" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Купили</text>
+<text x="70" y="-19" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">89</text>
+<text x="-72" y="27" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Узнали</text>
+<text x="70" y="56" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">90</text>
+</g>
+</defs>
+<defs>
+<g id="order1">
+<rect x="-91" y="-70" width="186" height="146" rx="0" fill="#3f321f22" stroke="none" stroke-width="1"/>
+<path d="M-93-72H93V-7a7 7 0 0 0 0 14V72H-93V7a7 7 0 0 0 0-14Z" fill="#fff9eb" stroke="#6b5a47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83 0H83" fill="none" stroke="#8e816b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="-72" y="-42" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Купили</text>
+<text x="70" y="-19" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">90</text>
+<text x="-72" y="27" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Узнали</text>
+<text x="70" y="56" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">91</text>
+</g>
+</defs>
+<defs>
+<g id="order2">
+<rect x="-91" y="-70" width="186" height="146" rx="0" fill="#3f321f22" stroke="none" stroke-width="1"/>
+<path d="M-93-72H93V-7a7 7 0 0 0 0 14V72H-93V7a7 7 0 0 0 0-14Z" fill="#fff9eb" stroke="#6b5a47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83 0H83" fill="none" stroke="#8e816b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="-72" y="-42" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Купили</text>
+<text x="70" y="-19" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">178</text>
+<text x="-72" y="27" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Узнали</text>
+<text x="70" y="56" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">179</text>
+</g>
+</defs>
+<defs>
+<g id="order3">
+<rect x="-91" y="-70" width="186" height="146" rx="0" fill="#3f321f22" stroke="none" stroke-width="1"/>
+<path d="M-93-72H93V-7a7 7 0 0 0 0 14V72H-93V7a7 7 0 0 0 0-14Z" fill="#fff9eb" stroke="#6b5a47" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83 0H83" fill="none" stroke="#8e816b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<text x="-72" y="-42" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Купили</text>
+<text x="70" y="-19" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">179</text>
+<text x="-72" y="27" font-size="17" font-weight="400" fill="#6b5a47" text-anchor="start" >Узнали</text>
+<text x="70" y="56" font-size="35" font-weight="600" fill="#352a21" text-anchor="end" font-family="Georgia,Times New Roman,serif">180</text>
+</g>
+</defs>
+<g class="why0">
+<text x="153" y="177" font-size="21" font-weight="600" fill="#a8351a" text-anchor="middle" >Слишком рано</text>
+</g>
+<g class="sale0">
+<use xlink:href="#order0" x="0" y="0"/>
+<g class="mark0">
+<path d="M13-12l62-5" fill="none" stroke="#a8351a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<g class="sale1">
+<use xlink:href="#order1" x="0" y="0"/>
+</g>
+<g class="sale2">
+<use xlink:href="#order2" x="0" y="0"/>
+</g>
+<g class="why3">
+<text x="807" y="177" font-size="21" font-weight="600" fill="#a8351a" text-anchor="middle" >Узнали поздно</text>
+</g>
+<g class="sale3">
+<use xlink:href="#order3" x="0" y="0"/>
+<g class="mark3">
+<path d="M8 60l68-4" fill="none" stroke="#a8351a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+<path d="M52 376H906" fill="none" stroke="#957f65" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<g class="question">
+<text x="479" y="426" font-size="29" font-weight="400" fill="#6b5a47" text-anchor="middle" font-family="Georgia,Times New Roman,serif">Какие две даты нужно проверить?</text>
+</g>
+<g class="total">
+<text x="479" y="426" font-size="28" font-weight="600" fill="#176759" text-anchor="middle" font-family="Georgia,Times New Roman,serif">Две покупки. С последней прошло 180 - 178 = 2 дня.</text>
+</g>
+</g>
+</svg>

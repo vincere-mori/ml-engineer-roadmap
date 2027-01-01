@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="true">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Python и первые тесты | ML Engineer Roadmap</title>
+<meta name="description" content="В кассовом отчёте задвоился заказ. Найди повтор на чеке, напиши функцию на Python и проверь её на трёх тестах.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/01-foundations/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/01-foundations/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/01-foundations/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Python и первые тесты | ML Engineer Roadmap">
+<meta property="og:description" content="В кассовом отчёте задвоился заказ. Найди повтор на чеке, напиши функцию на Python и проверь её на трёх тестах.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/01-foundations/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+<script src="../../exercise.js" defer></script>
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/01-foundations/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/01-foundations/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><h1>Python и первые тесты</h1><p>В кассовом отчёте задвоился заказ. Найди повтор на чеке, напиши функцию на Python и проверь её на трёх тестах.</p><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/" aria-current="page"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="scene" id="exercise"><div class="details"><div class="words"><div class="byline"><a href="../../">Глава 1</a><i></i>Python и первые тесты</div><h1>Сколько <br>в кассе?</h1><p>Один заказ попал в отчёт дважды. Вычеркни лишнюю строку и проверь выручку за день.</p></div><div class="answer"><form class="submit"><button type="submit" class="try">Проверить <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button><button type="button" class="undo" title="Сбросить" aria-label="Сбросить"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-reset"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 2.3 8"/></svg></button></form><div class="feedback"><span role="status" class="report"></span><button type="button" class="moreQ" hidden></button></div></div></div><div class="thing"><div class="bill" role="group" aria-label="Кассовый отчёт"><canvas class="print" aria-hidden="true"></canvas><button class="record" type="button" data-row="0" style="--j:0" aria-label="Исключить строку 1, заказ 7, 500 рублей" aria-pressed="false"><i aria-hidden="true"></i></button><button class="record" type="button" data-row="1" style="--j:1" aria-label="Исключить строку 2, заказ 7, 500 рублей" aria-pressed="false"><i aria-hidden="true"></i></button><button class="record" type="button" data-row="2" style="--j:2" aria-label="Исключить строку 3, заказ 8, 500 рублей" aria-pressed="false"><i aria-hidden="true"></i></button><span class="sr total"></span></div></div></section><section class="board" id="python"><div class="explain"><h2>Тот же чек в Python</h2><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/" aria-current="page"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div>
+<p class="problem">Поле <code>event_id</code> хранит номер заказа, а <code>amount</code> его сумму. Что будет, если убрать заказ 8 вместо одного из двух заказов 7?</p>
+<div class="workshop"><div class="workarea"><div class="source"><div class="stmt"><span class="g">1</span>orders = [</div><button class="record" type="button" data-row="0" style="--j:0" aria-label="В коде. Исключить строку 1, заказ 7, 500 рублей" aria-pressed="false"><span class="g">2</span><span class="codeText">{<b>"event_id"</b>: <em>7</em>, <b>"amount"</b>: <em>500</em>},<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 435 28"><path d="M2 22Q258 9 430 7Q324 15 105 17" stroke="currentColor" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></span><i aria-hidden="true"></i></button><button class="record" type="button" data-row="1" style="--j:1" aria-label="В коде. Исключить строку 2, заказ 7, 500 рублей" aria-pressed="false"><span class="g">3</span><span class="codeText">{<b>"event_id"</b>: <em>7</em>, <b>"amount"</b>: <em>500</em>},<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 435 28"><path d="M2 22Q258 9 430 7Q324 15 105 17" stroke="currentColor" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></span><i aria-hidden="true"></i></button><button class="record" type="button" data-row="2" style="--j:2" aria-label="В коде. Исключить строку 3, заказ 8, 500 рублей" aria-pressed="false"><span class="g">4</span><span class="codeText">{<b>"event_id"</b>: <em>8</em>, <b>"amount"</b>: <em>500</em>},<svg aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 435 28"><path d="M2 22Q258 9 430 7Q324 15 105 17" stroke="currentColor" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg></span><i aria-hidden="true"></i></button><div class="stmt"><span class="g">5</span>]</div></div><div class="sideNote"><svg class="pencil" aria-hidden="true" viewBox="0 0 122 142" preserveAspectRatio="none"><path class="turn" d="M14 10Q12 118 109 111L85 85M109 111L84 131" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/><path class="brace" d="M6 5C48 4 9 67 53 68C14 70 47 129 5 135M61 68Q93 63 113 66L94 55M113 66L97 79" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/></svg><div class="scribble"><div class="marker"></div><span class="sr total"></span></div></div></div>
+<div class="actions"><div class="outcome" role="status"></div><button type="button" class="restart"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-reset"><path d="M4 4v6h6M4 10a8.3 8.3 0 1 1 2.3 8"/></svg>Сначала</button></div></div></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><h2 id="пример-с-повторными-заказами">Как убрать повторы</h2><details><summary>Исходный список заказов</summary><div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>orders = [
+    {&quot;event_id&quot;: 7, &quot;amount&quot;: 500},
+    {&quot;event_id&quot;: 7, &quot;amount&quot;: 500},
+    {&quot;event_id&quot;: 8, &quot;amount&quot;: 500},
+]</code></pre></div></details>
+<p>Напиши <code>unique_orders(orders)</code>. Верни список покупок в порядке первого появления. Точную копию пропусти, даже если между повторами есть другие заказы. Если под одним <code>event_id</code> пришли разные данные, вызови <code>ValueError</code>.</p>
+<p>Попробуй в <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a> или в файле <code>orders.py</code>. После функции и списка добавь подсчёт выручки.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>total = 0
+for order in unique_orders(orders):
+    total += order[&quot;amount&quot;]
+print(total)</code></pre></div>
+<p>Если запись <code>order["amount"]</code> пока непривычна, загляни в разделы 3 и 4 <a href="https://education.yandex.ru/handbook/python" target="_blank" rel="noopener">учебника по Python</a>.</p>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Сравни первую строку со второй, а потом с третьей. По какому полю видно, что покупка другая? Что придётся запомнить, чтобы заметить конфликт сумм?</p>
+</details>
+
+<details id="unittest">
+<summary><strong>Проверить свой код на трёх примерах</strong></summary>
+
+
+<p>Вставь тесты после своей функции. Они проверят повтор через строку, конфликт суммы и пустой список.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>import unittest
+
+class OrderTests(unittest.TestCase):
+    def test_duplicate(self):
+        a = {&quot;event_id&quot;: 7, &quot;user_id&quot;: 12, &quot;amount&quot;: 500}
+        b = {**a, &quot;event_id&quot;: 8}
+        self.assertEqual(unique_orders([a, b, a.copy()]), [a, b])
+
+    def test_conflict(self):
+        a = {&quot;event_id&quot;: 7, &quot;user_id&quot;: 12, &quot;amount&quot;: 500}
+        other = {**a, &quot;amount&quot;: 600}
+        self.assertRaises(ValueError, unique_orders, [a, other])
+
+    def test_empty(self):
+        self.assertEqual(unique_orders([]), [])
+
+suite = unittest.defaultTestLoader.loadTestsFromTestCase(OrderTests)
+unittest.TextTestRunner().run(suite)</code></pre></div>
+<p>Если видишь <code>OK</code>, попробуй ещё случай, где совпали номер и сумма, но сменился покупатель. Какой из трёх тестов ближе всего к нему?</p>
+</details>
+
+<details>
+<summary><strong>Сверить выручку и посмотреть решение</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/duplicates.svg" alt="Чек заказа 7 попал в отчёт дважды. У заказа 8 та же сумма, но другой номер. Выручка 1000 рублей." /></p>
+<p>Выручка <strong>1000 рублей</strong>. Повторился заказ 7. Заказ 8 считаем отдельно, хотя сумма та же.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def unique_orders(orders):
+    seen = {}
+    for order in orders:
+        key = order[&quot;event_id&quot;]
+        if key in seen and seen[key] != order:
+            raise ValueError(f&quot;Conflicting event {key}&quot;)
+        seen[key] = order
+    return list(seen.values())</code></pre></div>
+<p>Словарь хранит первую запись целиком. Если оставить только номера, конфликт сумм пройдёт незамеченным. При повторной записи того же ключа его место в словаре сохраняется.</p>
+</details>
+
+<details>
+<summary><strong>Что пригодится в первом проекте</strong></summary>
+
+
+<ul>
+<li><a href="https://git-scm.com/book/ru/v2" target="_blank" rel="noopener">Git</a>. Для начала хватит второй главы. Перед очередным экспериментом удобно посмотреть <code>git diff</code> и убедиться, что вместе с моделью ты случайно не поменял разбиение данных.</li>
+<li><a href="https://docs.python.org/3/library/venv.html" target="_blank" rel="noopener">Виртуальное окружение</a>. Заведи отдельное для проекта. Однажды захочется обновить библиотеку, а старый эксперимент ещё придётся повторить.</li>
+<li><a href="https://docs.python.org/3/library/unittest.html" target="_blank" rel="noopener">Тесты</a>. Проще всего начать с функции, для которой можно выписать ответ на бумаге.</li>
+</ul>
+</details>
+
+<details>
+<summary><strong>А если в файле сто тысяч строк?</strong></summary>
+
+
+<p>Замени словарь <code>seen</code> списком и замерь время на тысяче строк. Потом повтори на ста тысячах. Сколько записей придётся просмотреть, чтобы убедиться, что заказа в списке ещё нет?</p>
+<p>А теперь представь, что нужно выбрать сто клиентов с самым высоким риском оттока. Пока все оценки лежат в памяти, их можно отсортировать. Если оценки приходят по одной, посмотри, как устроен <code>heapq.nlargest</code>.</p>
+<p><a href="https://education.yandex.ru/handbook/algorithms" target="_blank" rel="noopener">Учебник по алгоритмам</a> / <a href="https://stepik.org/course/73" target="_blank" rel="noopener">Введение в Linux</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/test_churn.py" target="_blank" rel="noopener">Тесты из практикума</a></p>
+</details>
+
+<details>
+<summary><strong>На ревью</strong> / Файл пришёл второй раз. Когда можно пропустить строку?</summary>
+
+
+<p>На небольшом файле словаря хватает. Теперь один заказ лежит в конце первого файла и в начале второго. Если создать <code>seen</code> заново, выручка удвоится для этого заказа.</p>
+<p>Сделай импорт в SQLite с первичным ключом <code>event_id</code>. Точный повтор пропускай, конфликт суммы отправляй на разбор. Прерви программу после записи первой пачки и загрузи обе пачки ещё раз.</p>
+<p>Для двух заказов по 500 должно остаться две записи и 1000 выручки. Подмени вторую копию заказа 7 на 600. В отчёте нужен конфликт, а исходные 500 должны сохраниться. Почему одного <code>INSERT OR IGNORE</code> тут мало?</p>
+</details></div>
+<div class="navEnd"><a class="nextLink" href="../../ru/02-math/">Глава 2. Математика на примерах<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/01_foundations.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/" aria-current="page"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

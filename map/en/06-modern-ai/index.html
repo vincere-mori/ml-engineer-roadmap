@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search and language models | ML Engineer Roadmap</title>
+<meta name="description" content="See how search picks passages for a language model and how to tell a retrieval error from an answer error.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/06-modern-ai/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/06-modern-ai/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/06-modern-ai/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Search and language models | ML Engineer Roadmap">
+<meta property="og:description" content="See how search picks passages for a language model and how to tell a retrieval error from an answer error.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/06-modern-ai/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/06-modern-ai/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/06_modern_ai.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/06-modern-ai/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/" aria-current="page"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Chapter 6 of 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/" aria-current="page"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>Search and language models</h1><a class="jump" href="#check-the-evidence"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Find out why the assistant gave a bad answer</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>A support assistant needs to know what the delivery company actually promises. In a retrieval-augmented generation (RAG) system, a search step finds relevant passages. A language model then uses them to answer the question. You can check the two steps separately.</p>
+<h2 id="check-the-evidence">Check the evidence</h2>
+<p>A customer asks how many times they can use a locker code. Search returns the right article. It says, “The locker code expires in 48 hours.” The assistant replies, “Once.”</p>
+<p>Which step worked? Would finding more synonyms for the word <em>code</em> fix the problem?</p>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Find the shortest quote that would justify the word “once.” What unit does the number in the article use?</p>
+</details>
+
+<details>
+<summary><strong>Compare your diagnosis with the saved run</strong></summary>
+
+
+<p>Search found the article on the right topic. The article gives a time limit and says nothing about a usage limit. A better response would acknowledge that gap and refer the question to support.</p>
+<p>Look for <code>q18</code> in the <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/lab/README.en.md#four-original-errors" target="_blank" rel="noopener">Qwen3 report</a>. Then compare <code>q06</code>. In that case search missed the article because the customer wrote <em>PIN</em>. That's where a synonym helps.</p>
+</details>
+
+<h2 id="evaluate-the-two-steps">Evaluate the two steps</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What to save</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Search</td>
+<td>Top five passages and their versions</td>
+<td>Did the right passage appear?</td>
+</tr>
+<tr>
+<td>Evidence</td>
+<td>The question and a short quote</td>
+<td>Does the quote contain the requested fact?</td>
+</tr>
+<tr>
+<td>Reply</td>
+<td>Answer, citation or handoff</td>
+<td>Can you verify each claim against the quote?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Try the <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/01_service.md#run-a-search" target="_blank" rel="noopener">four-article search exercise</a>. Add one question about a locker PIN and one about a bank PIN. A synonym that fixes the first can introduce an error on the second.</p>
+<h2 id="pick-a-direction">Pick a direction</h2>
+<p>For search, compare word matching with embeddings on questions phrased differently from the handbook. Include product codes where exact matches matter. Hold out whole groups of paraphrases and record both retrieval quality and the number of unsupported replies.</p>
+<p>For language models, start with the tokenizer in the <a href="https://huggingface.co/learn/llm-course" target="_blank" rel="noopener">Hugging Face course</a>. Inspect the tokens for the same sentence in two languages. Then try <a href="https://stanford-cs336.github.io/" target="_blank" rel="noopener">Stanford CS336</a> or the <a href="https://github.com/rasbt/LLMs-from-scratch" target="_blank" rel="noopener">code for Build a Large Language Model</a> to work through attention and training.</p>
+<p>The <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/README.en.md" target="_blank" rel="noopener">AI Engineer Roadmap</a> continues with API design, tools, permissions and evaluation.</p>
+<details>
+<summary><strong>Code review</strong> / Which part of RAG should you fix?</summary>
+
+
+<p>Label ten questions with the passage and fact you expect. Include two questions that the handbook can't answer.</p>
+<p>Run the same prompt twice. Use retrieved passages first, then supply the reference passages. Look for cases that changed when you replaced the context. Inspect refusals and replies that cite the right source but get the meaning wrong. <a href="https://github.com/vincere-mori/ai-engineer-roadmap/blob/main/docs/en/review.md" target="_blank" rel="noopener">See the locker code example</a>.</p>
+</details>
+
+</div>
+<div class="navEnd"><a class="prevLink" href="../../en/04-classical-ml/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Choose another topic</a><a class="nextLink" href="../../en/07-mlops/">Chapter 7. Shipping a model<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/06_modern_ai.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#check-the-evidence"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Check the evidence</a>
+<a href="#evaluate-the-two-steps"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Evaluate the two steps</a>
+<a href="#pick-a-direction"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Pick a direction</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/" aria-current="page"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

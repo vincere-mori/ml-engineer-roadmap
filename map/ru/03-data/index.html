@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Данные на дату прогноза | ML Engineer Roadmap</title>
+<meta name="description" content="Собери признаки по заказам в Python и SQL. Проверь, какие покупки уже были известны на дату прогноза.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/03-data/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/03-data/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/03-data/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Данные на дату прогноза | ML Engineer Roadmap">
+<meta property="og:description" content="Собери признаки по заказам в Python и SQL. Проверь, какие покупки уже были известны на дату прогноза.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/03-data/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/03-data/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/03-data/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/" aria-current="page"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Глава 3 из 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/" aria-current="page"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>Данные на дату прогноза</h1><a class="jump" href="#как-собрать-признаки-на-конкретную-дату"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Отобрать покупки на дату прогноза</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Утром магазин готовит список для обзвона. По каждому клиенту нужны два числа за последние 90 дней. Сколько раз он покупал и сколько дней прошло с последнего заказа? Сначала посчитай вручную, потом проверь себя в SQL и pandas.</p>
+<p>Для практики есть <a href="https://sqlbolt.com/" target="_blank" rel="noopener">SQLBolt</a>. После <code>SELECT</code> и <code>GROUP BY</code> попробуй соединить две таблицы. В pandas те же операции можно проделать через <a href="https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html" target="_blank" rel="noopener"><code>merge</code> и <code>groupby</code></a>. Чуть позже понадобятся оконные функции <code>LAG</code> и <code>ROW_NUMBER</code>.</p>
+<h2 id="две-даты-у-одной-покупки">Две даты у одной покупки</h2>
+<p>Допустим, заказ сделали в воскресенье, а в базу он попал во вторник. На момент прогноза в понедельник магазин ещё ничего о нём не знал.</p>
+<p>В выгрузке за весь месяц этот заказ уже есть. Если отобрать покупки только по дате заказа, он попадёт в признаки за понедельник. Такая утечка данных легко переживёт проверку на пропуски и дубли.</p>
+<h2 id="как-собрать-признаки-на-конкретную-дату">Как собрать признаки на конкретную дату</h2>
+<p>Признак здесь означает число, которое можно посчитать к началу дня для конкретного клиента. В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">примере</a> таких чисел два. Одно показывает, как давно клиент покупал, другое показывает, как часто. У покупки есть день события <code>day</code> и день поступления <code>received</code>. Посмотрим, что попадает в прогноз на день 180.</p>
+<p>В историю входят 90 дней перед прогнозом. Заказ должен быть сделан не раньше дня 90, а запись о нём должна прийти до начала дня 180. На бумаге или в блокноте выпиши подходящие строки для одного клиента.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th style="text-align: right;">День покупки</th>
+<th style="text-align: right;">День поступления</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">90</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">91</td>
+</tr>
+<tr>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">179</td>
+</tr>
+<tr>
+<td style="text-align: right;">179</td>
+<td style="text-align: right;">180</td>
+</tr>
+</tbody>
+</table></div>
+<p>Сколько покупок можно учесть? Сколько дней прошло с последней из них?</p>
+<details>
+<summary><strong>Сверить отбор и расчёт</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/cutoff.svg" alt="Для прогноза на день 180 подходят заказы за дни 90 и 178." /></p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th style="text-align: right;">Покупка</th>
+<th style="text-align: right;">Поступила</th>
+<th>Учитываем</th>
+<th>Причина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">90</td>
+<td>Нет</td>
+<td>Вне окна последних 90 дней</td>
+</tr>
+<tr>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">91</td>
+<td>Да</td>
+<td>Левая граница включена</td>
+</tr>
+<tr>
+<td style="text-align: right;">178</td>
+<td style="text-align: right;">179</td>
+<td>Да</td>
+<td>Известна к началу дня</td>
+</tr>
+<tr>
+<td style="text-align: right;">179</td>
+<td style="text-align: right;">180</td>
+<td>Нет</td>
+<td>На момент расчёта ещё не видна</td>
+</tr>
+</tbody>
+</table></div>
+<p>Если это заказы одного клиента, у него две известные покупки. С последней прошло два дня. О покупке за 179-й день магазин ещё не знал. Заказ из 89-го дня уже не входит в расчёт.</p>
+</details>
+
+<h2 id="перенеси-логику-в-sql">Перенеси логику в SQL</h2>
+<p>Вставь этот код в новую ячейку <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a> или запусти как Python-скрипт. SQLite входит в стандартную библиотеку. Таблица из четырёх строк создаётся прямо в памяти.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>import sqlite3
+
+db = sqlite3.connect(&quot;:memory:&quot;)
+db.execute(&quot;CREATE TABLE orders (customer INTEGER, day INTEGER, received INTEGER)&quot;)
+orders = [(12, 89, 90), (12, 90, 91), (12, 178, 179), (12, 179, 180)]
+db.executemany(&quot;INSERT INTO orders VALUES (?, ?, ?)&quot;, orders)</code></pre></div>
+<p>Напиши запрос в переменной <code>query</code>. Для каждого клиента выведи его номер, число дней с последней покупки и количество покупок. Список готовят утром 180-го дня по истории за предыдущие 90 дней. Учти, когда магазин узнал о каждом заказе.</p>
+<p>После запроса выведи результат.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>print(db.execute(query).fetchall())</code></pre></div>
+<p>Проверь себя ещё на одной строке. В той же базе добавь покупку клиента 13 с датами <code>(179, 181)</code>. Должен ли он попасть в результат?</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>db.execute(&quot;INSERT INTO orders VALUES (13, 179, 181)&quot;)
+print(db.execute(query).fetchall())</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Представь, что выполняешь запрос утром 180-го дня. Дату последнего заказа надо искать среди тех строк, которые ты уже мог увидеть. Для первой даты окна и дня прогноза границы разные.</p>
+</details>
+
+<details>
+<summary><strong>Сверить строки без SQL</strong></summary>
+
+
+<p>До и после вставки должен остаться один результат <code>[(12, 2, 2)]</code>. Обе двойки верны, но означают разное. Последней покупке два дня, всего их две. О заказе клиента 13 магазин узнает только завтра.</p>
+</details>
+
+<details>
+<summary><strong>Посмотреть запрос и найти утечку</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>query = &#39;&#39;&#39;
+SELECT customer, 180 - MAX(day) AS recency, COUNT(*) AS purchases
+FROM orders
+WHERE day &gt;= 90 AND day &lt; 180 AND received &lt; 180
+GROUP BY customer
+ORDER BY customer
+&#39;&#39;&#39;
+print(db.execute(query).fetchall())</code></pre></div>
+<p>Убери <code>AND received &lt; 180</code> и повтори запрос. Теперь у клиента 12 получится <code>(12, 1, 3)</code>. Если успел добавить строку для клиента 13, в результате появится и он. В обоих случаях расчёт «знает» о заказах, которые ещё не пришли.</p>
+</details>
+
+<details>
+<summary><strong>Проверить SQL через pandas</strong></summary>
+
+
+<p>Если убирал условие <code>received &lt; 180</code>, верни его в <code>query</code>. Продолжай в той же сессии с открытой базой <code>db</code>. Локально установи pandas командой <code>python -m pip install pandas</code>.</p>
+<p>Допиши <code>pandas_snapshot</code> без SQL. Верни список троек <code>(customer, recency, purchases)</code> по возрастанию номера клиента. Код должен работать и завтра, когда <code>today</code> изменится.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>import pandas as pd
+
+orders_df = pd.read_sql_query(&quot;SELECT * FROM orders&quot;, db)
+
+def pandas_snapshot(frame, today):
+    return None</code></pre></div>
+<p>У клиента 12 оба числа равны двум. Если перепутать столбцы, этого даже не заметишь. Проверь функцию ещё на двух клиентах. Должно получиться три <code>True</code>.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>sample = pd.DataFrame(
+    [(14, 151, 152), (14, 165, 178), (14, 170, 180), (15, 89, 90)],
+    columns=orders_df.columns,
+)
+print(pandas_snapshot(sample, 180) == [(14, 15, 2)])
+print(pandas_snapshot(sample, 181) == [(14, 11, 3)])
+print(pandas_snapshot(orders_df, 180) == sorted(db.execute(query).fetchall()))</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Сначала реши, какие строки можно видеть этим утром. Только потом группируй их. Какая покупка впервые появится утром 181-го дня?</p>
+</details>
+
+<details>
+<summary><strong>Сверить код и даты</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def pandas_snapshot(frame, today):
+    visible = frame[
+        (frame[&quot;day&quot;] &gt;= today - 90)
+        &amp; (frame[&quot;day&quot;] &lt; today)
+        &amp; (frame[&quot;received&quot;] &lt; today)
+    ]
+    rows = []
+    for customer, group in visible.groupby(&quot;customer&quot;, sort=True):
+        rows.append((customer, today - group[&quot;day&quot;].max(), len(group)))
+    return rows</code></pre></div>
+<p>На день 180 последняя известная покупка клиента 14 была в день 165. На следующее утро станет видна покупка за день 170. Поэтому давность уменьшилась, хотя с вечера новых заказов не было.</p>
+</details>
+
+</details>
+
+<p>Клиенты без покупок в этом окне не попадут в результат. Если списку нужны и они, начни с таблицы клиентов и присоедини агрегаты через <code>LEFT JOIN</code>. Заранее реши, чем отсутствие покупок отличается от сбоя загрузки.</p>
+<details>
+<summary><strong>Когда пригодятся pandas, DuckDB и Spark</strong></summary>
+
+
+<p>Первые расчёты удобно сверять в pandas и SQL. В pandas укажи <code>validate="many_to_one"</code> при соединении со справочником, если ожидаешь единственную запись на ключ. Для истории в Parquet попробуй DuckDB. До перехода на Spark измерь объём чтения, время соединения и пиковую память.</p>
+<p>Разбери <a href="https://www.postgresql.org/docs/current/tutorial-window.html" target="_blank" rel="noopener">оконные функции</a>, чтобы найти предыдущий заказ, и <a href="https://docs.feast.dev/getting-started/concepts/point-in-time-joins" target="_blank" rel="noopener">пример Feast</a>, чтобы восстановить признаки на разные даты. Отдельно потренироваться можно на <a href="https://sql-ex.ru/" target="_blank" rel="noopener">SQL-EX</a>.</p>
+</details>
+
+<h2 id="расчёт-на-данных-магазина">Расчёт на данных магазина</h2>
+<details>
+<summary><strong>Запустить расчёт из главы 4 на компьютере</strong></summary>
+
+
+<p>Это полный пример с 2000 покупателями из следующей главы. Хватит Git и Python 3.10+. Если проект уже скачан, выполни только последние две команды из его корня.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+python lab/churn.py
+python -m unittest discover -s lab</code></pre></div>
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/test_churn.py" target="_blank" rel="noopener">тестах</a> посмотри, какие покупки исключаются при расчёте признаков.</p>
+</details>
+
+<h2 id="заказ-пришёл-второй-раз">Заказ пришёл второй раз</h2>
+<p>Касса повторно прислала вчерашний заказ. Номер тот же, покупатель другой. Что должно произойти при пересчёте вчерашнего отчёта? А при сборке сегодняшнего?</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=snapshot-task" target="_blank" rel="noopener">Решить в Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">molab</a> / задание 4 <code>snapshot</code></p>
+<details>
+<summary><strong>Написать <code>snapshot</code> и пройти тесты</strong></summary>
+
+
+<p>Допиши <code>snapshot(orders, day)</code>. Входные строки имеют вид <code>Purchase(event_id, customer, day, received)</code>. Верни словарь <code>{клиент: (дней с последней покупки, число заказов)}</code>.</p>
+<p>Оставь покупки за 90 дней до среза, включая левую границу. Сам день среза исключи. Запись должна прийти строго до среза. Среди оставшихся строк один <code>event_id</code> считается один раз. Если по нему расходятся покупатель или день покупки, вызови <code>ValueError</code>. Два заказа с разными ID в один день считаются отдельно.</p>
+<p>Для <a href="../../ru/notebooks/#задания-с-тестами">локального запуска</a> пиши код в <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a>. Проверка из корня проекта</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>python lab/check_practice.py Snapshot</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Сначала реши, что касса успела прислать. Иначе завтрашнее исправление может сломать вчерашний расчёт. Давность считай от дня покупки.</p>
+</details>
+
+<details>
+<summary><strong>Сверить код и разобрать результат</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def snapshot(orders, day):
+    seen = {}
+    rows = {}
+    for order in orders:
+        if order.received &gt;= day or not day - 90 &lt;= order.day &lt; day:
+            continue
+
+        key = order.event_id
+        value = (order.customer, order.day)
+        if key in seen:
+            if seen[key] != value:
+                raise ValueError(key)
+            continue
+        seen[key] = value
+
+        age = day - order.day
+        last, count = rows.get(order.customer, (age, 0))
+        rows[order.customer] = (min(last, age), count + 1)
+    return rows</code></pre></div>
+<p>Теперь переставь строки в обратном порядке. Какой тест поймает ошибку, если для повторного заказа просто брать последнюю запись?</p>
+</details>
+
+</details>
+
+<details>
+<summary><strong>На ревью</strong> / Как воспроизвести понедельник в пятницу?</summary>
+
+
+<p>Сохрани срез на начало дня 130. Добавь заказ дня 129, полученный в день 131. Повтори расчёт за день 130 и за день 132.</p>
+<p>Сделай один тест для SQL и для <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">features</a>. В первом срезе ничего не меняется. Во втором заказ уже виден, его возраст равен трём дням. Если возраст получился один день, ты посчитал его от даты загрузки.</p>
+<p>Для обучения на дне 90 последняя покупка в окне ответа приходится на день 119. При задержке до двух дней только к началу дня 122 известны все метки.</p>
+</details>
+
+</div>
+<div class="navEnd"><a class="prevLink" href="../../ru/02-math/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Назад</a><a class="nextLink" href="../../ru/04-classical-ml/">Глава 4. Как сравнивать модели<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/03_data.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#две-даты-у-одной-покупки"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Две даты у одной покупки</a>
+<a href="#как-собрать-признаки-на-конкретную-дату"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как собрать признаки на конкретную дату</a>
+<a href="#перенеси-логику-в-sql"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Перенеси логику в SQL</a>
+<a href="#расчёт-на-данных-магазина"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Расчёт на данных магазина</a>
+<a href="#заказ-пришёл-второй-раз"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Заказ пришёл второй раз</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/" aria-current="page"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проект для портфолио | ML Engineer Roadmap</title>
+<meta name="description" content="Спрогнозируй спрос в велопрокате. Сравни модель с простым правилом и проверь, в какие дни она ошибается.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/10-projects/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/10-projects/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/10-projects/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Проект для портфолио | ML Engineer Roadmap">
+<meta property="og:description" content="Спрогнозируй спрос в велопрокате. Сравни модель с простым правилом и проверь, в какие дни она ошибается.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/10-projects/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/10-projects/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/10-projects/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/" aria-current="page"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Глава 10 из 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/" aria-current="page"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>Проект для портфолио</h1><a class="jump" href="#прогноз-на-завтра"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Спрогнозировать число поездок на завтра</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Для первого проекта подойдёт <a href="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset" target="_blank" rel="noopener">Bike Sharing</a>. Это статистика велопроката в Вашингтоне за 2011 и 2012 годы. В архиве два файла с данными. Для начала хватит <code>day.csv</code>, в нём одна строка на день.</p>
+<h2 id="прогноз-на-завтра">Прогноз на завтра</h2>
+<p>Вечером, когда число поездок за сегодня уже известно, нужно дать прогноз на завтра. Для начала предположим, что спрос повторяется каждую неделю. Тогда в понедельник мы ожидаем столько же поездок, сколько было в прошлый понедельник.</p>
+<p>В новом блокноте <a href="https://colab.research.google.com/" target="_blank" rel="noopener">Colab</a> запусти ячейку ниже. Она читает <code>day.csv</code> прямо из <a href="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset" target="_blank" rel="noopener">архива UCI</a>. Локально понадобится pandas.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>from urllib.request import urlopen
+from zipfile import ZipFile
+from io import BytesIO
+import pandas as pd
+
+url = &quot;https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip&quot;
+with urlopen(url, timeout=30) as response:
+    archive = ZipFile(BytesIO(response.read()))
+
+with archive.open(&quot;day.csv&quot;) as file:
+    rides = pd.read_csv(file, parse_dates=[&quot;dteday&quot;])
+
+rides = rides.set_index(&quot;dteday&quot;).sort_index()</code></pre></div>
+<p>В <code>cnt</code> записано число поездок за день. У тебя два варианта прогноза на завтра. Взять сегодняшнее число поездок или число поездок за тот же день прошлой недели. Какой вариант ты бы выбрал до расчёта?</p>
+<p>Посчитай для обоих правил среднюю абсолютную ошибку (MAE) за ноябрь и декабрь 2012 года. Найди три самых больших промаха недельного прогноза. Для первого дня ноября тебе понадобятся данные октября.</p>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Приведи ряд к дневной частоте через <code>asfreq("D")</code>. Иначе, если пропущена среда, сдвиг на семь строк может привести к другому дню недели. Сначала сдвинь весь ряд через <code>shift</code>, потом отрежь даты до ноября.</p>
+</details>
+
+<details>
+<summary><strong>Сверить ошибки</strong></summary>
+
+
+<p>У обоих прогнозов по 61 дню. Вчерашнее значение даёт MAE <strong>783,5 поездки</strong>, недельное <strong>1486,7</strong>. Если дней меньше, проверь, на каком этапе ты отобрал ноябрь и декабрь.</p>
+</details>
+
+<details>
+<summary><strong>Посмотреть расчёт в pandas</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>daily = rides[&quot;cnt&quot;].asfreq(&quot;D&quot;)
+for lag in (1, 7):
+    forecast = daily.shift(lag)
+    errors = (daily - forecast).abs().loc[&quot;2012-11-01&quot;:&quot;2012-12-31&quot;]
+    print(lag, errors.count(), round(errors.mean(), 1))
+    if lag == 7:
+        print(errors.nlargest(3))</code></pre></div>
+</details>
+
+<h2 id="при-чём-тут-ураган">При чём тут ураган</h2>
+<p>Вот четыре понедельника подряд. Все числа есть в поле <code>cnt</code>.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Дата</th>
+<th style="text-align: right;">Поездок</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22 октября</td>
+<td style="text-align: right;">7058</td>
+</tr>
+<tr>
+<td>29 октября</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr>
+<td>5 ноября</td>
+<td style="text-align: right;">5259</td>
+</tr>
+<tr>
+<td>12 ноября</td>
+<td style="text-align: right;">6269</td>
+</tr>
+</tbody>
+</table></div>
+<p>Какую ошибку 5 ноября можно восстановить прямо по этим строкам? За какой день ты бы проверил новости?</p>
+<details>
+<summary><strong>Разобрать этот понедельник</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/bikes.svg" alt="Прогноз на 5 ноября повторил 22 поездки 29 октября. На самом деле поездок было 5259. Ошибка 5237." /></p>
+<p>На 5 ноября прогноз обещал 22 поездки, а за день их набралось 5259. Причина нашлась в новостях за неделю до этого. <a href="https://www.arlnow.com/2012/10/31/bikeshare-fares-well-but-cyclists-cautioned-of-hazards/" target="_blank" rel="noopener">29 октября в Вашингтоне приостановили работу Capital Bikeshare</a> из-за урагана «Сэнди». Наше правило просто повторило результат дня, когда прокат почти не работал.</p>
+</details>
+
+<p>Я бы попробовал брать медиану за несколько прошлых понедельников. Тогда один день простоя повлияет на прогноз меньше. Эту идею подсказала ошибка на ноябрьских данных, поэтому проверять её лучше на других датах.</p>
+<h2 id="как-продолжить-проект">Как продолжить проект</h2>
+<p>Для линейной модели начни с дня недели, месяца и признака праздника. Потом добавь число поездок за последние сутки и среднее за неделю. Удобно считать признаки относительно даты, на которую нужен прогноз. Тогда последнее известное значение будет <code>daily.shift(1)</code>, а среднее за неделю можно получить через <code>daily.shift(1).rolling(7).mean()</code>.</p>
+<p>В данных есть пара ловушек.</p>
+<ul>
+<li><code>casual</code> и <code>registered</code> в сумме дают <code>cnt</code>. Если оставить их в признаках за прогнозируемый день, у модели окажется готовый ответ.</li>
+<li>В столбцах с погодой записаны фактические наблюдения. Для прогноза на завтра нужен архив прогнозов погоды, доступных накануне. Для первой модели хватит календаря и истории поездок.</li>
+</ul>
+<p>Сравни модели на нескольких последовательных отрезках, каждый раз обучаясь только на прошлом. В документации scikit-learn есть <a href="https://scikit-learn.org/stable/auto_examples/applications/plot_time_series_lagged_features.html" target="_blank" rel="noopener">пример с временными рядами</a>.</p>
+<h2 id="что-показать-в-readme">Что показать в README</h2>
+<p>Читателю понадобятся описание задачи, ссылка на данные и команда запуска. Для сравнения моделей хватит таблицы со средней ошибкой по месяцам и одного графика с прогнозом и фактом. История с понедельниками вполне помещается в подпись к графику.</p>
+<p>Для черновых заметок есть <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.md" target="_blank" rel="noopener">журнал экспериментов</a>. В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.md#2-%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7-%D0%BE%D1%82%D1%82%D0%BE%D0%BA%D0%B0" target="_blank" rel="noopener">задаче про отток</a> можно посмотреть, как учитывать ещё и задержку поступления данных.</p>
+<details>
+<summary><strong>Ещё четыре темы для портфолио</strong></summary>
+
+
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Проект</th>
+<th>С чего начать</th>
+<th>Что посмотреть отдельно</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Рекомендации фильмов по <a href="https://grouplens.org/datasets/movielens/latest/" target="_blank" rel="noopener">MovieLens</a></td>
+<td>Популярные фильмы за прошлый период</td>
+<td>Пользователи, у которых всего две оценки</td>
+</tr>
+<tr>
+<td>Повторные покупки по <a href="https://archive.ics.uci.edu/dataset/352/online+retail" target="_blank" rel="noopener">Online Retail</a></td>
+<td>Давность последнего заказа</td>
+<td>Возвраты и отменённые покупки</td>
+</tr>
+<tr>
+<td>Классификация обращений по <a href="https://github.com/clinc/oos-eval" target="_blank" rel="noopener">CLINC150</a></td>
+<td>TF-IDF и линейная модель</td>
+<td>Обращения, для которых нет подходящей темы</td>
+</tr>
+<tr>
+<td>Поиск по документации</td>
+<td>Совпадения слов в запросе и заголовке</td>
+<td>Номера версий и устаревшие страницы</td>
+</tr>
+</tbody>
+</table></div>
+</details>
+
+<details>
+<summary><strong>На ревью</strong> / Как проверить прогноз перед передачей в прокат?</summary>
+
+
+<p>Назначь три даты запуска с непересекающимися окнами по 28 дней. Каждый вечер прогнозируй следующий день. Признаки пересчитывай на этот вечер, а порядок выбора модели зафиксируй до последнего окна.</p>
+<p>Для каждого окна покажи MAE модели и прогноза «как неделю назад» на одинаковых датах. Удали из входа фактическую погоду завтрашнего дня. Если преимущество исчезло, выясни, есть ли архив именно прогнозов погоды с датой выпуска. Добавь к README худшую неделю и план действий при пропуске выгрузки.</p>
+</details>
+
+<p><a href="../../ru/11-resources/">Книги и курсы</a></p></div>
+<div class="navEnd"><a class="prevLink" href="../../ru/04-classical-ml/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>К выбору темы</a><a class="nextLink" href="../../ru/07-mlops/">Глава 7. Как выпустить модель<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/10_projects.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#прогноз-на-завтра"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Прогноз на завтра</a>
+<a href="#при-чём-тут-ураган"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>При чём тут ураган</a>
+<a href="#как-продолжить-проект"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как продолжить проект</a>
+<a href="#что-показать-в-readme"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что показать в README</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/" aria-current="page"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

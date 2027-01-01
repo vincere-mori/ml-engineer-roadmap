@@ -13,7 +13,7 @@
 
 A store can make 100 calls per shift. Who gets a call? Rebuild purchase histories as they looked that morning and see whether a model beats a list sorted by the last purchase date. Basic Python is enough to start.
 
-**[Chapter 1. Count each order once](docs/en/01_foundations.md)** / [Practice](lab/README.en.md) / [Track progress](PROGRESS.en.md)
+**[Chapter 1. Count each order once](docs/en/01_foundations.md)** / [Read on the site](https://vincere-mori.github.io/ml-engineer-roadmap/en/01-foundations/) / [Practice](lab/README.en.md) / [Track progress](PROGRESS.en.md)
 
 <a name="sections"></a>
 

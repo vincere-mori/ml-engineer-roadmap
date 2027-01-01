@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who gets a call tomorrow? | ML Engineer Roadmap</title>
+<meta name="description" content="Fifty-four names changed on a list of a hundred customers. Find the reason before sending the list to the call centre.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/review/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/review/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/review/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Who gets a call tomorrow? | ML Engineer Roadmap">
+<meta property="og:description" content="Fifty-four names changed on a list of a hundred customers. Find the reason before sending the list to the call centre.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/review/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/review/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/review/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Extra reading<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>Who gets a call tomorrow?</h1><p class="more"><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/review.py" target="_blank" rel="noopener">Code</a></p></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>A call center gets a list of 100 customers each morning. On Friday someone reruns the job. Half the names change, even though no new orders have arrived. Where would you look first?</p>
+<p>Use the simulated orders from <a href="../../en/03-data/">chapter 3</a>. Count a hit when someone on the list makes no purchase in the next 30 days.</p>
+<h2 id="reproduce-the-run">Reproduce the run</h2>
+<p>From the repository root, with Python 3.11 or later and no extra packages, run the following.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/churn.py
+python -m unittest discover -s lab</code></pre></div>
+<p>The last two methods assign the same risk scores. On day 180, the new list kept 46 names. Of the 54 added customers, 40 churned. Of the 54 removed, 35 churned. How many hits should the new list have? Why did any names change?</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Selection rule for 100 calls</th>
+<th style="text-align: right;">Day 130</th>
+<th style="text-align: right;">Day 180</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Longest time since last purchase</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr>
+<td>Risk, then customer ID</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">67</td>
+</tr>
+<tr>
+<td>Risk, then time since purchase, then ID</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">?</td>
+</tr>
+</tbody>
+</table></div>
+<details>
+<summary><strong>Hint</strong></summary>
+
+
+<p>Start with the 67 hits in the second row. How many of those people left the list? Compare the sort keys in <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/review.py" target="_blank" rel="noopener">ranking</a>.</p>
+</details>
+
+<details>
+<summary><strong>Check the hit count and the list</strong></summary>
+
+
+<p>On day 180, 265 customers tie for the highest score. Sorting that group by ID rewards smaller account numbers.</p>
+<p><img loading="lazy" decoding="async" src="../../media/review.en.svg" alt="The list kept 46 customers and added 54." /></p>
+<p>The two model lists have 46 names in common. Of the 54 people added, 40 churned. Of the 54 removed, 35 churned. That gives us <code>67 + 40 - 35 = 72</code>.</p>
+<p>Of those 265 customers, 173 churned. The worst possible list contains all 92 returning customers and just 8 who left. The best contains 100 who left. These are extremes over permutations of a tie, not a confidence interval. We only use future outcomes to audit the ranking.</p>
+</details>
+
+<h2 id="one-operator-calls-in-sick">One operator calls in sick</h2>
+<p>Monday’s team can make only 50 calls. On day 130 the recency rule got 36 hits. The model got 30 with the ID tie-break and 35 with the recency tie-break. Which list would you send? Commit to your choice before checking day 180.</p>
+<details>
+<summary><strong>Check your reasoning</strong></summary>
+
+
+<p>Run this from the repository root and find <code>day=180 k=50</code>.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/review.py</code></pre></div>
+<p>On day 130, recency beats the new tie-break 36 to 35. On day 180 it loses 36 to 37. Record the rule you chose before seeing day 180. Switching to the winner on each date gives you a result you could never have achieved live.</p>
+<p>We've already inspected day 180 here. Set aside another period before trying a new idea.</p>
+</details>
+
+<h2 id="would-you-ship-it">Would you ship it?</h2>
+<p><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/review.py" target="_blank" rel="noopener">repeat_stores</a> skips the first store and generates 20 more, each with 2,000 customers. Fit a separate model on day 90 for each store, fix capacity at 100 and compare with recency on day 180.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>New tie-break versus recency</th>
+<th style="text-align: right;">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wins / ties / losses</td>
+<td style="text-align: right;">12 / 4 / 4</td>
+</tr>
+<tr>
+<td>Mean difference per 100 calls</td>
+<td style="text-align: right;">+0.65</td>
+</tr>
+<tr>
+<td>Worst and best differences</td>
+<td style="text-align: right;">-9 and +6</td>
+</tr>
+</tbody>
+</table></div>
+<p>I'd keep recency for the live list and log the candidate alongside it. The average gain is small and four stores lose ground. All 20 stores come from the same simulator. We still need evidence from real customers.</p>
+<p><strong>Bring this to a code review</strong></p>
+<ol type="1">
+<li>Shuffle the input rows and test that the same people make the list. Remove the final sort key and find the smallest example that breaks the test.</li>
+<li>Record the cutoff, data version, call limit and list differences for both runs. If today's orders arrive late, who gets notified? How do you rerun the job without sending a second list?</li>
+<li>Design a separate test of whether calls help. Randomly split eligible customers into two groups, contact one and compare 30-day return rates. A ranking metric alone can't tell you the effect of a call.</li>
+</ol>
+<p><a href="../../en/07-mlops/">Work through deployment</a> / <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md" target="_blank" rel="noopener">Record your decision</a> / <a href="../../en/10-projects/">Try bike rentals</a></p></div>
+
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/review.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#reproduce-the-run"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Reproduce the run</a>
+<a href="#one-operator-calls-in-sick"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>One operator calls in sick</a>
+<a href="#would-you-ship-it"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Would you ship it?</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

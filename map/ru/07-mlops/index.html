@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как выпустить модель | ML Engineer Roadmap</title>
+<meta name="description" content="Повтори расчёт оттока клиентов, подготовь запуск по расписанию и разберись, когда стоит откатить версию модели.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/07-mlops/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/07-mlops/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/07-mlops/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как выпустить модель | ML Engineer Roadmap">
+<meta property="og:description" content="Повтори расчёт оттока клиентов, подготовь запуск по расписанию и разберись, когда стоит откатить версию модели.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/07-mlops/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/07-mlops/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/07-mlops/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/" aria-current="page"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Глава 7 из 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/" aria-current="page"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>Как выпустить модель</h1><a class="jump" href="#повторный-запуск"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Повторить расчёт в чистом окружении</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Представь, что завтра твой расчёт запускает коллега. У него только ссылка на репозиторий и чистое окружение. Проверим, хватит ли этого, чтобы повторить <a href="../../ru/04-classical-ml/#когда-важны-первые-сто-мест">прогноз оттока</a> из главы 4.</p>
+<h2 id="что-вынести-из-блокнота">Что вынести из блокнота</h2>
+<p>Я бы оставил графики и разбор ошибок в блокноте, а подготовку признаков вынес в отдельный модуль. Тогда при обучении и при расчёте прогноза можно вызвать одну и ту же функцию.</p>
+<p>Для проекта с таблицами хватит такой структуры</p>
+<div class="codebox"><div class="codehead">Пример<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="text"><code>features.py    подготовка данных, общая для обучения и прогноза
+train.py       обучение и сохранение модели
+predict.py     загрузка модели и расчёт на новых данных
+tests/         примеры входных данных и ожидаемых результатов</code></pre></div>
+<p>Дальше всё зависит от того, когда нужен прогноз. Для утреннего списка клиентов достаточно запускать <code>predict.py</code> раз в день по расписанию. Для оценки прямо в карточке клиента пригодится API. Пример упаковки сервиса в Docker есть в <a href="https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/05-deployment" target="_blank" rel="noopener">пятом модуле ML Zoomcamp</a>.</p>
+<h2 id="повторный-запуск">Повторный запуск</h2>
+<p>В терминале из папки <code>ml-engineer-roadmap</code> выполни <code>python lab/churn.py</code>. Если репозитория ещё нет на компьютере, <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.md" target="_blank" rel="noopener">скачай его по инструкции</a> в начале страницы.</p>
+<p>Создай отдельное окружение для проверки. В этом упражнении его можно не активировать. Если папка <code>.venv-check</code> уже занята, выбери другое имя.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>python -m venv .venv-check</code></pre></div>
+<p><strong>В Windows</strong> запусти расчёт командой</p>
+<div class="codebox"><div class="codehead">PowerShell<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="powershell"><code>.\.venv-check\Scripts\python.exe lab\churn.py</code></pre></div>
+<p><strong>В macOS или Linux</strong> путь к Python будет другим.</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>.venv-check/bin/python lab/churn.py</code></pre></div>
+<p>В обоих запусках найди строку <code>day=180</code>. Запиши число клиентов и обе доли попаданий. Если все три числа совпали, можно ли поручиться, что операторы получат те же номера?</p>
+<details>
+<summary><strong>Сверить два запуска</strong></summary>
+
+
+<p>В каждом запуске должно быть 1769 клиентов, <code>recency</code> 70% и <code>learned</code> 67%. Для расчёта хватило стандартной библиотеки Python.</p>
+<p>Проценты могут совпасть и при разных списках. Попробуй заменить одного клиента без повторных покупок другим таким же клиентом. Метрика останется прежней. Для точной проверки сравни сами списки ID.</p>
+</details>
+
+<h2 id="что-даст-переобучение-перед-сменой">Что даст переобучение перед сменой?</h2>
+<p>До сих пор модель училась на срезе за день 90. В магазине предлагают переобучать её перед каждой сменой. Сравни этот вариант с правилом по давности на днях 130 и 180 при лимите 100 звонков.</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=backtest-task" target="_blank" rel="noopener">Решить в Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">molab</a> / задание 6 <code>backtest</code></p>
+<details>
+<summary><strong>Написать <code>backtest</code> и пройти тесты</strong></summary>
+
+
+<p>Допиши <code>backtest(orders, day, k, as_of)</code>. Понадобятся <a href="../../ru/03-data/#заказ-пришёл-второй-раз">срез из главы 3</a> и <a href="../../ru/04-classical-ml/#список-с-отказами-от-звонков">список из главы 4</a>. Заказы приходят с задержкой до двух дней.</p>
+<ol type="1">
+<li>Для обучения нужны 90 дней истории, 30 дней на ответ и два дня на доставку данных. С какого последнего среза можно учиться утром <code>day</code>? При <code>day &lt; 122</code> или <code>as_of &lt; day + 32</code> вызови <code>ValueError</code>.</li>
+<li>Обучи <code>fit</code> на этом срезе. Для разметки используй <code>churned</code> только на заказах, пришедших до <code>day</code>. На утро смены собери два списка. Для модели используй <code>shortlist</code> без исключений, для правила сортируй по убыванию давности, затем по возрастанию ID.</li>
+<li>Для оценки возьми заказы, пришедшие до <code>as_of</code>. Верни тройку <code>(попадания правила, попадания модели, сколько человек только в списке модели)</code>. Попадание означает, что клиент не купил ничего за следующие 30 дней.</li>
+</ol>
+<p>Для <a href="../../ru/notebooks/#задания-с-тестами">локального запуска</a> пиши код в <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a>. Проверка из корня проекта</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>python lab/check_practice.py Backtest</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>На день 130 последний доступный срез для обучения приходится на день 98. Восстанови признаки на утро 98-го дня. Заказы, пришедшие позже, могут участвовать в разметке, но в признаки уже не попадут.</p>
+</details>
+
+<details>
+<summary><strong>Сверить код и разобрать результат</strong></summary>
+
+
+<p><img loading="lazy" decoding="async" src="../../media/windows.svg" alt="Вычитаем 30 дней наблюдений и два дня задержки. К утру дня 130 доступен срез за день 98, к дню 180 за день 148." /></p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def backtest(orders, day, k, as_of):
+    if day &lt; 122 or as_of &lt; day + 32:
+        raise ValueError(day)
+
+    train_day = day - 32
+    known = [o for o in orders if o.received &lt; day]
+    train = snapshot(known, train_day)
+    risk = fit(train, churned(known, train_day, train))
+
+    rows = snapshot(known, day)
+    model = set(shortlist(rows, risk, set(), k))
+    baseline = set(sorted(rows, key=lambda u: (-rows[u][0], u))[:k])
+
+    observed = [o for o in orders if o.received &lt; as_of]
+    lost = churned(observed, day, rows)
+    return len(baseline &amp; lost), len(model &amp; lost), len(model - baseline)</code></pre></div>
+<p>На данных <code>make_orders()</code> при <code>as_of=212</code> получаются <code>(64, 69, 39)</code> и <code>(70, 56, 59)</code>. На второй дате модель уступила правилу 14 попаданий. В <a href="../../ru/04-classical-ml/">прежнем эксперименте</a> обучение шло на другой дате, а равные баллы разбирались по ID. Как поставить опыт, чтобы измерить только эффект переобучения?</p>
+</details>
+
+</details>
+
+<h2 id="что-должно-остаться-после-запуска">Что должно остаться после запуска</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Что сохранить</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Дата прогноза и версия входных данных</td>
+<td>Повторить расчёт даже после исправлений в источнике</td>
+</tr>
+<tr>
+<td>Версия кода, параметры и зависимости</td>
+<td>Понять разницу между запусками</td>
+</tr>
+<tr>
+<td>Преобразования вместе с моделью</td>
+<td>Одинаково обработать пропуски и категории на обучении и при запуске</td>
+</tr>
+<tr>
+<td>ID клиента, балл и место в списке</td>
+<td>Восстановить, почему оператор увидел именно этого человека</td>
+</tr>
+</tbody>
+</table></div>
+<p>Задай порядок при равных баллах. В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">примере</a> первым идёт меньший ID. Скрипт выводит только итоговые проценты. В качестве дополнительной проверки выведи первые 100 ID внутри <code>precision_at_k</code> и сравни два запуска. Порядок клиентов должен совпасть.</p>
+<h2 id="как-выпустить-новую-версию">Как выпустить новую версию</h2>
+<p>Сначала посчитай её прогнозы параллельно с текущей версией. Операторам пока отправляй старый список. Посмотри, сколько клиентов сменилось и за счёт каких признаков.</p>
+<p>Публикуй файл после проверки числа строк, уникальности ID и даты входных данных. Если расчёт оборвался посередине, потребитель не должен прочитать половину списка. Повторная доставка той же версии не должна создать вторую задачу на звонок.</p>
+<p>Сохрани предыдущую версию модели и преобразований. Переключись на неё на стенде и проверь несколько заранее выбранных клиентов. Если используешь <a href="https://mlflow.org/docs/latest/ml/model-registry/" target="_blank" rel="noopener">MLflow</a>, записывай номер фактически загруженной версии. Алиас вроде <code>champion</code> может переехать.</p>
+<h2 id="что-измерять">Что измерять</h2>
+<p>В день запуска видны свежесть данных, доля пропусков, число клиентов и распределение баллов. Через 30 дней плюс задержка поступления покупок можно посчитать Precision@100. Отдельно разбери клиентов, которым позвонили. Звонок сам мог повлиять на результат.</p>
+<p>API пригодится, когда сотруднику понадобится оценка в карточке клиента. Сверь ответ API с пакетным расчётом на одном снимке данных. Под нагрузкой измерь p95, долю ошибок и время получения признаков.</p>
+<details>
+<summary><strong>Почитать по теме</strong></summary>
+
+
+<ul>
+<li><a href="https://madewithml.com/" target="_blank" rel="noopener">Made With ML</a></li>
+<li><a href="https://github.com/DataTalksClub/mlops-zoomcamp" target="_blank" rel="noopener">MLOps Zoomcamp</a></li>
+<li><a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener">Мониторинг распределённых систем</a></li>
+</ul>
+</details>
+
+<details>
+<summary><strong>На ревью</strong> / Что будет, если процесс упадёт после отправки?</summary>
+
+
+<p>Запиши список во временный файл. Перед публикацией проверь дату, число уникальных клиентов и порядок. Подмени итоговый файл атомарно в той же файловой системе.</p>
+<p>Теперь представь, что колл-центр принял список, а подтверждение потерялось. Повторная отправка с тем же идентификатором смены должна вернуть прежнюю квитанцию. Для проверки сделай заглушку получателя, которая обрывает первый ответ. Два запроса, один принятый список. Одного переименования файла для этого не хватит.</p>
+</details>
+
+</div>
+<div class="navEnd"><a class="prevLink" href="../../ru/04-classical-ml/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>К выбору темы</a><a class="nextLink" href="../../ru/08-system-design/">Глава 8. Как устроена ML-система<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-next"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/07_mlops.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#что-вынести-из-блокнота"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что вынести из блокнота</a>
+<a href="#повторный-запуск"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Повторный запуск</a>
+<a href="#что-даст-переобучение-перед-сменой"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что даст переобучение перед сменой?</a>
+<a href="#что-должно-остаться-после-запуска"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что должно остаться после запуска</a>
+<a href="#как-выпустить-новую-версию"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как выпустить новую версию</a>
+<a href="#что-измерять"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что измерять</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/" aria-current="page"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

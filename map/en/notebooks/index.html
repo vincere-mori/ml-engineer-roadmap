@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notebook FAQ | ML Engineer Roadmap</title>
+<meta name="description" content="Open the ML notebooks, run examples, save your work and check the results.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/notebooks/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/notebooks/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/notebooks/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Notebook FAQ | ML Engineer Roadmap">
+<meta property="og:description" content="Open the ML notebooks, run examples, save your work and check the results.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/en/notebooks/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../en/notebooks/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/en/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Map</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/notebooks.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../ru/notebooks/" hreflang="ru">RU</a><button id="all" aria-label="All chapters">Chapters<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>All chapters</summary><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../">Extra reading<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="All chapters"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python and tests" aria-label="1. Python and tests" style="left:3.225806451612903%;top:50%" href="../../en/01-foundations/"></a><a title="2. Math" aria-label="2. Math" style="left:14.07624633431085%;top:50%" href="../../en/02-math/"></a><a title="3. Working with data" aria-label="3. Working with data" style="left:24.926686217008797%;top:50%" href="../../en/03-data/"></a><a title="4. Comparing models" aria-label="4. Comparing models" style="left:35.77712609970674%;top:50%" href="../../en/04-classical-ml/"></a><a title="5. Neural networks" aria-label="5. Neural networks" style="left:50.43988269794721%;top:17.857142857142858%" href="../../en/05-deep-learning/"></a><a title="6. Search and RAG" aria-label="6. Search and RAG" style="left:50.43988269794721%;top:50%" href="../../en/06-modern-ai/"></a><a title="7. Model deployment" aria-label="7. Model deployment" style="left:65.10263929618769%;top:50%" href="../../en/07-mlops/"></a><a title="8. ML system design" aria-label="8. ML system design" style="left:75.65982404692082%;top:50%" href="../../en/08-system-design/"></a><a title="9. Your first job" aria-label="9. Your first job" style="left:86.21700879765396%;top:50%" href="../../en/09-career/"></a><a title="10. Portfolio project" aria-label="10. Portfolio project" style="left:50.43988269794721%;top:82.14285714285714%" href="../../en/10-projects/"></a><a title="11. Books and courses" aria-label="11. Books and courses" style="left:96.7741935483871%;top:50%" href="../../en/11-resources/"></a></nav></div><h1>FAQ</h1></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p><a href="#running-the-code">Running the code</a> / <a href="#saving-your-work">Saving your work</a> / <a href="#coding-exercises">Coding exercises</a> / <a href="#reading-the-results">Reading the results</a></p>
+<h2 id="getting-started">Getting started</h2>
+<details>
+<summary><strong>How much math do I need first?</strong></summary>
+
+
+<blockquote>
+<p>For <a href="../../en/02-math/#which-digit-is-closer">the digit classifier</a>, start with an average and the distance between two points. Can you tell which of two reference images is closer to a new picture?</p>
+<p>Pick up derivatives when you start updating weights. Return to probability when you compare two groups in the <a href="../../en/02-math/#did-the-discount-work">discount experiment</a>.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Which chapters cover tabular data?</strong></summary>
+
+
+<blockquote>
+<p>Start with <a href="../../en/03-data/">features</a> and <a href="../../en/04-classical-ml/">model selection</a>. Build the <a href="../../en/10-projects/">bike rental forecast</a>, then try <a href="../../en/07-mlops/">reproducing a run</a>. You can leave neural networks and language models for later.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>I already write Python. Where are the harder exercises?</strong></summary>
+
+
+<blockquote>
+<p>If you already write Python, start with <a href="../../en/03-data/#the-same-order-arrived-twice">90 days of orders</a>. Then <a href="../../en/04-classical-ml/#a-call-list-with-opt-outs">rank eligible customers</a> and <a href="../../en/07-mlops/#retraining-before-each-shift">test both dates</a>. For interview practice, <a href="../../en/review/">explain why 54 names changed</a>.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>How do I fit this around work?</strong></summary>
+
+
+<blockquote>
+<p>Start with <a href="../../en/03-data/">orders</a>. Spend one evening building a snapshot and the next checking it against SQL. Once the rows agree, <a href="../../en/04-classical-ml/">compare two call lists</a> and <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md#my-experiment" target="_blank" rel="noopener">record the decision</a>.</p>
+<p>Pick one project next. Try the <a href="../../en/10-projects/">bike forecast</a> or <a href="../../en/05-deep-learning/">train a network on digits</a>. Then <a href="../../en/07-mlops/">reproduce the run in a clean environment</a>.</p>
+</blockquote>
+</details>
+
+<h2 id="running-the-code">Running the code</h2>
+<details>
+<summary><strong>How do I check my code?</strong></summary>
+
+
+<blockquote>
+<p>In <a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">Colab</a>, choose <strong>Run all</strong> once. Replace <code>return None</code> in an exercise and press <code>Shift+Enter</code> twice. After each edit, rerun both the function and its check.</p>
+<p>In <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">molab</a>, wait for Python to load. Replace <code>return None</code> and press <code>Ctrl+Enter</code> in the function cell. The check updates automatically. You can open the hint and the solution separately.</p>
+<p>The same shortcut works in a local <code>marimo edit</code> session. If the cells are still dimmed, click the yellow run button at the bottom right.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>How do I switch models in Colab?</strong></summary>
+
+
+<blockquote>
+<p><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">View the plots on GitHub</a> or <a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">open Colab</a>. Choose <strong>Runtime</strong> and <strong>Run all</strong>.</p>
+<p>Under <strong>Which errors keep coming up?</strong>, choose <strong>Nearest centroid</strong> in the <code>model</code> field. Run that cell and both plotting cells again. Compare the mistakes with the SVM.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>How do I run marimo locally?</strong></summary>
+
+
+<blockquote>
+<p>You'll need Git and Python 3.11 or later. If you already cloned the repository, run just the last two commands from its root.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap
+python -m pip install marimo numpy pandas scikit-learn matplotlib
+python -m marimo edit lab/explore_digits_en.py</code></pre></div>
+<p>Switch models above the confusion matrix. The plots will update automatically. Use <code>run</code> for a read-only view. <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py" target="_blank" rel="noopener">View the Python source</a>.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Why can't Python find lab/churn.py?</strong></summary>
+
+
+<blockquote>
+<p>The instructions assume you're in the folder containing both <code>README.md</code> and <code>lab</code>. Use <code>dir</code> on Windows or <code>ls</code> on macOS or Linux to check. If you're already inside <code>lab</code>, run <code>python churn.py</code>.</p>
+</blockquote>
+</details>
+
+<h2 id="saving-your-work">Saving your work</h2>
+<details>
+<summary><strong>How do I pick up where I left off in Colab?</strong></summary>
+
+
+<blockquote>
+<p>Sign in to <a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">Colab</a> and choose <strong>File</strong> &gt;&gt; <strong>Save a copy in Drive</strong>. Edit the copy and reopen it from Drive next time. The chapter link always opens the original exercise.</p>
+<p>After a runtime reset, your saved code is still there. Use <strong>Runtime</strong> &gt;&gt; <strong>Run all</strong> to recreate the variables.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>How do I keep a copy of my solutions in molab?</strong></summary>
+
+
+<blockquote>
+<p>Reloading the <strong>WebAssembly</strong> preview clears your edits. Keep your work open and use a new tab for <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">the original notebook</a>.</p>
+<ol type="1">
+<li>If you have a molab account, click <strong>Sign In</strong>, then <strong>Fork</strong> in the top right.</li>
+<li>Work in your copy. If you started in the preview, paste each function into its matching cell and press <code>Ctrl+Enter</code> to check it.</li>
+<li>Bookmark your copy. The roadmap link always opens the original notebook.</li>
+</ol>
+<p>No account? Follow the <a href="#running-the-code">local marimo instructions</a> to open <code>lab/explore_digits_en.py</code> on your computer. Paste your functions into the matching cells and press <code>Ctrl+S</code>.</p>
+</blockquote>
+</details>
+
+<h2 id="coding-exercises">Coding exercises</h2>
+<p><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb#scrollTo=snapshot-task" target="_blank" rel="noopener">Exercises 4-6 in Colab</a> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits_en.py/wasm" target="_blank" rel="noopener">molab</a></p>
+<p>The last three functions are <code>snapshot</code>, <code>shortlist</code>, <code>backtest</code>. Complete 4 and 5 before <code>backtest</code>. In Colab, start with <strong>Run all</strong>.</p>
+<details>
+<summary><strong>How do I run the same exercises locally?</strong></summary>
+
+
+<blockquote>
+<p>Start with Git and Python 3.11 or newer. Clone the project once.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>git clone https://github.com/vincere-mori/ml-engineer-roadmap.git
+cd ml-engineer-roadmap</code></pre></div>
+<p>Open <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a> and replace <code>raise NotImplementedError</code> in the function for the <a href="../../en/03-data/#the-same-order-arrived-twice">first exercise</a>. Save the file and run its checks.</p>
+<div class="codebox"><div class="codehead">Terminal<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Copy</button></div><pre class="bash"><code>python lab/check_practice.py Snapshot</code></pre></div>
+<p>Run tests from the <code>ml-engineer-roadmap</code> directory. For the other exercises replace <code>Snapshot</code> with <code>Shortlist</code> or <code>Backtest</code>. Omit the name to check all three groups.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Why are the tests green before I’ve written anything?</strong></summary>
+
+
+<blockquote>
+<p><code>python -m unittest discover -s lab</code> checks the finished examples. Run <code>python lab/check_practice.py Snapshot</code> for your code. A <code>NotImplementedError</code> names a function you still need to fill in. For an <code>AssertionError</code>, find the failing method in <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/check_practice.py" target="_blank" rel="noopener">the tests</a> and compare its inputs and expected output with yours.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>When am I ready for the next chapter?</strong></summary>
+
+
+<blockquote>
+<p>Change one input and predict the result before you run it. What happens if the top-ranked customer opts out? Add a test and link it in your <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md" target="_blank" rel="noopener">log</a>. If you needed the solution, try writing the function again tomorrow.</p>
+</blockquote>
+</details>
+
+<h2 id="reading-the-results">Reading the results</h2>
+<details>
+<summary><strong>Why is my SVM score different?</strong></summary>
+
+
+<blockquote>
+<p>Check the <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.en.ipynb" target="_blank" rel="noopener">split</a> first. You should have 1,437 training images and 360 test images. Use both <code>random_state=127</code> and <code>stratify=y</code>.</p>
+<p>The SVM uses <code>C=5</code>. Compare the indices of the mistakes too. Two classifiers can get the same score while missing different images.</p>
+</blockquote>
+</details>
+
+<details>
+<summary><strong>Is a losing model worth showing?</strong></summary>
+
+
+<blockquote>
+<p>Yes, if you can explain the decision. In the <a href="../../en/04-classical-ml/#who-gets-a-call">churn example</a>, the simple rule found 70 inactive customers out of 100 on the test date. The model found 67.</p>
+<p>Show <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/PROGRESS.en.md#example" target="_blank" rel="noopener">both dates</a> and one pair of customers the model scored identically. That gives you a reason to keep the rule and a specific idea for the next experiment.</p>
+</blockquote>
+</details>
+
+</div>
+
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/en/notebooks.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Read on GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>In this chapter</h3><a href="#getting-started"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Getting started</a>
+<a href="#running-the-code"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Running the code</a>
+<a href="#saving-your-work"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Saving your work</a>
+<a href="#coding-exercises"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Coding exercises</a>
+<a href="#reading-the-results"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Reading the results</a></section></div>
+</main>
+<dialog aria-label="All chapters"><div class="popHeading">All chapters<button class="reset" aria-label="Close"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Chapters</div><nav aria-label="All chapters"><a class="row" href="../../en/01-foundations/"><b>01</b>Python and tests</a><a class="row" href="../../en/02-math/"><b>02</b>Math</a><a class="row" href="../../en/03-data/"><b>03</b>Working with data</a><a class="row" href="../../en/04-classical-ml/"><b>04</b>Comparing models</a><a class="row" href="../../en/05-deep-learning/"><b>05</b>Neural networks</a><a class="row" href="../../en/06-modern-ai/"><b>06</b>Search and RAG</a><a class="row" href="../../en/07-mlops/"><b>07</b>Model deployment</a><a class="row" href="../../en/08-system-design/"><b>08</b>ML system design</a><a class="row" href="../../en/09-career/"><b>09</b>Your first job</a><a class="row" href="../../en/10-projects/"><b>10</b>Portfolio project</a><a class="row" href="../../en/11-resources/"><b>11</b>Books and courses</a><div class="extra"><a class="also" href="../../en/notebooks/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>FAQ</a><a class="also" href="../../en/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Code review</a></div></nav><a class="mapLink" href="../">Course map<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

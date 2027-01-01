@@ -37,7 +37,7 @@ function chapter(item){
       if(labels[1])body+=label(labels[1][0],y+(mid?107:116),labels[1][1],'note')
     }
   }
-  return `<a class="mapLink ${extra||foot?'extra':''} ${mid?'mid':''} ${tools?'tools':''} ${other?'other':''}" href="${url}" rel="noopener" target="_blank" aria-label="${title}" data-key="${key}"><rect class="touch" x="${left+1.5}" y="${top+1.5}" width="${w-3}" height="${h-3}"/>${body}</a>`
+  return `<a class="mapLink ${extra||foot?'extra':''} ${mid?'mid':''} ${tools?'tools':''} ${other?'other':''}" href="${url}" ${url.startsWith("https:")?'rel="noopener" target="_blank"':""} aria-label="${title}" data-key="${key}"><rect class="touch" x="${left+1.5}" y="${top+1.5}" width="${w-3}" height="${h-3}"/>${body}</a>`
 }
 
 // все отрезки начинаются и заканчиваются на окружностях глав

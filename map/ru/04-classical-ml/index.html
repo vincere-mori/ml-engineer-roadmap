@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru" data-c="ml" data-layout="press" data-first="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как сравнивать модели | ML Engineer Roadmap</title>
+<meta name="description" content="Колл-центр может сделать 100 звонков. Сравни две модели по тому, сколько ушедших клиентов попадёт в каждый список.">
+<link rel="canonical" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/04-classical-ml/">
+<link rel="alternate" hreflang="ru" href="https://vincere-mori.github.io/ml-engineer-roadmap/ru/04-classical-ml/">
+<link rel="alternate" hreflang="en" href="https://vincere-mori.github.io/ml-engineer-roadmap/en/04-classical-ml/">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как сравнивать модели | ML Engineer Roadmap">
+<meta property="og:description" content="Колл-центр может сделать 100 звонков. Сравни две модели по тому, сколько ушедших клиентов попадёт в каждый список.">
+<meta property="og:url" content="https://vincere-mori.github.io/ml-engineer-roadmap/ru/04-classical-ml/">
+<link rel="stylesheet" href="../../chapter.css">
+<script src="../../chapter.js" defer></script>
+
+<noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
+</head>
+<body>
+<header class="mast"><nav class="track"><svg aria-hidden="true" width="41" height="32" class="monogram" viewBox="0 0 41 32" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"><path d="M3 24H11C20 24 20 7 29 7H37M3 7H11C20 7 20 24 29 24H37"/></svg><a href="../../ru/04-classical-ml/" aria-current="page">ML <span>Engineer</span></a><a href="../../../ai-engineer-roadmap/ru/01-service/">AI <span>Engineer</span></a></nav>
+<div class="switcher"><a class="mapBtn" href="../../"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-map"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15M15 6v15"/></svg>Карта</a>
+<a class="remote" href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg></a><a class="language" href="../../en/04-classical-ml/" hreflang="en">EN</a><button id="all" aria-label="Все главы">Главы<svg aria-hidden="true" width="21" height="14" stroke="currentColor" stroke-width="2"><path d="M0 3h21M0 11h21"/></svg></button></div></header>
+<main>
+<noscript><details><summary>Все главы</summary><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/" aria-current="page"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav></details></noscript>
+<section class="chapterTitle"><div class="headNote"><a href="../../">Глава 4 из 11<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a><nav class="micro" aria-label="Все главы"><svg viewBox="-3 -4 341 56" aria-hidden="true"><path d="M8 24H291M119 24C149 24 137 6 169 6S189 24 219 24M119 24C149 24 137 42 169 42S189 24 219 24" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="45" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="82" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="119" cy="24" r="7" fill="var(--inkB)" stroke="var(--inkB)" stroke-width="1.6"/><circle cx="169" cy="6" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="219" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="255" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="291" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="169" cy="42" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/><circle cx="327" cy="24" r="4.25" fill="#fff" stroke="currentColor" stroke-width="1.6"/></svg><a title="1. Python и тесты" aria-label="1. Python и тесты" style="left:3.225806451612903%;top:50%" href="../../ru/01-foundations/"></a><a title="2. Математика" aria-label="2. Математика" style="left:14.07624633431085%;top:50%" href="../../ru/02-math/"></a><a title="3. Данные" aria-label="3. Данные" style="left:24.926686217008797%;top:50%" href="../../ru/03-data/"></a><a title="4. Сравнение моделей" aria-label="4. Сравнение моделей" style="left:35.77712609970674%;top:50%" href="../../ru/04-classical-ml/" aria-current="page"></a><a title="5. Нейросети" aria-label="5. Нейросети" style="left:50.43988269794721%;top:17.857142857142858%" href="../../ru/05-deep-learning/"></a><a title="6. Поиск и RAG" aria-label="6. Поиск и RAG" style="left:50.43988269794721%;top:50%" href="../../ru/06-modern-ai/"></a><a title="7. Выпуск модели" aria-label="7. Выпуск модели" style="left:65.10263929618769%;top:50%" href="../../ru/07-mlops/"></a><a title="8. ML-система" aria-label="8. ML-система" style="left:75.65982404692082%;top:50%" href="../../ru/08-system-design/"></a><a title="9. Первая работа" aria-label="9. Первая работа" style="left:86.21700879765396%;top:50%" href="../../ru/09-career/"></a><a title="10. Проект для портфолио" aria-label="10. Проект для портфолио" style="left:50.43988269794721%;top:82.14285714285714%" href="../../ru/10-projects/"></a><a title="11. Книги и курсы" aria-label="11. Книги и курсы" style="left:96.7741935483871%;top:50%" href="../../ru/11-resources/"></a></nav></div><h1>Как сравнивать модели</h1><a class="jump" href="#когда-важны-первые-сто-мест"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Сравнить два списка клиентов для звонка</a></section>
+<div class="bodySplit">
+<div class="reading">
+<div class="article"><p>Сколько клиент потратит в следующем месяце? Это регрессия. Вернётся ли он вообще? Это классификация.</p>
+<p>Возьмём второй вопрос и <a href="../../ru/03-data/#как-собрать-признаки-на-конкретную-дату">заказы из прошлой главы</a>. Для начала можно выбрать модель по готовым результатам.</p>
+<details>
+<summary><strong>В каком порядке изучать алгоритмы</strong></summary>
+
+
+<ol type="1">
+<li><strong>Простое правило.</strong> Для цены машины можно взять медиану цен на машины той же марки в обучающей выборке. Сразу появится результат, с которым можно сравнить первую модель.</li>
+<li><strong>Линейная и логистическая регрессия.</strong> Первая подойдёт для цены, вторая для спама. В <a href="https://mlcourse.ai/book/topic04/topic4_linear_models_part1_mse_likelihood_bias_variance.html" target="_blank" rel="noopener">лекции mlcourse.ai</a> есть и математика, и код.</li>
+<li><strong>Деревья решений.</strong> Обучи <a href="https://education.yandex.ru/handbook/ml/article/reshayushchiye-derevya" target="_blank" rel="noopener">неглубокое дерево</a> и проследи путь одного примера от корня до листа. Потом сними ограничение по глубине и сравни ошибки на обучении и валидации.</li>
+<li><strong>Случайный лес и градиентный бустинг.</strong> Разницу удобно изучать по <a href="https://scikit-learn.org/stable/modules/ensemble.html" target="_blank" rel="noopener">примерам scikit-learn</a>. Для первого проекта достаточно одной реализации бустинга.</li>
+</ol>
+<p>Параллельно разберись с разбиением данных. На обучающей части модель подбирает параметры. На валидации ты выбираешь между вариантами. Тест лучше отложить до конца. Если после каждого эксперимента заглядывать в тест и решать, что поменять, получится ещё одна валидация.</p>
+</details>
+
+<h2 id="когда-важны-первые-сто-мест">Когда важны первые сто мест</h2>
+<p>Магазин может обзвонить 100 клиентов в день. Оттоком здесь считаем отсутствие покупок в следующие 30 дней. Нас интересует, сколько человек из списка действительно перестанут покупать. Эту долю называют <code>precision@100</code>.</p>
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/README.md#2-%D0%BF%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7-%D0%BE%D1%82%D1%82%D0%BE%D0%BA%D0%B0" target="_blank" rel="noopener">эксперименте</a> правило <code>recency</code> ставит выше тех, кто давно не заходил. Модель <code>learned</code> объединяет клиентов в группы по давности и числу покупок. У каждой группы свой риск оттока.</p>
+<p>У операторов в любом случае будет ровно 100 номеров. Вот результаты за 130-й день.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Когда сравниваем</th>
+<th style="text-align: right;">Правило</th>
+<th style="text-align: right;">Модель</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>День 130, выбор варианта</td>
+<td style="text-align: right;">64 из 100</td>
+<td style="text-align: right;">62 из 100</td>
+</tr>
+</tbody>
+</table></div>
+<p>Какой список отдашь операторам? Сколько попаданий разделяют два варианта? Можно ли по этим данным сказать, скольких клиентов спасёт звонок?</p>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Оба списка одинаковой длины. Что именно засчитывается как попадание? Был ли у клиента шанс получить звонок в этом эксперименте?</p>
+</details>
+
+<details>
+<summary><strong>Сверить решение на следующей дате</strong></summary>
+
+
+<p>На 130-й день правило нашло на двух ушедших клиентов больше. На 180-й разрыв вырос до трёх. У правила <strong>70 из 100</strong>, у модели <strong>67 из 100</strong>. Для следующей смены я бы оставил правило.</p>
+<p>А помог бы кому-то из них звонок? Это уже другой эксперимент, с <a href="../../ru/02-math/#сработала-ли-скидка">контрольной группой</a>.</p>
+</details>
+
+<details>
+<summary><strong>Повторить расчёт на своём компьютере</strong></summary>
+
+
+<p>В папке <code>ml-engineer-roadmap</code> запусти <code>python lab/churn.py</code>. Если проект ещё не скачан, открой <a href="../../ru/03-data/#расчёт-на-данных-магазина">команды для первого запуска</a>. Сравни строки <code>recency</code> и <code>learned</code> для каждой даты.</p>
+</details>
+
+<details>
+<summary><strong>Обучить логистическую регрессию</strong></summary>
+
+
+<p>В <a href="../../ru/03-data/#расчёт-на-данных-магазина">примере магазина</a> покупатели с перерывом в 15 и 80 дней могут оказаться в одной группе. Что изменится, если передать модели точное число дней?</p>
+<p>В корне <code>ml-engineer-roadmap</code> рядом с папкой <code>lab</code> создай <code>experiment.py</code>. Установи scikit-learn командой <code>python -m pip install scikit-learn</code>.</p>
+<p>В <code>train</code> каждому ID соответствует пара <code>(давность, число покупок)</code>. В <code>left</code> лежат ID тех, кто не вернулся за следующие 30 дней. Допиши <code>fit_model</code>. Верни обученную логистическую регрессию с масштабированием признаков в одном <code>Pipeline</code>.</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+
+from lab.churn import churned, features, make_orders, precision_at_k
+
+orders = make_orders()
+train = features(orders, 90)
+left = churned(orders, 90, train)
+
+def fit_model(train, left):
+    return None</code></pre></div>
+<p>Добавь проверку в конец файла и запусти <code>python experiment.py</code>. После дня идут две оценки <code>precision@100</code>. Сначала для правила, затем для регрессии. Почему для ранжирования нужен <code>predict_proba</code>?</p>
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>model = fit_model(train, left)
+
+def compare(day):
+    rows = features(orders, day)
+    left = churned(orders, day, rows)
+    recency = {user: row[0] for user, row in rows.items()}
+    probabilities = model.predict_proba(list(rows.values()))[:, 1]
+    scores = dict(zip(rows, probabilities))
+    print(day, precision_at_k(recency, left), precision_at_k(scores, left))
+
+if model is None:
+    print(&quot;Допиши fit_model и верни обученную модель&quot;)
+else:
+    compare(130)</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Строка с признаками и метка должны относиться к одному человеку. Пройди по ID в том же порядке, в каком забираешь значения словаря. Масштабирование обучай только на дне 90.</p>
+</details>
+
+<details>
+<summary><strong>Сверить код и результаты</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def fit_model(train, left):
+    x = list(train.values())
+    y = [user in left for user in train]
+    model = make_pipeline(StandardScaler(), LogisticRegression())
+    return model.fit(x, y)</code></pre></div>
+<p>Вставь эту функцию вместо заготовки. Под <code>compare(130)</code> добавь <code>compare(180)</code> с тем же отступом и повтори запуск без подбора параметров.</p>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>День</th>
+<th style="text-align: right;">По давности</th>
+<th style="text-align: right;">Регрессия</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>130, валидация</td>
+<td style="text-align: right;">64/100</td>
+<td style="text-align: right;">71/100</td>
+</tr>
+<tr>
+<td>180, повторная проверка</td>
+<td style="text-align: right;">70/100</td>
+<td style="text-align: right;">72/100</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>predict</code> делит покупателей на два класса. У <code>predict_proba</code> есть оценки риска, по которым можно выбрать первую сотню. При равных оценках <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">код</a> ставит первым меньший ID.</p>
+<p>На второй дате выигрыш сократился с семи попаданий до двух. Мы уже видели результаты за день 180, когда решили поменять модель. Для решения о запуске я бы проверил её ещё на новых датах.</p>
+</details>
+
+</details>
+
+<p>Для следующего опыта попробуй градиентный бустинг на тех же признаках. При каждом разбиении метки обучающей части должны успеть стать известными к дате прогноза. Сравнивай модели на одинаковых датах.</p>
+<h2 id="список-с-отказами-от-звонков">Список с отказами от звонков</h2>
+<p>Первый человек в рейтинге вчера отказался от звонков. Должно ли у смены из ста звонков остаться 99 номеров?</p>
+<p><strong><a href="https://colab.research.google.com/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb#scrollTo=shortlist-task" target="_blank" rel="noopener">Решить в Colab</a></strong> / <a href="https://molab.marimo.io/github/vincere-mori/ml-engineer-roadmap/blob/main/lab/explore_digits.py/wasm" target="_blank" rel="noopener">molab</a> / задание 5 <code>shortlist</code></p>
+<details>
+<summary><strong>Написать <code>shortlist</code> и пройти тесты</strong></summary>
+
+
+<p>Допиши <code>shortlist(rows, risk, blocked, k)</code>. В <code>rows</code> лежат пары <code>(давность, число заказов)</code> по ID клиента. Исключи ID из множества <code>blocked</code> и верни список из <code>k</code> оставшихся ID в порядке обзвона.</p>
+<p>Риск группы ищи по ключу <code>bucket(row)</code> из <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/churn.py" target="_blank" rel="noopener">churn.py</a>. Для новой группы возьми 0,5. Выше ставь больший риск, затем большую давность, затем меньший ID. Если <code>k</code> неположительно или людей не хватает, вызови <code>ValueError</code>.</p>
+<p>Для <a href="../../ru/notebooks/#задания-с-тестами">локального запуска</a> пиши код в <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/practice.py" target="_blank" rel="noopener">lab/practice.py</a>. Проверка из корня проекта</p>
+<div class="codebox"><div class="codehead">Терминал<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="bash"><code>python lab/check_practice.py Shortlist</code></pre></div>
+<details>
+<summary><strong>Подсказка</strong></summary>
+
+
+<p>Проверь, в какой момент ты берёшь первые <code>k</code> строк. Для сортировки по убыванию двух чисел и возрастанию третьего удобно вернуть тройку из функции <code>key</code>.</p>
+</details>
+
+<details>
+<summary><strong>Сверить код и разобрать результат</strong></summary>
+
+
+<div class="codebox"><div class="codehead">Python<button class="copy"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-copy"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></svg>Копировать</button></div><pre class="python"><code>def shortlist(rows, risk, blocked, k):
+    def key(customer):
+        row = rows[customer]
+        score = risk.get(bucket(row), 0.5)
+        return -score, -row[0], customer
+
+    eligible = [user for user in rows if user not in blocked]
+    if not 0 &lt; k &lt;= len(eligible):
+        raise ValueError(k)
+    return sorted(eligible, key=key)[:k]</code></pre></div>
+<p>Убери ID из ключа и переверни входной словарь. Если результат изменился, какие два клиента поменялись местами? В <a href="../../ru/review/">разборе магазина</a> это затронуло десятки людей.</p>
+</details>
+
+</details>
+
+<h2 id="как-выбрать-метрику">Как выбрать метрику</h2>
+<div class="tableBox"><table>
+<thead>
+<tr>
+<th>Что решаем</th>
+<th>С чего начать</th>
+<th>Что проверить ещё</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Кому из клиентов позвонить</td>
+<td>Precision@100</td>
+<td>Сколько подходящих клиентов осталось за пределами списка</td>
+</tr>
+<tr>
+<td>Какие заявки передать оператору</td>
+<td>Полнота при заданной точности</td>
+<td>Сколько заявок получит смена</td>
+</tr>
+<tr>
+<td>На сколько дней опоздает заказ</td>
+<td>MAE в днях</td>
+<td>Частота больших промахов</td>
+</tr>
+<tr>
+<td>Как распознать редкие классы</td>
+<td>Macro F1</td>
+<td>Матрица ошибок и примеры по каждому классу</td>
+</tr>
+</tbody>
+</table></div>
+<p>Если размер списка фиксирован, сортируй по оценке риска. Если каждое действие окупается по-разному, оцени стоимость ошибок и подбери порог на валидации. Для прогноза вероятности проверь калибровку. Среди клиентов с оценкой около 0,7 действительно уходит около 70%?</p>
+<p>Даже идеально отсортированный список оставляет открытым вопрос, кого удастся удержать звонком. Для этого нужен <a href="../../ru/02-math/">эксперимент</a>.</p>
+<h2 id="что-ещё-попробовать">Что ещё попробовать</h2>
+<p>На <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/digits.ipynb" target="_blank" rel="noopener">цифрах</a> сравни расстояние до центра класса и SVM. Для таблиц разбери деревья, случайный лес и бустинг. Если нет разметки, попробуй кластеризацию и посмотри, сохраняются ли группы при изменении выборки.</p>
+<details>
+<summary><strong>Почитать по теме</strong></summary>
+
+
+<ul>
+<li><a href="https://education.yandex.ru/handbook/ml" target="_blank" rel="noopener">Учебник ШАД</a></li>
+<li><a href="https://scikit-learn.org/stable/common_pitfalls.html" target="_blank" rel="noopener">Типичные утечки</a></li>
+<li><a href="https://scikit-learn.org/stable/modules/classification_threshold.html" target="_blank" rel="noopener">Выбор порога</a></li>
+</ul>
+</details>
+
+<details>
+<summary><strong>На ревью</strong> / Что решает исход при одинаковых баллах?</summary>
+
+
+<p>В <a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/lab/review.py" target="_blank" rel="noopener">коде ранжирования</a> сравни <code>learned</code> и <code>age_tiebreak</code>. Какой из них совпадёт с твоим <code>shortlist</code> при пустом списке исключений? До запуска запиши, каких покупателей ожидаешь увидеть в новой сотне.</p>
+<p>Сравни не только долю попаданий. Сколько имён поменялось? Что будет, если на смену выйдет один оператор и список придётся урезать вдвое?</p>
+<p><a href="../../ru/review/">Сверить списки и результаты на 20 магазинах</a></p>
+</details>
+
+<hr />
+<p>Выбери одну ветку. Если хочешь продолжить задачу магазина, переходи сразу к <a href="../../ru/07-mlops/">выпуску модели</a>.</p>
+<p><a href="../../ru/05-deep-learning/">Нейросети</a> / <a href="../../ru/06-modern-ai/">NLP и RAG</a> / <a href="../../ru/10-projects/">Прогноз для велопроката</a></p>
+</div>
+<div class="navEnd"><a class="prevLink" href="../../ru/03-data/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-back"><path d="M21 12H4m7-7-7 7 7 7"/></svg>Назад</a></div>
+<footer><a href="https://github.com/vincere-mori/ml-engineer-roadmap/blob/main/docs/ru/04_classical_ml.md" target="_blank" rel="noopener"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-git"><path fill="currentColor" stroke="none" d="M12 .85a11.3 11.3 0 0 0-3.57 22.02c.57.11.78-.25.78-.54v-2.1c-3.19.69-3.85-1.35-3.85-1.35-.51-1.33-1.26-1.67-1.26-1.67-1.03-.72.08-.7.08-.7 1.14.07 1.75 1.16 1.75 1.16 1.02 1.76 2.68 1.25 3.33.96.1-.74.4-1.25.73-1.54-2.55-.27-5.21-1.25-5.21-5.65 0-1.25.44-2.26 1.17-3.06-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16a10.61 10.61 0 0 1 5.73 0c2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.8 1.17 1.81 1.17 3.06 0 4.41-2.67 5.37-5.22 5.65.42.37.78 1.06.78 2.14v3.1c0 .29.21.65.79.54A11.3 11.3 0 0 0 12 .85"/></svg>Открыть на GitHub<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+</div><section class="poster"><h3>В этой главе</h3><a href="#когда-важны-первые-сто-мест"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Когда важны первые сто мест</a>
+<a href="#список-с-отказами-от-звонков"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Список с отказами от звонков</a>
+<a href="#как-выбрать-метрику"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Как выбрать метрику</a>
+<a href="#что-ещё-попробовать"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-down"><path d="M12 3v18m-7-7 7 7 7-7"/></svg>Что ещё попробовать</a></section></div>
+</main>
+<dialog aria-label="Все главы"><div class="popHeading">Все главы<button class="reset" aria-label="Закрыть"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-close"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><div class="secTitle">Главы</div><nav aria-label="Все главы"><a class="row" href="../../ru/01-foundations/"><b>01</b>Python и тесты</a><a class="row" href="../../ru/02-math/"><b>02</b>Математика</a><a class="row" href="../../ru/03-data/"><b>03</b>Данные</a><a class="row" href="../../ru/04-classical-ml/" aria-current="page"><b>04</b>Сравнение моделей</a><a class="row" href="../../ru/05-deep-learning/"><b>05</b>Нейросети</a><a class="row" href="../../ru/06-modern-ai/"><b>06</b>Поиск и RAG</a><a class="row" href="../../ru/07-mlops/"><b>07</b>Выпуск модели</a><a class="row" href="../../ru/08-system-design/"><b>08</b>ML-система</a><a class="row" href="../../ru/09-career/"><b>09</b>Первая работа</a><a class="row" href="../../ru/10-projects/"><b>10</b>Проект для портфолио</a><a class="row" href="../../ru/11-resources/"><b>11</b>Книги и курсы</a><div class="extra"><a class="also" href="../../ru/notebooks/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-help"><circle cx="12" cy="12" r="9.5"/><path d="M9.1 9a3 3 0 1 1 4.6 2.5c-.97.58-1.7 1-1.7 2.3m0 3v.3"/></svg>Вопросы и ответы</a><a class="also" href="../../ru/review/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-review"><rect x="4" y="4" width="16" height="17" rx="2"/><rect x="8" y="2" width="8" height="4" rx="1" fill="var(--bg)"/><path d="m8.5 13 2.5 2.5 5-5"/></svg>Задача на ревью</a></div></nav><a class="mapLink" href="../../">Карта курса<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="i-open"><path d="M6 18 18 6M6 6h12v12"/></svg></a></dialog>
+</body>
+</html>

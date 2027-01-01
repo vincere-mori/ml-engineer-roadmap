@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" aria-labelledby="title desc">
+<title id="title">Step size</title>
+<desc id="desc">Starting at 1, a step of 0.1 gives weight 2.6 and loss 0.64. A step of 1 gives weight 17 and loss 784. The minimum is at 3.</desc>
+<style>
+.w0{transform:translate(219.60000000000002px,0px) rotate(0deg)}
+.trail0{stroke-dasharray:73.60000000000002 73.60000000000002}
+.trail0{stroke-dashoffset:0}
+.value0{opacity:1}
+.w1{transform:translate(882px,0px) rotate(0deg)}
+.trail1{stroke-dasharray:736 736}
+.trail1{stroke-dashoffset:0}
+.value1{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+.w0{animation:k-w0 7.9s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-w0{
+0%{transform:translate(146px,0px) rotate(0deg)}
+12%{transform:translate(146px,0px) rotate(0deg)}
+24%{transform:translate(219.60000000000002px,0px) rotate(0deg)}
+89%{transform:translate(219.60000000000002px,0px) rotate(0deg)}
+100%{transform:translate(146px,0px) rotate(0deg)}
+}
+.trail0{animation:k-trail0 7.9s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-trail0{
+0%{stroke-dashoffset:73.60000000000002}
+12%{stroke-dashoffset:73.60000000000002}
+24%{stroke-dashoffset:0}
+89%{stroke-dashoffset:0}
+100%{stroke-dashoffset:73.60000000000002}
+100%{stroke-dashoffset:73.60000000000002}
+}
+.value0{animation:k-value0 7.9s linear infinite}
+@keyframes k-value0{
+0%{opacity:0}
+24%{opacity:0}
+29%{opacity:1}
+83%{opacity:1}
+89%{opacity:0}
+100%{opacity:0}
+}
+.w1{animation:k-w1 7.9s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-w1{
+0%{transform:translate(146px,0px) rotate(0deg)}
+36%{transform:translate(146px,0px) rotate(0deg)}
+60%{transform:translate(882px,0px) rotate(0deg)}
+89%{transform:translate(882px,0px) rotate(0deg)}
+100%{transform:translate(146px,0px) rotate(0deg)}
+}
+.trail1{animation:k-trail1 7.9s cubic-bezier(.34,0,.18,1) infinite}
+@keyframes k-trail1{
+0%{stroke-dashoffset:736}
+36%{stroke-dashoffset:736}
+60%{stroke-dashoffset:0}
+89%{stroke-dashoffset:0}
+100%{stroke-dashoffset:736}
+100%{stroke-dashoffset:736}
+}
+.value1{animation:k-value1 7.9s linear infinite}
+@keyframes k-value1{
+0%{opacity:0}
+60%{opacity:0}
+65%{opacity:1}
+83%{opacity:1}
+89%{opacity:0}
+100%{opacity:0}
+}
+}
+</style>
+<rect x="0" y="0" width="960" height="376" fill="#f7f1e3"/>
+<g font-family="Arial,Helvetica,sans-serif" style="font-variant-numeric:tabular-nums">
+<path d="M238 38V119M238 182V292" stroke="#116457" stroke-width="2.6" fill="none" stroke-dasharray="6 8"/>
+<text x="252" y="42" font-size="26" fill="#116457">minimum</text>
+<g transform="translate(0 119)"><text x="48" y="-48" font-size="31" font-weight="Georgia,Times New Roman,serif" fill="#342c21" text-anchor="600">Step 0.1</text>
+<g class="value0">
+<text x="910" y="-48" font-size="32" font-weight="600" fill="#116457" text-anchor="end">w = 2.6     /     loss 0.64</text>
+</g>
+<path d="M100 0H914" stroke="#685642" stroke-width="2" fill="none" />
+<path d="M100 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M146 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M192 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M238 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M284 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M330 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M376 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M422 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M468 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M514 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M560 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M606 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M652 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M698 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M744 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M790 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M836 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M882 0v16" stroke="#685642" stroke-width="1.8" fill="none" />
+<text x="146" y="46" font-size="26" fill="#685642" text-anchor="middle">1</text><text x="238" y="46" font-size="26" fill="#685642" text-anchor="middle">3</text><text x="514" y="46" font-size="26" fill="#685642" text-anchor="middle">9</text><text x="698" y="46" font-size="26" fill="#685642" text-anchor="middle">13</text><text x="882" y="46" font-size="26" fill="#685642" text-anchor="middle">17</text>
+<g class="trail0">
+<path d="M146 0H219.60000000000002" stroke="#116457" stroke-width="8" fill="none" />
+</g>
+<circle cx="146" cy="0" r="10" fill="#342c21"/><circle cx="146" cy="0" r="6" fill="#f7f1e3"/>
+<g class="w0">
+<circle cx="0" cy="0" r="16" fill="#f7f1e3"/><circle cx="0" cy="0" r="12" fill="#116457"/>
+</g></g>
+<g transform="translate(0 292)"><text x="48" y="-48" font-size="31" font-weight="Georgia,Times New Roman,serif" fill="#342c21" text-anchor="600">Step 1</text>
+<g class="value1">
+<text x="910" y="-48" font-size="32" font-weight="600" fill="#aa391b" text-anchor="end">w = 17     /     loss 784</text>
+</g>
+<path d="M100 0H914" stroke="#685642" stroke-width="2" fill="none" />
+<path d="M100 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M146 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M192 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M238 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M284 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M330 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M376 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M422 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M468 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M514 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M560 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M606 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M652 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M698 0v16" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M744 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M790 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M836 0v8" stroke="#685642" stroke-width="1.8" fill="none" /><path d="M882 0v16" stroke="#685642" stroke-width="1.8" fill="none" />
+<text x="146" y="46" font-size="26" fill="#685642" text-anchor="middle">1</text><text x="238" y="46" font-size="26" fill="#685642" text-anchor="middle">3</text><text x="514" y="46" font-size="26" fill="#685642" text-anchor="middle">9</text><text x="698" y="46" font-size="26" fill="#685642" text-anchor="middle">13</text><text x="882" y="46" font-size="26" fill="#685642" text-anchor="middle">17</text>
+<g class="trail1">
+<path d="M146 0H882" stroke="#aa391b" stroke-width="8" fill="none" />
+</g>
+<circle cx="146" cy="0" r="10" fill="#342c21"/><circle cx="146" cy="0" r="6" fill="#f7f1e3"/>
+<g class="w1">
+<circle cx="0" cy="0" r="16" fill="#f7f1e3"/><circle cx="0" cy="0" r="12" fill="#aa391b"/>
+</g></g>
+</g>
+</svg>
