@@ -70,7 +70,6 @@ canvas{display:block;width:100%;height:auto}
 .waybill{position:absolute;width:85%;top:13.8%;left:7%;rotate:3deg;filter:drop-shadow(0 2px 1px #27170655)}
 .board,.chapterTitle{width:calc(100% - var(--space)*2);max-width:1060px;margin:clamp(26px,3vw,58px) auto 0}
 .headNote{gap:28px;font-size:17px;line-height:1.3;font-weight:530;letter-spacing:-.035em;margin-bottom:clamp(14px,1.55vw,26px)}
-.headNote a{gap:6px}
 .micro{width:248px;position:relative;rotate:-.2deg}
 .micro svg{width:100%;height:auto}
 .micro a{position:absolute;translate:-50% -50%;width:7.2%;aspect-ratio:1;border-radius:100%}
@@ -118,6 +117,7 @@ code,pre{font-family:var(--mono)}
 .chapterTitle .jump,.more{margin:25px 0 0;max-width:fit-content;font-size:21px;gap:10px;letter-spacing:-.025em;color:var(--inkB)}
 .more a{text-decoration:underline}
 .poster{position:sticky;top:26px;margin-top:18px;align-self:flex-start;width:26%;max-height:75vh;overflow:auto}
+.quickLinks{display:none}
 .poster h3{font-size:21px;letter-spacing:-.04em;margin-bottom:14px;font-weight:620}
 .poster a{gap:8px;line-height:1.35;font-size:16px;letter-spacing:-.025em;color:var(--accent);padding-block:7px}
 .article{font-size:18px;line-height:1.62;letter-spacing:-.009em;overflow-wrap:anywhere}
@@ -231,7 +231,7 @@ body{overflow-x:clip}
  .report{font-size:15px}.answer{margin-top:24px}
  .field .try{font-size:16px;padding:11px 15px;gap:6px}.field input{font-size:24px}
  .words,.answer{margin-left:0}.thing{margin-left:2%;min-height:0}
- .package{width:96%}.poster{display:none}
+ .package{width:96%}.poster{display:none}.quickLinks{display:block}
  .board{margin-top:34px}.source .record,.source .indent{padding-left:3.1em}
  .chapterTitle{margin-top:32px}
 }
@@ -282,7 +282,7 @@ body{overflow-x:clip}
  .scene .try{padding:14px 21px;gap:22px;font-size:16px}
  .field{width:100%;gap:15px;margin-top:5px}
  .field input{font-size:24px}.scene .field .try{padding:11px 18px;gap:7px}.field .try svg{display:block;width:18px}
- .headNote{gap:14px;font-size:14px;margin-bottom:16px}.micro{width:47vw;max-width:203px}.micro svg{width:100%}
+ .headNote{font-size:14px;margin-bottom:16px}.micro{display:none}
  .board,.chapterTitle{margin-top:18px}
  .board .problem{font-size:18px;line-height:1.33;margin-top:14px}
  .workshop{margin-top:23px}.source{font-size:clamp(12px,3.5vw,19px);letter-spacing:-.06em}
@@ -331,7 +331,6 @@ body{overflow-x:clip}
 .headerNav,.bodySplit,.chapterTitle,.frame{min-width:0}
 :focus-visible{outline-color:currentColor}
 .try:focus-visible{outline-color:var(--fg)}.board .try:focus-visible{outline-color:var(--inkB)}
-:root[data-layout=press] .chapterTitle .headNote a{white-space:nowrap}
 :root[data-c=ai][data-layout=press] .track a:not([aria-current]){opacity:.8}
 :root[data-c=ml][data-layout=press] .track a:not([aria-current]){opacity:.68}
 .track a:not([aria-current]){opacity:.66}
@@ -346,7 +345,7 @@ body{overflow-x:clip}
  .languageCode+.sideNote .pencil{width:68px;left:auto}
  .sideNote .pencil .brace{display:none}.pencil .turn{display:inline}
  .bodySplit{padding-top:9px}.chapterTitle{overflow-wrap:anywhere}
- .micro{min-width:100px}
+
 }
 @media(min-width:761px){.pencil .turn{display:none}}
 @media(max-width:640px){
