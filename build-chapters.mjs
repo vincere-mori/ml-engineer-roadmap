@@ -170,8 +170,9 @@ function readLesson(){
  }else{
   if(task)start=`<a class="jump" href="#${task[1]}">${icon('down',18)}${task[2]}</a>`
   const headers=Array.from(body.matchAll(/<h2 id="([^"]*)">(.*?)<\/h2>/g))
+  if(file==='notebooks.md')body=body.replace(/^<p><a href="#/,'<p class="quickLinks"><a href="#')
   if(headers.length>1){
-   lab=`<section class="poster"><h3>${t("В этой главе","In this chapter")}</h3>`+headers.map(([,a,h])=>`<a href="#${a}">${icon('down',17)}${h}</a>`).join('\n')+'</section>'
+   lab=`<section class="poster"><h3>${t("В этой главе","In this chapter")}</h3>`+headers.map(([,a,h])=>`<a href="#${a}">${h}</a>`).join('\n')+'</section>'
   }
  }
  if(nav){
@@ -185,7 +186,7 @@ function readLesson(){
  const supplemental=html.split('\n')[1].match(/<a href="\.\.\/\.\.\/lab\/[^"]+">.+?<\/a>/)?.[0]
  if(supplemental)start=markup('<p class="more">'+supplemental+'</p>')+start
  const indicator=n<count?t(`Глава ${n+1} из ${count}`,`Chapter ${n+1} of ${count}`):t("Дополнительно","Extra reading")
- const content=n===0?front(title,true)+front(title,false):`<section class="chapterTitle"><div class="headNote"><a href="${map()}">${indicator}${icon("open",17)}</a>${indexMap()}</div><h1>${title}</h1>${start}</section>`
+ const content=n===0?front(title,true)+front(title,false):`<section class="chapterTitle"><div class="headNote"><span>${indicator}</span>${n<count?indexMap():""}</div><h1>${title}</h1>${start}</section>`
  const lesson=`${content}
 <div class="bodySplit">
 <div class="reading">
@@ -216,7 +217,7 @@ function buildPage(){
 <meta property="og:title" content="${pageTitle}">
 <meta property="og:description" content="${meta}">
 <meta property="og:url" content="${canonical(lang)}">
-<link rel="stylesheet" href="../../chapter.css">
+<link rel="stylesheet" href="../../chapter.css?v=2">
 <script src="../../chapter.js" defer></script>
 ${n===0?'<script src="../../exercise.js" defer></script>':''}
 <noscript><style>.scene,.board,#all,.copy{display:none}</style></noscript>
@@ -249,7 +250,7 @@ function mapUpdate(lang){
  content=content.replace(/<noscript>[\s\S]*?<\/noscript>/,`<noscript><style>main,#zoom{display:none}</style></noscript>`)
  content=content.replace(/\n<details class="toc">[\s\S]*?<\/details>\n/,"\n")
  content=content.replace("</main>",()=>`</main>\n${toc}`)
- content=content.replace(/map\.css\?v=\d+/,"map.css?v=2").replace(/map\.js\?v=\d+/,"map.js?v=2")
+ content=content.replace(/map\.css\?v=\d+/,"map.css?v=3").replace(/map\.js\?v=\d+/,"map.js?v=3")
  write(path,content)
 }
 

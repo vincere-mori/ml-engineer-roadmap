@@ -14,8 +14,11 @@ nav a:hover,nav [aria-current=page]{color:var(--accent)}
 #lang{margin-left:auto;font-weight:normal}#zoom{font-size:15px;font-weight:normal}
 main{display:grid;grid-template-columns:clamp(204px,23%,302px) minmax(0,1fr);gap:3.5%}
 aside{padding:clamp(6px,2.1vh,30px) 0 0}
-h1{font:normal clamp(31px,3.2vw,46px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:0 0 13px}
-.ai h1{font:600 clamp(28px,2.45vw,37px)/1.1 Arial,sans-serif;letter-spacing:-.035em}
+h1{font:normal clamp(23px,2.03vw,32px)/1.04 Georgia,serif;letter-spacing:-.03em;margin:0 0 13px}
+.ai h1{font:600 clamp(22px,1.95vw,30px)/1.1 Arial,sans-serif;letter-spacing:-.035em}
+h1 a{display:inline-flex;align-items:center;gap:.35em;color:var(--ink);text-decoration:none}
+h1 a svg{width:.78em;flex:none}
+h1 a:is(:hover,:focus-visible){color:var(--accent)}
 p{margin:0 0 18px;text-wrap:pretty}
 .choices{display:grid;gap:0;margin:4px 0 24px}
 .choices button{display:flex;align-items:baseline;text-align:left;border-top:1px solid var(--line);padding:12px 0;gap:1em}
@@ -31,8 +34,10 @@ main [hidden]{display:none}
 #rail{margin:0}
 #rail input{display:block;width:100%;height:26px;margin:0;touch-action:pan-y}
 .controls{margin-top:12px;gap:21px}
-#play{background:var(--accent);border-radius:2px;color:#fff;padding:8px 15px;min-width:124px}
-#play:hover{filter:brightness(.9)}
+#play,#restart{color:var(--dim);font-size:16px;text-align:left}
+#play:is(:hover,:focus-visible),#restart:is(:hover,:focus-visible){color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+#play:before{content:"";display:inline-block;margin-right:9px;border-inline:3px solid;width:4px;height:12px}
+#play[data-paused]:before{width:0;height:0;border:6px solid transparent;border-left:10px solid currentColor;border-right:0}
 .sheet{min-width:0;overflow:auto;align-self:start;width:100%}
 svg{width:100%;height:auto;display:block;font-family:Arial,sans-serif}
 .large svg{min-width:1140px}
@@ -58,11 +63,11 @@ svg{width:100%;height:auto;display:block;font-family:Arial,sans-serif}
 @media(min-width:831px){.sheet{max-width:min(100%,max(580px,calc((100dvh - 100px)*1.205)));margin:0 auto}.ai .sheet{max-width:min(100%,max(580px,calc((100dvh - 100px)*1.28)))}.sheet.large{max-width:100%}}
 @media(max-width:830px){
  body{padding:6px 14px 12px}main{display:flex;flex-direction:column;gap:0}aside{display:contents}
- h1,.ai h1{font-size:28px;margin:0 0 6px}
+ h1,.ai h1{font-size:25px;margin:0 0 6px}
  p{margin:0 0 6px}.choices{display:flex;justify-content:space-between;gap:5px;margin:0 0 5px}
  .choices button{font-size:15px;line-height:1.2;border:none;padding:5px 0;gap:6px}.choices b{font-size:13px}
  #view{order:2}#rail{order:3;display:flex;align-items:center;gap:15px;margin:11px 0}
- #rail input{flex:1;min-width:0}.controls{margin:0;gap:12px}#play{font-size:15px;min-width:105px;padding:6px 8px}
+ #rail input{flex:1;min-width:0}.controls{margin:0;gap:12px}#play{font-size:15px;padding:6px 0}
  #restart{font-size:15px}#hint,.ai #hint{order:4;min-height:4.5em;font-size:16px;margin:0}
  nav{margin-bottom:12px;gap:15px}nav a{font-size:16px}#zoom{font-size:14px}.large svg{min-width:676px}
 }

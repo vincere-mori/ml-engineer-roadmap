@@ -172,11 +172,13 @@ function pause(){
   cancelAnimationFrame(frame)
   frame=0
   $('#restart').hidden=elapsed===0||elapsed===duration
+  play.toggleAttribute('data-paused',true)
   play.textContent=elapsed===duration?t('Повторить','Replay'):elapsed?t('Продолжить','Resume'):t('Запустить','Play')
 }
 function start(time=0){
   pause();paint(time)
   $('#restart').hidden=false
+  play.removeAttribute('data-paused')
   play.textContent=t('Пауза','Pause')
   const origin=performance.now()-elapsed
   function tick(now){
