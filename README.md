@@ -60,7 +60,7 @@
 
 ---
 
-[AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap) / [ИИ для начинающих](https://vincere-mori.github.io/ai-for-everyone/) / [Предложить правку](CONTRIBUTING.md) / [Лицензия CC BY-SA 4.0](LICENSE) / [На кофе](https://pay.cloudtips.ru/p/6c077990)
+[AI Engineer Roadmap](https://github.com/vincere-mori/ai-engineer-roadmap) / [ИИ для начинающих](https://vincere-mori.github.io/ai-for-everyone/) / [Предложить правку](CONTRIBUTING.md) / [Лицензия CC BY-SA 4.0](LICENSE) / [На&nbsp;кофе](https://pay.cloudtips.ru/p/6c077990)
 
 <p align="center">
   <a href="https://github.com/vincere-mori/ml-engineer-roadmap#top"><img src="assets/star-location.png" width="562" alt="Где найти Star в шапке ml-engineer-roadmap"></a>
