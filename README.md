@@ -1,4 +1,9 @@
-# ![ML Engineer Roadmap 2027](assets/cover.svg)
+<h1>
+  <picture>
+    <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/vincere-mori/ml-engineer-roadmap/main/assets/cover-mobile.svg">
+    <img src="assets/cover.svg" width="100%" alt="ML Engineer Roadmap 2027">
+  </picture>
+</h1>
 
 <div align="center">
 
